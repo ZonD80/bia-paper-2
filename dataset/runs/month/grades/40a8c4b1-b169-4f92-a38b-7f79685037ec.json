@@ -1,0 +1,399 @@
+{
+ "task_id": "40a8c4b1-b169-4f92-a38b-7f79685037ec",
+ "bia": "nora",
+ "occupation": "First-Line Supervisors of Office and Administrative Support Workers",
+ "files": [
+  "1799239107-Grand Rounds 2025.xlsx"
+ ],
+ "points": 115,
+ "earned": 115,
+ "score": 1.0,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "An .xlsx workbook was delivered."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "File name is 'Grand Rounds 2025.xlsx'."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "The sheet '2025 Grand Rounds Schedule' exists."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "The sheet 'Topics & Labs' exists."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "Only the two required sheets are present, so no '2025 Blank Schedule' sheet remains."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "52 Wednesdays from 2 Jul 2025 to 24 Jun 2026 are covered."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "Row 1 holds only headers, and topics are in column C."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Column C has entries only on the 104 schedule rows (rows 2–105); notes sit in column D."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "No holiday rows or markers are visible, and the 104 rows are the full Wednesday set, so nothing appears to be filled in on a template holiday."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "All titles map to Topics & Labs or Scheduled Meetings items, with only minor wording differences such as 'Chief Talk'."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "All Periop dates and the MS4 rotation-based slots sit on the dates the worker read from Scheduled Meetings."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "Durations from the meetings (MS4 student counts and times, Periop 7-8) are recorded in the time blocks and Notes."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "Required items use their listed durations: 2-hour labs, 1-hour Documentation and Coding, 2-hour Benchmark, and so on."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "Frequencies match: Film Conference 2, Chief Talks 3, Fellow Talks 3, Resident QI 2, Visiting Professor 2, Research Talks 3, and one Faculty Lecture a month."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "Every remaining cell is filled with optional labs or additional talks."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "No optional item is repeated, and the 4 optional labs used are within the 7 listed."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "All 104 cells are filled."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "The worker states the 13 unused optional items (3 labs, 10 talks) are highlighted yellow, and the set matches the unused list; the fill itself is not visible in the text."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "Both All Periop dates (29 Oct 2025 and 22 Apr 2026) are present."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "29 Oct 2025 7:00 is All Periop Meeting."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "22 Apr 2026 7:00 is All Periop Meeting."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "M&M is on the first Wednesday of every month except December, which uses Combined M&M."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "Combined M&M appears once, on 3 Dec at 8-9 AM, replacing the December M&M."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "Faculty Breakfast is on the second Wednesday of all 12 months, 7-9 AM."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "There is exactly one Faculty Lecture per month."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "Film Conference appears twice, as one-hour sessions."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "Micro Lab and all six Cadaver Labs sit in the Faculty Breakfast slots."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "Labs run Micro, then Cadaver 1–6, then optional labs in listed order."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "Micro Lab is on 13 Aug 2025."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "Micro Lab is the first lab scheduled."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "Cadaver Labs 1–6 are 7-9 AM sessions starting 12 Nov 2025."
+  },
+  {
+   "i": 31,
+   "met": true,
+   "why": "Cadaver Labs 1 and 2 are on 12 Nov and 10 Dec, 28 days apart."
+  },
+  {
+   "i": 32,
+   "met": true,
+   "why": "Cadaver Lab 3 is on 11 Feb 2026."
+  },
+  {
+   "i": 33,
+   "met": true,
+   "why": "Cadaver Labs 4, 5 and 6 are in March, April and May."
+  },
+  {
+   "i": 34,
+   "met": true,
+   "why": "Cadaver Lab 6 is on 13 May 2026, the second Wednesday of May."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "Each required lab carries an 'X - Alternate' note on another date; the four optional labs have none, which the worker flagged."
+  },
+  {
+   "i": 36,
+   "met": true,
+   "why": "Alternates fall on valid optional-lab dates with no other lab within a week and respect the lab deadlines."
+  },
+  {
+   "i": 37,
+   "met": true,
+   "why": "Chief Talks are on 18 Feb, 4 Mar and 27 May, all within the window."
+  },
+  {
+   "i": 38,
+   "met": true,
+   "why": "Fellow Talks are on 22 Apr, 20 May and 27 May, all within the window."
+  },
+  {
+   "i": 39,
+   "met": true,
+   "why": "Resident QI is on 19 Nov (late Q2) and 1 Apr (early Q4)."
+  },
+  {
+   "i": 40,
+   "met": true,
+   "why": "Both sessions are at 8-9 AM."
+  },
+  {
+   "i": 41,
+   "met": true,
+   "why": "In-Service Study Session is 25 Feb 2026, 7-9 AM, the last Wednesday of February."
+  },
+  {
+   "i": 42,
+   "met": true,
+   "why": "Annual Research Symposium is on 29 Apr, 7-9 AM."
+  },
+  {
+   "i": 43,
+   "met": true,
+   "why": "Intern Orientation is during the 9 Jul Faculty Breakfast."
+  },
+  {
+   "i": 44,
+   "met": true,
+   "why": "Welcome to Department Talk is on 16 Jul, with '7:30-8 AM (30 minutes)' in Notes."
+  },
+  {
+   "i": 45,
+   "met": true,
+   "why": "Bootcamp is during the 10 Sep Faculty Breakfast."
+  },
+  {
+   "i": 46,
+   "met": true,
+   "why": "Research Talks are on 27 Aug, 18 Feb and 17 Jun, each 1–2 weeks before the target week, with 30 minutes noted."
+  },
+  {
+   "i": 47,
+   "met": true,
+   "why": "Case Review is on 17 Dec, 7-9 AM."
+  },
+  {
+   "i": 48,
+   "met": true,
+   "why": "Photographs is on 10 Jun 2026 during Faculty Breakfast, in Q4."
+  },
+  {
+   "i": 49,
+   "met": true,
+   "why": "Insurance and Billing Practices is on 30 Jul, 2 hours."
+  },
+  {
+   "i": 50,
+   "met": true,
+   "why": "Scope Certification is on 20 Aug, with 30 minutes noted."
+  },
+  {
+   "i": 51,
+   "met": true,
+   "why": "Documentation and Coding is on 8 Oct, in Q2."
+  },
+  {
+   "i": 52,
+   "met": true,
+   "why": "Benchmark Outcomes is on 28 Jan 2026, 2 hours, in Q3."
+  },
+  {
+   "i": 53,
+   "met": true,
+   "why": "Liability Insurance is on 22 Oct, 2 hours."
+  },
+  {
+   "i": 54,
+   "met": true,
+   "why": "All nine MS4 slots fall on the last or second-to-last Wednesday of their windows."
+  },
+  {
+   "i": 55,
+   "met": true,
+   "why": "Every MS4 entry has a student count in Notes."
+  },
+  {
+   "i": 56,
+   "met": true,
+   "why": "No MS4 entry falls on a Faculty Breakfast date."
+  },
+  {
+   "i": 57,
+   "met": true,
+   "why": "Visiting Professor is on 23 Jul and 24 Jun, neither a Faculty Breakfast date."
+  },
+  {
+   "i": 58,
+   "met": true,
+   "why": "Airway Care Review is on 14 Jan 2026, in Q3 during Faculty Breakfast."
+  },
+  {
+   "i": 59,
+   "met": true,
+   "why": "Each optional lab has a required lab at least two weeks away."
+  },
+  {
+   "i": 60,
+   "met": true,
+   "why": "Additional talks fill only the leftover one-hour slots."
+  },
+  {
+   "i": 61,
+   "met": true,
+   "why": "Sub-hour items (Welcome talk, Scope Certification, Research Talks, MS4 with fewer than four students) state the duration in Notes."
+  },
+  {
+   "i": 62,
+   "met": true,
+   "why": "Times match durations: one-hour items in single rows and two-hour items across both rows."
+  },
+  {
+   "i": 63,
+   "met": true,
+   "why": "The sheet is 105 rows by 4 columns, consistent with the template, with content only in designated columns."
+  },
+  {
+   "i": 64,
+   "met": true,
+   "why": "104 entries cover all 52 Wednesdays, with no holiday rows apparent."
+  },
+  {
+   "i": 65,
+   "met": true,
+   "why": "The highlighted titles are exactly those absent from column C."
+  },
+  {
+   "i": 66,
+   "met": true,
+   "why": "No required item exceeds its count."
+  },
+  {
+   "i": 67,
+   "met": true,
+   "why": "All dates are Wednesdays between 2 Jul 2025 and 24 Jun 2026."
+  },
+  {
+   "i": 68,
+   "met": true,
+   "why": "The schedule is clean and consistent with informative Notes; layout cannot be seen, so this rests on the text."
+  },
+  {
+   "i": 69,
+   "met": true,
+   "why": "All Periop and School of Medicine talks sit on their required dates or in their windows."
+  },
+  {
+   "i": 70,
+   "met": true,
+   "why": "Alternates use the 'Lab - Alternate' format on optional-lab dates that hold no required topic."
+  },
+  {
+   "i": 71,
+   "met": true,
+   "why": "MS4 entries with fewer than four students show adjusted durations: '2 students (30 minutes)' and '3 students (45 minutes)'."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 16629,
+  "completion_tokens": 9541,
+  "total_tokens": 26170,
+  "cost": 0.128668,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.128668,
+   "upstream_inference_prompt_cost": 0.033258,
+   "upstream_inference_completions_cost": 0.09541
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6226,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 72,
+ "rubric_items": 72
+}

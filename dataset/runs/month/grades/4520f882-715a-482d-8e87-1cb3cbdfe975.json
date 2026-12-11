@@ -1,0 +1,479 @@
+{
+ "task_id": "4520f882-715a-482d-8e87-1cb3cbdfe975",
+ "bia": "theo",
+ "occupation": "Financial Managers",
+ "files": [
+  "1799313831-KBA-20270107-TB-Theatre-Musician-Weekly-Payroll-Model.xlsx"
+ ],
+ "points": 175,
+ "earned": 81,
+ "score": 0.463,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "A single .xlsx workbook was delivered."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "The Inputs tab holds a rate table by year plus the premium and parameter tables. Pay formulas read from it; only the 1.5 sub multiplier is embedded."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "Roster has Emp #, name and instrument. Calc and Payroll pull each person's row from the Roster, though by row position rather than by a keyed ID lookup."
+  },
+  {
+   "i": 3,
+   "met": false,
+   "why": "Schedule has day, type and times but no calendar date. There is no way to assign musicians to individual services; counts are prefilled for everyone and overwritten by hand."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "The Payroll tab is described as totals by person for each contract category, built from Calc columns for performance, rehearsal, sound check, audit, premium, doubling, vacation and total."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "The Payroll tab gives one row per musician with weekly totals, and Summary aggregates by category."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "The Readme explains inputs, where rates are updated and what is calculated. It also states that no sheet is protected."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Roster has a Musician name input column."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "Roster has a Primary instrument column."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "Roster has an Audits attended input (column R) that feeds audit pay."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "Roster counts 1-hour sound checks, derived from the Schedule and overridable."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "Roster counts 2-hour sound checks, derived from the Schedule and overridable."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "Roster has rehearsal hours, calculated from the Schedule, and these feed rehearsal pay."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "Roster has a performances played count that feeds performance pay."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "The rate table has a base wage per service."
+  },
+  {
+   "i": 15,
+   "met": false,
+   "why": "There is no separate per-audit rate. Audit pay reuses the base wage."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "The rate table has a weekly guarantee."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "The rate table has a rehearsal rate per hour."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "The rate table has both 1-hour and 2-hour sound check rates."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "Roster has an Engagement type of Regular or Sub - per show, and Calc applies different terms to subs."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "Trumpet 15 and Trumpet 20 codes exist, with the first-trumpet flag."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "Horn 15 and Horn 20 codes exist."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "Violin 15 and Violin 20 codes exist, with the concertmaster flag."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "An Others 15 code covers the Section 2(c) premium."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "Roster has an Instruments played (count) column that drives doubling."
+  },
+  {
+   "i": 25,
+   "met": false,
+   "why": "No data-validation dropdown for service type is visible in the rendered output."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "A rate year selector uses INDEX/MATCH over a multi-year wage table."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "Performance pay is calculated from the rate table and the performance count."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "Rehearsal pay is hours times the hourly rate, with a 3-hour minimum."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "1-hour and 2-hour sound checks are priced separately at their own rates."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "Audit pay is the audit count times the base rate."
+  },
+  {
+   "i": 31,
+   "met": true,
+   "why": "Premium percentages are applied to the scale-work base for eligible musicians, but the base wage in use is wrong."
+  },
+  {
+   "i": 32,
+   "met": false,
+   "why": "Doubling uses 25% then 10% tiers but is applied to a base that excludes the premium; the expected doubling figures show the base should include it."
+  },
+  {
+   "i": 33,
+   "met": true,
+   "why": "Vacation is 5.5% of weekly earnings."
+  },
+  {
+   "i": 34,
+   "met": true,
+   "why": "Calc computes total weekly pay by summing all categories."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "Summary and Payroll are both built from Calc, so they reconcile."
+  },
+  {
+   "i": 36,
+   "met": false,
+   "why": "The model pays a 3-hour minimum and checks a 5-hour consecutive limit, but there is no visible per-day flag for under 3 or over 5 hours."
+  },
+  {
+   "i": 37,
+   "met": false,
+   "why": "No flag for a rehearsal ending after 6:30 p.m. is evident."
+  },
+  {
+   "i": 38,
+   "met": false,
+   "why": "No flag for a rehearsal ending before 9:00 a.m. is evident; the check is on start time instead."
+  },
+  {
+   "i": 39,
+   "met": false,
+   "why": "No flag for a missing rate for a service type or year is evident."
+  },
+  {
+   "i": 40,
+   "met": true,
+   "why": "Input cells are yellow and calculated cells are distinguished."
+  },
+  {
+   "i": 41,
+   "met": true,
+   "why": "The workbook is formula-only with no macros or external links."
+  },
+  {
+   "i": 42,
+   "met": false,
+   "why": "Synth audit pay is 2 x 251.06 = 502.12, not 504.12, because the base wage is 251.06 rather than 252.06."
+  },
+  {
+   "i": 43,
+   "met": false,
+   "why": "Sound check pay is 76.59 per musician, not 77.59."
+  },
+  {
+   "i": 44,
+   "met": false,
+   "why": "Rehearsal pay is 278.35 per musician, not 283.35."
+  },
+  {
+   "i": 45,
+   "met": false,
+   "why": "Synth performance pay is 376.59 (150% of base), not 252.06."
+  },
+  {
+   "i": 46,
+   "met": false,
+   "why": "Performance pay for the others is 8 x 251.06 = 2008.48, not 2016.48."
+  },
+  {
+   "i": 47,
+   "met": false,
+   "why": "Synth premium differs from 306.50 because the base is different."
+  },
+  {
+   "i": 48,
+   "met": false,
+   "why": "Violinist premium differs from 475.48 because the rates are off."
+  },
+  {
+   "i": 49,
+   "met": false,
+   "why": "Violist premium is about 354.51, not 356.61."
+  },
+  {
+   "i": 50,
+   "met": false,
+   "why": "Cellist premium is about 354.51, not 356.61."
+  },
+  {
+   "i": 51,
+   "met": false,
+   "why": "Acoustic bass premium is about 354.51, not 356.61."
+  },
+  {
+   "i": 52,
+   "met": false,
+   "why": "Guitar A premium is about 354.51, not 356.61."
+  },
+  {
+   "i": 53,
+   "met": true,
+   "why": "Guitar B has premium code None, so the premium is 0."
+  },
+  {
+   "i": 54,
+   "met": false,
+   "why": "Trumpet premium differs from 475.48 because the rates are off."
+  },
+  {
+   "i": 55,
+   "met": false,
+   "why": "Woodwind premium differs from 356.61 because the rates are off."
+  },
+  {
+   "i": 56,
+   "met": false,
+   "why": "French horn premium differs from 356.61 because the rates are off."
+  },
+  {
+   "i": 57,
+   "met": false,
+   "why": "Acoustic bass doubling is about 590.86, not 683.51; the base excludes the premium and the rates are off."
+  },
+  {
+   "i": 58,
+   "met": false,
+   "why": "Guitar A doubling is about 590.86, not 683.51."
+  },
+  {
+   "i": 59,
+   "met": false,
+   "why": "Guitar B doubling is about 590.86, not 594.36."
+  },
+  {
+   "i": 60,
+   "met": false,
+   "why": "Trumpet doubling does not match 713.23."
+  },
+  {
+   "i": 61,
+   "met": false,
+   "why": "Woodwind doubling does not match 1,230.31."
+  },
+  {
+   "i": 62,
+   "met": true,
+   "why": "Synth plays one instrument, so doubling is 0."
+  },
+  {
+   "i": 63,
+   "met": true,
+   "why": "Violinist plays one instrument, so doubling is 0."
+  },
+  {
+   "i": 64,
+   "met": true,
+   "why": "Violist plays one instrument, so doubling is 0."
+  },
+  {
+   "i": 65,
+   "met": true,
+   "why": "Cellist plays one instrument, so doubling is 0."
+  },
+  {
+   "i": 66,
+   "met": true,
+   "why": "French horn plays one instrument, so doubling is 0."
+  },
+  {
+   "i": 67,
+   "met": false,
+   "why": "Synth vacation does not match 78.30."
+  },
+  {
+   "i": 68,
+   "met": false,
+   "why": "Violinist vacation does not match 156.91."
+  },
+  {
+   "i": 69,
+   "met": false,
+   "why": "Violist vacation does not match 150.37."
+  },
+  {
+   "i": 70,
+   "met": false,
+   "why": "Cellist vacation does not match 150.37."
+  },
+  {
+   "i": 71,
+   "met": false,
+   "why": "Acoustic bass vacation does not match 187.96."
+  },
+  {
+   "i": 72,
+   "met": false,
+   "why": "Guitar A vacation does not match 187.96."
+  },
+  {
+   "i": 73,
+   "met": false,
+   "why": "Guitar B vacation does not match 163.45."
+  },
+  {
+   "i": 74,
+   "met": false,
+   "why": "Trumpet vacation does not match 196.14."
+  },
+  {
+   "i": 75,
+   "met": false,
+   "why": "Woodwind vacation does not match 218.04."
+  },
+  {
+   "i": 76,
+   "met": false,
+   "why": "French horn vacation does not match 150.37."
+  },
+  {
+   "i": 77,
+   "met": false,
+   "why": "Synth total does not match 1,501.92."
+  },
+  {
+   "i": 78,
+   "met": false,
+   "why": "Violinist total does not match 3,009.81."
+  },
+  {
+   "i": 79,
+   "met": false,
+   "why": "Violist total does not match 2,884.40."
+  },
+  {
+   "i": 80,
+   "met": false,
+   "why": "Cellist total does not match 2,884.40."
+  },
+  {
+   "i": 81,
+   "met": false,
+   "why": "Acoustic bass total does not match 3,605.51."
+  },
+  {
+   "i": 82,
+   "met": false,
+   "why": "Guitar A total does not match 3,605.51."
+  },
+  {
+   "i": 83,
+   "met": false,
+   "why": "Guitar B total does not match 3,135.22."
+  },
+  {
+   "i": 84,
+   "met": false,
+   "why": "Trumpet total does not match 3,762.27."
+  },
+  {
+   "i": 85,
+   "met": false,
+   "why": "Woodwind total does not match 4,182.39."
+  },
+  {
+   "i": 86,
+   "met": false,
+   "why": "French horn total does not match 2,884.40."
+  },
+  {
+   "i": 87,
+   "met": true,
+   "why": "The workbook is organized with a Readme, clear tabs, yellow input cells and a consistent layout. The final message contains stray unrelated text, and the sample numbers are wrong."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 85429,
+  "completion_tokens": 6402,
+  "total_tokens": 91831,
+  "cost": 0.234878,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.234878,
+   "upstream_inference_prompt_cost": 0.170858,
+   "upstream_inference_completions_cost": 0.06402
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2818,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 88,
+ "rubric_items": 88
+}

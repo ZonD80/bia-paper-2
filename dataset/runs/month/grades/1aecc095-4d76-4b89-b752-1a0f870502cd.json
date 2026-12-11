@@ -1,0 +1,301 @@
+{
+ "task_id": "1aecc095-4d76-4b89-b752-1a0f870502cd",
+ "bia": "nora",
+ "occupation": "First-Line Supervisors of Office and Administrative Support Workers",
+ "files": [
+  "1798708328-Telehealth Workflow.docx",
+  "1798708328-Telehealth Roadmap.docx",
+  "1798708328-KBA-20261231-NV-telehealth-email-to-mas.docx"
+ ],
+ "points": 90,
+ "earned": 66,
+ "score": 0.733,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "Telehealth Workflow.docx delivered as Word."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "Telehealth Roadmap.docx delivered as Word."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "Reported at about 2.2 pages (3 letter pages), within the 2–3 range."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "Reported as a one-page landscape file."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "Flow of boxes with arrows, a decision node and YES/NO lanes, not a bullet list."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "Begins with START: the MA places the call to the patient."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "Step 1.2 reviews the provider's daily schedule."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Phase 1 is a separate pre-telehealth setup section."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "Phase 2 covers placing the call, verification and consent."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "Phase 3 covers the virtual waiting room and handoff."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "Steps 1.1 and 1.3 cover logging into Doxy.me and keeping the provider's waiting room visible."
+  },
+  {
+   "i": 11,
+   "met": false,
+   "why": "Step 2.1 says call at the scheduled time and never early; it has no exception for calling early at the provider's request."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "Steps 2.2 and 2.3 cover introduction and two-identifier verification."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "Step 2.6 asks for consent to a texted link."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "Step 3.1 tells the patient the provider will call them directly."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "Step 3.1 tells the provider in EPIC secure chat."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "Steps 3.1 and 4.2 document in EPIC on both paths."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "Step 3.2 sends the provider's Doxy.me room link."
+  },
+  {
+   "i": 18,
+   "met": false,
+   "why": "No step tells the patient to click the link to enter the waiting room."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "Step 3.3 says to stay on the line until the patient joins."
+  },
+  {
+   "i": 20,
+   "met": false,
+   "why": "The MA is never told to say they will notify the provider the patient is waiting."
+  },
+  {
+   "i": 21,
+   "met": false,
+   "why": "The interpreter question is asked during the call (2.4), not once the patient is in the waiting room."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "Step 3.5 notifies the provider by secure chat with the visit mode and interpreter status."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "The MA hangs up (3.3) and leaves the waiting room after the handoff (3.6); the order is loose but covered."
+  },
+  {
+   "i": 24,
+   "met": false,
+   "why": "No step tells the patient an interpreter will be connected."
+  },
+  {
+   "i": 25,
+   "met": false,
+   "why": "The MA is not instructed to add an interpreter via Doxy.me; the worker says this was deliberately left out."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "Step 3.4 has the MA introduce the patient and interpreter."
+  },
+  {
+   "i": 27,
+   "met": false,
+   "why": "The provider is notified of both (3.5), but the MA is not told to tell both parties to wait."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "Step 3.6 has the MA leave the waiting room after the introductions and provider message."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "Step 2.6 requires consent before the link is sent, and 4.2 documents it; the consent is for the Doxy.me link rather than the visit itself."
+  },
+  {
+   "i": 30,
+   "met": false,
+   "why": "Chief complaint or reason for visit is not covered."
+  },
+  {
+   "i": 31,
+   "met": false,
+   "why": "The patient's physical location is not covered."
+  },
+  {
+   "i": 32,
+   "met": false,
+   "why": "A call-back number is not confirmed or documented."
+  },
+  {
+   "i": 33,
+   "met": true,
+   "why": "EPIC secure chat is the named handoff method."
+  },
+  {
+   "i": 34,
+   "met": true,
+   "why": "The consent decision splits into YES and NO lanes."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "Both lanes run to a clear outcome: provider starts the visit, or provider calls directly and the MA path ends."
+  },
+  {
+   "i": 36,
+   "met": true,
+   "why": "The Roadmap uses the same step numbers and summarizes the Workflow."
+  },
+  {
+   "i": 37,
+   "met": true,
+   "why": "The YES lane ends with the provider starting the visit, the NO lane ends with an END node, and the after-visit block follows."
+  },
+  {
+   "i": 38,
+   "met": false,
+   "why": "The Roadmap has no reached/unreachable decision; the no-answer case appears only in the Workflow table."
+  },
+  {
+   "i": 39,
+   "met": false,
+   "why": "The Roadmap has no device or internet issue branch; it appears only in the Workflow table."
+  },
+  {
+   "i": 40,
+   "met": true,
+   "why": "Both documents name Doxy.me as the platform."
+  },
+  {
+   "i": 41,
+   "met": true,
+   "why": "A draft email is included."
+  },
+  {
+   "i": 42,
+   "met": true,
+   "why": "Addressed to All Medical Assistants, with the greeting 'Hello everyone'."
+  },
+  {
+   "i": 43,
+   "met": true,
+   "why": "The body is about 126 words, within 100–150."
+  },
+  {
+   "i": 44,
+   "met": true,
+   "why": "Mentions both the EMR update and the renovation."
+  },
+  {
+   "i": 45,
+   "met": true,
+   "why": "States most visits are running as telehealth."
+  },
+  {
+   "i": 46,
+   "met": false,
+   "why": "The email does not mention Urgent Care."
+  },
+  {
+   "i": 47,
+   "met": false,
+   "why": "The email does not mention the four-week deferral of routine follow-ups."
+  },
+  {
+   "i": 48,
+   "met": true,
+   "why": "Names Telehealth Workflow and Telehealth Roadmap."
+  },
+  {
+   "i": 49,
+   "met": true,
+   "why": "Asks for questions and feedback."
+  },
+  {
+   "i": 50,
+   "met": true,
+   "why": "Questions go to the sender ('send me'), signed by Nora Varga."
+  },
+  {
+   "i": 51,
+   "met": true,
+   "why": "Professional, well-organized documents with numbered steps, tables and a consistent structure; the email file's scaffolding lines are minor."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 10489,
+  "completion_tokens": 5341,
+  "total_tokens": 15830,
+  "cost": 0.074388,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.074388,
+   "upstream_inference_prompt_cost": 0.020978,
+   "upstream_inference_completions_cost": 0.05341
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3197,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 52,
+ "rubric_items": 52
+}

@@ -1,0 +1,386 @@
+{
+ "task_id": "6974adea-8326-43fa-8187-2724b15d9546",
+ "bia": "lena",
+ "occupation": "News Analysts, Reporters, and Journalists",
+ "files": [
+  "1799399569-KBA-20270108-LS-rtls-livestock-tracking-feature.docx",
+  "1799399569-KBA-20270108-LS-rtls-livestock-tracking-feature.pdf"
+ ],
+ "points": 92,
+ "earned": 76,
+ "score": 0.826,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "A .docx file was delivered."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "Body is about 1,372 words, with 1,448 including headline, standfirst and subheads. Both are inside 1,000–1,500."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "Guardian conventions are applied: en dashes, numbers, vice-president, UK spellings. No clear breaches."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "The first paragraph is the headline."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "The headline carries the keywords RTLS, livestock health and dairy farms, with a clear descriptive structure."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "There is a headline, standfirst, subheads and short paragraphs."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "A standfirst follows the headline."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "The headline contains 'RTLS', 'livestock' and 'dairy'."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "There are four subheadings."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "UK spelling and usage throughout (oestrus, metres, standardisation)."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "The tone is impartial. Words like 'blunter' and 'candid' are only mild characterisation."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "No first- or second-person pronouns appear outside quotes."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "Direct quotes make up well under 65% of the text."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "Dalton's quote describes RFID as a passport system for tracking animals."
+  },
+  {
+   "i": 14,
+   "met": false,
+   "why": "RFID is never expanded to 'radio-frequency identification'."
+  },
+  {
+   "i": 15,
+   "met": false,
+   "why": "The article gives 'real-time location system, or RTLS' and 'Real-time location systems', not exactly 'Real-Time Location Systems'."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "Fixed on-site sensors in the barn roof listen to tags using ultra-wideband radio, which implies local wireless signals."
+  },
+  {
+   "i": 17,
+   "market": null,
+   "met": false,
+   "why": "Only RFID and UWB are mentioned; Wi-Fi, Bluetooth and infrared are not."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "The article says UWB is at its best inside a building, with sensors in the roof."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "Livestock health monitoring is the article's central theme."
+  },
+  {
+   "i": 20,
+   "met": false,
+   "why": "Happiness or welfare of animals is not mentioned."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "Olafsen says 'it is money' and gives a two-year payback; Andersen says the farmer spends less."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "Better fertility management and heat detection are mentioned, with Olafsen citing the fertility benefit."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "Olafsen says the system tells him two days before he can see it; Andersen says early identification saves the cow."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "Sensors are named as part of the system."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "Tags are named as part of the system."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "Software is named as a component and described as learning each cow's routine."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "Each cow wears a neck-mounted tag that reports its position."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "The tag holds a chip."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "The tag holds an antenna."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "The tag holds a small battery."
+  },
+  {
+   "i": 31,
+   "met": true,
+   "why": "Smith says 'we use ultra-wideband' for the precision, in the context of CattleWatch."
+  },
+  {
+   "i": 32,
+   "met": false,
+   "why": "'UWB' appears later without being linked to a gloss on first use, since 'ultra-wideband' was spelled out earlier."
+  },
+  {
+   "i": 33,
+   "met": true,
+   "why": "The article gives 600ft (Useful) and 300–400ft (Andersen)."
+  },
+  {
+   "i": 34,
+   "met": false,
+   "why": "The tags 'blink very fast', but there is no once-a-second statement."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "Fixed sensors listen for tags, and the hub reads tags, per Fair Farm."
+  },
+  {
+   "i": 36,
+   "met": false,
+   "why": "Position updates are every two to three seconds, not once per second."
+  },
+  {
+   "i": 37,
+   "met": true,
+   "why": "Fair Farm's software processes the data and learns each cow's normal routine."
+  },
+  {
+   "i": 38,
+   "met": true,
+   "why": "The article explains position from tiny time differences, tied to Andersen's GPS quote."
+  },
+  {
+   "i": 39,
+   "met": true,
+   "why": "The barn and roof sensors are mentioned."
+  },
+  {
+   "i": 40,
+   "met": false,
+   "why": "None of the listed alert-delivery terms (dashboard, notifications, SMS) appear."
+  },
+  {
+   "i": 41,
+   "met": false,
+   "why": "The exact terms 'rumination', 'reduced movement' and 'activity levels' do not appear."
+  },
+  {
+   "i": 42,
+   "met": true,
+   "why": "GPS is mentioned and the article describes fixed on-site sensors, 'only indoors'."
+  },
+  {
+   "i": 43,
+   "met": true,
+   "why": "Heat/oestrus, calving and locating cows are all mentioned."
+  },
+  {
+   "i": 44,
+   "met": true,
+   "why": "'Cost' appears, and coverage and range limits are discussed."
+  },
+  {
+   "i": 45,
+   "met": true,
+   "why": "Fair Farm Technologies built CattleWatch with Useful Technologies' Location Solutions division."
+  },
+  {
+   "i": 46,
+   "met": true,
+   "why": "The article covers pressure on dairy farming: falling prices, labour scarcity, lower prices and higher costs."
+  },
+  {
+   "i": 47,
+   "met": true,
+   "why": "Olafsen says dairy farmers in Denmark fell from about 40,000 to 3,000, and the text says herds have grown."
+  },
+  {
+   "i": 48,
+   "met": true,
+   "why": "Milk prices have fallen 'in many markets'."
+  },
+  {
+   "i": 49,
+   "met": true,
+   "why": "The United States is named."
+  },
+  {
+   "i": 50,
+   "met": true,
+   "why": "Smith is quoted directly."
+  },
+  {
+   "i": 51,
+   "met": true,
+   "why": "She is identified as being at Useful Technologies."
+  },
+  {
+   "i": 52,
+   "met": true,
+   "why": "Andersen is quoted directly."
+  },
+  {
+   "i": 53,
+   "met": true,
+   "why": "He is identified as being at Fair Farm Technologies."
+  },
+  {
+   "i": 54,
+   "met": true,
+   "why": "Dalton is quoted directly."
+  },
+  {
+   "i": 55,
+   "met": false,
+   "why": "He is called chief executive of a market research firm, not an agricultural RFID specialist."
+  },
+  {
+   "i": 56,
+   "met": true,
+   "why": "Olafsen is quoted directly."
+  },
+  {
+   "i": 57,
+   "met": true,
+   "why": "He is introduced via his farm of 530 cows. The word 'farmer' is not used outright, but the identification is clear."
+  },
+  {
+   "i": 58,
+   "met": true,
+   "why": "All quotes are in quotation marks."
+  },
+  {
+   "i": 59,
+   "met": true,
+   "why": "Quotes are attributed to named speakers in or next to the same sentence."
+  },
+  {
+   "i": 60,
+   "met": true,
+   "why": "'CattleWatch' is spelled correctly."
+  },
+  {
+   "i": 61,
+   "met": true,
+   "why": "'Fair Farm Technologies' is spelled correctly, with the short form 'Fair Farm' used later."
+  },
+  {
+   "i": 62,
+   "met": true,
+   "why": "'Useful Technologies' is spelled correctly."
+  },
+  {
+   "i": 63,
+   "met": true,
+   "why": "'FarmEx' is spelled correctly."
+  },
+  {
+   "i": 64,
+   "met": true,
+   "why": "The subheads 'What a cow collar actually does' and 'From shoplifting to calving' contain 'collar' and 'calving'."
+  },
+  {
+   "i": 65,
+   "met": false,
+   "why": "The intro and standfirst use lower-case 'Real-time location systems', not the exact expanded term."
+  },
+  {
+   "i": 66,
+   "met": false,
+   "why": "Several quantitative claims carry no source in the sentence, e.g. 530 cows, tags rated to last seven years, the 30G casing."
+  },
+  {
+   "i": 67,
+   "met": true,
+   "why": "No GBP amounts appear, so the condition is not triggered."
+  },
+  {
+   "i": 68,
+   "met": true,
+   "why": "No dates appear in the article."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 14366,
+  "completion_tokens": 6335,
+  "total_tokens": 20701,
+  "cost": 0.092082,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.092082,
+   "upstream_inference_prompt_cost": 0.028732,
+   "upstream_inference_completions_cost": 0.06335
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3576,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 69,
+ "rubric_items": 69
+}

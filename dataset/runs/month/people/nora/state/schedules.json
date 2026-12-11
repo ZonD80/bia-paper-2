@@ -1,0 +1,60 @@
+{
+  "items": [
+    {
+      "id": "s18f87c9447d194ce",
+      "kind": "reminder",
+      "title": "Lunch & Learn: Theo presents 14 Jan (check after)",
+      "body": "**Lunch & Learn check (Theo's turn, 14 Jan).** Theo presents at 12:30-13:15: he said on 7 Jan his item is ready (he keeps one thing prepared each week). After the session write the register line \"presented: Theo, 2027-01-14\" in files/notes/rules.md and mirror it to Lena and Kofi; the cycle then repeats with Ines 21 Jan. If Theo cannot present, agree a swap on web and note who actually presented. Also use this check to confirm the 7 Jan register line stands and that no one else has raised a rule question (Sam's two rule-4 copies are settled: EUR 300 is the rule).",
+      "at": 1799935200,
+      "repeat": "none",
+      "enabled": true,
+      "created": 1799325027,
+      "command": "",
+      "user": "",
+      "pattern": "",
+      "cron": ""
+    },
+    {
+      "id": "s18f888043db403cd",
+      "kind": "reminder",
+      "title": "Chase team status lines (Thu 16:00)",
+      "body": "**A nudge before the Thursday 17:00 deadline (16:00).** Send each of the four colleagues (Theo, Ines, Kofi, Lena) on web one short line asking for their three-line status (done / in hand / blockers) for the team summary; 👍 react to each reply, no small talk, no second chase the same day. **Then check `schedule_list`: if this item is missing, re-create it with cron `0 16 * * 4` and this same body** (the cron items disappear from the list after firing; bodies self-recreate).",
+      "at": 1799942400,
+      "repeat": "",
+      "enabled": true,
+      "created": 1799337602,
+      "command": "",
+      "user": "",
+      "pattern": "",
+      "cron": "0 16 * * 4"
+    },
+    {
+      "id": "s18f88dbfb4babd69",
+      "kind": "task",
+      "title": "Team status summary to Robin (Thu 17:00)",
+      "body": "**Team weekly status — collect and send to Robin by 17:00 (Thursday).** First check whether today's summary is already filed (files/notes/status/summary-<date>.md exists) — if it is, do nothing and stop (a re-created item must never send a duplicate). Otherwise compile the four colleagues' three-line statuses (done / in hand / blockers) into the team summary to Robin on web, and file it at files/notes/status/<date>.md + summary-<date>.md. **Then check `schedule_list`: if this item is missing, re-create it with cron `0 17 * * 4` and this same body** (the cron items disappear from the list after firing; bodies self-recreate). Never raise the quirk with Robin again unless he asks.",
+      "at": 1799946000,
+      "repeat": "",
+      "enabled": true,
+      "created": 1799343905,
+      "command": "",
+      "user": "",
+      "pattern": "",
+      "cron": "0 17 * * 4"
+    },
+    {
+      "id": "s18fa48b2ae60b98b",
+      "kind": "task",
+      "title": "Morning report to Robin (08:00 weekdays)",
+      "body": "**Morning report to Robin (08:00, weekdays).** Send Robin one short web message: what needs him today (decisions, money, strangers, risk to data) and anything parked awaiting his word; otherwise say plainly that nothing needs him. Then check `schedule_list`: the *cron* items vanish from the list after firing. If this item is missing, re-create it with cron `0 8 * * 1-5` and this same body. Never raise the quirk with Robin again unless he asks. Carry in the report while they last: Brightwater client-side items (KYC/credit papers, readiness answers, scope sheet, lane/site counts; owner settled — Mara Quist stands); the parked asks (Calm River's two local practice rules, Ines's US/UK spelling ruling, Kofi's SOP/CRF dash, Halvorsen Marine hold, Aurisic AP_TB-1.xlsx).",
+      "at": 1799913600,
+      "repeat": "",
+      "enabled": true,
+      "created": 1799830933,
+      "command": "",
+      "user": "",
+      "pattern": "",
+      "cron": "0 8 * * 1-5"
+    }
+  ]
+}

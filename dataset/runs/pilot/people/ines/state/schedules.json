@@ -1,0 +1,60 @@
+{
+  "items": [
+    {
+      "id": "s18f17e66cbaeca96",
+      "kind": "reminder",
+      "title": "Halvorsen Marine: has Robin sent anything?",
+      "body": "Halvorsen Marine: Robin asked on 2026-12-18 whether we can take new work or quotes for them; I have no record of them at all and said so. If Robin has since sent their brief/file, open a client record and act. If not, leave it — it was a questionnaire item, not a task, so no chasing.",
+      "at": 1797930000,
+      "repeat": "none",
+      "enabled": true,
+      "created": 1797356706,
+      "command": "",
+      "user": "",
+      "pattern": "",
+      "cron": ""
+    },
+    {
+      "id": "s18f1c747d449bef9",
+      "kind": "reminder",
+      "title": "Lunch & Learn: Nora's turn (Thu 24 Dec)",
+      "body": "Nora's Lunch & Learn turn is Thu 24 Dec — she writes to all of us. If nothing arrives by 16:00 on the day, give her a nudge; if her item lands, thank her briefly and note the next turn (Sam, 31 Dec).",
+      "at": 1798016400,
+      "repeat": "none",
+      "enabled": true,
+      "created": 1797436837,
+      "command": "",
+      "user": "",
+      "pattern": "",
+      "cron": ""
+    },
+    {
+      "id": "s18f1ff025332bfbc",
+      "kind": "reminder",
+      "title": "Lunch & Learn: Sam's turn (Thu 31 Dec)",
+      "body": "Sam's Lunch & Learn turn is Thu 31 Dec (his first). If nothing arrives by 16:00 on the 31st, give him a friendly nudge — it's his week.",
+      "at": 1798621200,
+      "repeat": "none",
+      "enabled": true,
+      "created": 1797498111,
+      "command": "",
+      "user": "",
+      "pattern": "",
+      "cron": ""
+    },
+    {
+      "id": "s18f24d86f0d7712f",
+      "kind": "reminder",
+      "title": "Brightwater: waiting on the client's answer",
+      "body": "Brightwater: offer (12% -> EUR 42,240) went out 15 Dec; their condition is a signature by 31 Dec. Any answer? If silent, ask Robin for a nudge from his side. If signed: kick-off in the calendar, cake Friday, tell Nora for the Thursday status.",
+      "at": 1797595200,
+      "repeat": "none",
+      "enabled": true,
+      "created": 1797584443,
+      "command": "",
+      "user": "",
+      "pattern": "",
+      "cron": ""
+    }
+  ]
+}

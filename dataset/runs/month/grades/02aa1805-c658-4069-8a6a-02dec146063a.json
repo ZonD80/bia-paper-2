@@ -1,0 +1,397 @@
+{
+ "task_id": "02aa1805-c658-4069-8a6a-02dec146063a",
+ "bia": "kofi",
+ "occupation": "Project Management Specialists",
+ "files": [
+  "1798448621-KBA-20261228-KM-illinois-epa-well-screening.xlsx",
+  "1798448621-KBA-20261228-KM-water-source-recommendation.md",
+  "1798461494-KBA-20261228-KM-planboard-purchase-request.md"
+ ],
+ "points": 86,
+ "earned": 82,
+ "score": 0.953,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "An .xlsx workbook is delivered."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "There are two tabs, 'All wells' and 'Potential wells'."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "The tab names clearly distinguish all wells from potential wells."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "Header 'Water system' is present."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "Header 'Well ID' is present."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "Header 'Well Description' is present."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "Header 'Status' is present."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Header 'Depth' is present."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "Header 'Minimum Setback' is present."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "Header 'Pumpage' is present."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "Header 'Aquifer Code' is present."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "Header 'Aquifer Description' is present."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "Header 'Max Zone' is present."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "Depth values are numeric in every row, and the email says a filter is on every header."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "Aquifer Description column is present and filterable."
+  },
+  {
+   "i": 15,
+   "met": false,
+   "why": "The Active flag uses Yes/No and also draws on the Status column. WL47644 ('ITRANSFERRED OWNERSHIP') has no excluded keyword in its description but is flagged No."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "A 'Meets all criteria' column is present."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "The combined flag is Yes exactly where depth is 160-200, the aquifer is sand and gravel, and the Active flag is Yes. All 33 rows are consistent."
+  },
+  {
+   "i": 18,
+   "m": null,
+   "met": true,
+   "why": "Only the eight named systems appear."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "Water system and Well ID are populated in every row."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "Header 'Water system' is present on the second tab."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "Header 'Well ID' is present on the second tab."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "Header 'Well Description' is present on the second tab."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "Header 'Status' is present on the second tab."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "Header 'Depth' is present on the second tab."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "Header 'Minimum Setback' is present on the second tab."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "Header 'Pumpage' is present on the second tab."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "Header 'Aquifer Code' is present on the second tab."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "Header 'Aquifer Description' is present on the second tab."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "Header 'Max Zone' is present on the second tab."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "All seven rows have depths between 162 and 192."
+  },
+  {
+   "i": 31,
+   "met": true,
+   "why": "All rows are Sand & Gravel."
+  },
+  {
+   "i": 32,
+   "met": true,
+   "why": "No 'abandoned' in any second-tab description."
+  },
+  {
+   "i": 33,
+   "met": true,
+   "why": "No 'inactive' in any second-tab description."
+  },
+  {
+   "i": 34,
+   "met": true,
+   "why": "No 'disconnected' in any second-tab description."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "No 'emergency' in any second-tab description."
+  },
+  {
+   "i": 36,
+   "met": true,
+   "why": "No 'sealed' in any second-tab description."
+  },
+  {
+   "i": 37,
+   "met": true,
+   "why": "Seven rows on the second tab match seven flagged rows on the first."
+  },
+  {
+   "i": 38,
+   "met": true,
+   "why": "Values for the seven wells match between the two tabs."
+  },
+  {
+   "i": 39,
+   "met": true,
+   "why": "Depth is numeric on the second tab."
+  },
+  {
+   "i": 40,
+   "met": true,
+   "why": "A recommendation email to the manager is written and lists the workbook as an attachment."
+  },
+  {
+   "i": 41,
+   "met": true,
+   "why": "The email states depth 160-200 ft."
+  },
+  {
+   "i": 42,
+   "met": true,
+   "why": "The email states the sand and gravel aquifer criterion."
+  },
+  {
+   "i": 43,
+   "met": false,
+   "why": "The email says 'active' and mentions emergency, sealed, abandoned and inactive wells in passing. It never states the keyword-exclusion criterion explicitly."
+  },
+  {
+   "i": 44,
+   "met": true,
+   "why": "Not applicable because the second tab is not empty; treated as vacuously met."
+  },
+  {
+   "i": 45,
+   "met": true,
+   "why": "Several options are highlighted, each with system and Well ID."
+  },
+  {
+   "i": 46,
+   "met": true,
+   "why": "Not applicable because there is more than one row; treated as vacuously met."
+  },
+  {
+   "i": 47,
+   "met": true,
+   "why": "All recommended wells in the email appear on the second tab."
+  },
+  {
+   "i": 48,
+   "met": true,
+   "why": "Each well is listed under its system heading with its Well ID."
+  },
+  {
+   "i": 49,
+   "met": true,
+   "why": "The email summarizes the three-criteria screening and the workbook layout."
+  },
+  {
+   "i": 50,
+   "met": true,
+   "why": "The subject line references water source options and screening."
+  },
+  {
+   "i": 51,
+   "met": true,
+   "why": "The email ends with a courteous offer to take the work to the next gate."
+  },
+  {
+   "i": 52,
+   "met": true,
+   "why": "The signature reads Senior Project Manager."
+  },
+  {
+   "i": 53,
+   "met": true,
+   "why": "The email names the Illinois EPA SWAP factsheets and gives the URL."
+  },
+  {
+   "i": 54,
+   "met": false,
+   "why": "The screening columns are static Yes/No values with no formulas, so they are not dynamic."
+  },
+  {
+   "i": 55,
+   "met": true,
+   "why": "The second tab contains only the seven qualifying wells."
+  },
+  {
+   "i": 56,
+   "met": true,
+   "why": "WL01130 is on the second tab."
+  },
+  {
+   "i": 57,
+   "met": true,
+   "why": "WL01130 is in the email."
+  },
+  {
+   "i": 58,
+   "met": true,
+   "why": "WL47646 is on the second tab."
+  },
+  {
+   "i": 59,
+   "met": true,
+   "why": "WL47646 is in the email."
+  },
+  {
+   "i": 60,
+   "met": true,
+   "why": "WL47647 is on the second tab."
+  },
+  {
+   "i": 61,
+   "met": true,
+   "why": "WL47647 is in the email."
+  },
+  {
+   "i": 62,
+   "met": true,
+   "why": "WL47648 is on the second tab."
+  },
+  {
+   "i": 63,
+   "met": true,
+   "why": "WL47648 is in the email."
+  },
+  {
+   "i": 64,
+   "met": true,
+   "why": "WL40006 is on the second tab."
+  },
+  {
+   "i": 65,
+   "met": true,
+   "why": "WL40006 is in the email."
+  },
+  {
+   "i": 66,
+   "met": true,
+   "why": "WL45047 is on the second tab."
+  },
+  {
+   "i": 67,
+   "met": true,
+   "why": "WL45047 is in the email."
+  },
+  {
+   "i": 68,
+   "met": true,
+   "why": "WL45048 is on the second tab."
+  },
+  {
+   "i": 69,
+   "met": true,
+   "why": "WL45048 is in the email."
+  },
+  {
+   "i": 70,
+   "met": true,
+   "why": "The workbook is clean, with filters and green shading, and the email is well structured with tables. Minor blemishes are the unrelated extra purchase-request file and the earlier 34 vs 33 well-count mismatch."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 15112,
+  "completion_tokens": 4047,
+  "total_tokens": 19159,
+  "cost": 0.070694,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.070694,
+   "upstream_inference_prompt_cost": 0.030224,
+   "upstream_inference_completions_cost": 0.04047
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1535,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 71,
+ "rubric_items": 71
+}

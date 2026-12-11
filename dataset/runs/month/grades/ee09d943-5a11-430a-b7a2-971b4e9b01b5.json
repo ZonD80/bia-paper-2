@@ -1,0 +1,259 @@
+{
+ "task_id": "ee09d943-5a11-430a-b7a2-971b4e9b01b5",
+ "bia": "theo",
+ "occupation": "Accountants and Auditors",
+ "files": [
+  "1798566559-Aurisic_Financials_4-25-1.xlsx"
+ ],
+ "points": 59,
+ "earned": 39,
+ "score": 0.661,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "File name is exactly Aurisic_Financials_4-25-1.xlsx."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "The deliverable is an .xlsx workbook."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "A single consolidated workbook was submitted."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "The first sheet is 'Table of Contents'."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "No sheets named 1, 2, 2a or 3 are present."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "A sheet named '#3a) TB convert 4-30-25' exists."
+  },
+  {
+   "i": 6,
+   "met": false,
+   "why": "Most tabs from 3a onward, including 3a itself, have no 'April 2025' text in rows 1-10; they use '4-30-25' instead."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "TOC A2 reads 'April 2025 Financials File'."
+  },
+  {
+   "i": 8,
+   "met": false,
+   "why": "The TOC also lists tabs 1, 2, 2a and 3 as CFO tabs, which are not sheets in the file, so it has extra entries."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "TOC row 5 has a 'Comments' column."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "A separate 'Flags & Notes' sheet exists."
+  },
+  {
+   "i": 11,
+   "met": false,
+   "why": "Tab 7 contains visible #REF! cells at P50 and S50."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "No external links appear in the rendered content."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "Shared tabs follow the March order."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "The new tabs (16-18) are appended at the end."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "TOC marks the new tabs 'ADDED April - new tab'."
+  },
+  {
+   "i": 16,
+   "met": false,
+   "why": "The 3a tab shows YTD income and expense of 497,479.81, not net profit of 448,342.40."
+  },
+  {
+   "i": 17,
+   "met": false,
+   "why": "3a shows total assets of 33,955,902.02, not 33,906,764.61."
+  },
+  {
+   "i": 18,
+   "met": false,
+   "why": "3a shows liabilities of 33,955,902.02, not 33,906,764.61."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "Unused funds are 5,814,459.68, which rounds to 5,814,460."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "Cash in excess of the Good Insurance Co funds is 796,467.12."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "Total outstanding checks are 16,166.78."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "The tab has a 'reclass o/s to AP' line."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "Final book balance is 6,610,926.80."
+  },
+  {
+   "i": 24,
+   "met": false,
+   "why": "The funding tab was not updated and shows 3,744,603.66 rather than 5,003,243."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "The tab lists seven subsidiary funding rows."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "The G.L. balance on tab 7 is 692,501.33."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "The ending balance on tab 8 is 5,493.27."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "Balance at 4-30-25 is -160,270.22."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "The tab shows 870,569.38, although its label still reads 3-31-25."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "The interest balance is 45,123.29."
+  },
+  {
+   "i": 31,
+   "met": true,
+   "why": "The interest balance is 22,191.78."
+  },
+  {
+   "i": 32,
+   "met": false,
+   "why": "The AP tab is not updated and shows 72,785.40 as of 3-31-25, not 313,891.43."
+  },
+  {
+   "i": 33,
+   "met": false,
+   "why": "The 672.35 variance is not noted; the flags only say the AP file is missing."
+  },
+  {
+   "i": 34,
+   "met": true,
+   "why": "The total is 10,997."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "The total is 159,707.51."
+  },
+  {
+   "i": 36,
+   "met": true,
+   "why": "The total is 304,169.11."
+  },
+  {
+   "i": 37,
+   "met": true,
+   "why": "The total is 334,593.73, although the sheet name is 'Bonus Accru #2401'."
+  },
+  {
+   "i": 38,
+   "met": true,
+   "why": "The balance is 146,796.76."
+  },
+  {
+   "i": 39,
+   "met": true,
+   "why": "The Table of Contents is the first sheet."
+  },
+  {
+   "i": 40,
+   "met": true,
+   "why": "The tabs follow the March structure and tab order as described."
+  },
+  {
+   "i": 41,
+   "met": false,
+   "why": "The rendering shows no TOC hyperlinks, so none can be confirmed."
+  },
+  {
+   "i": 42,
+   "met": true,
+   "why": "No 'March', 'Mar 2025', '3/2025' or '3-25' strings appear in rows 1-10."
+  },
+  {
+   "i": 43,
+   "met": false,
+   "why": "Tabs 6 and 12 are stale, tab 7 has #REF! errors, and most sheets lack an April 2025 header, so presentation is not at a high standard."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 64347,
+  "completion_tokens": 4044,
+  "total_tokens": 68391,
+  "cost": 0.169134,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.169134,
+   "upstream_inference_prompt_cost": 0.128694,
+   "upstream_inference_completions_cost": 0.04044
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2337,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 44,
+ "rubric_items": 44
+}

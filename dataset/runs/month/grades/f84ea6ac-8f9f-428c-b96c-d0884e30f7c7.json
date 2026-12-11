@@ -1,0 +1,189 @@
+{
+ "task_id": "f84ea6ac-8f9f-428c-b96c-d0884e30f7c7",
+ "bia": "nora",
+ "occupation": "Administrative Services Managers",
+ "files": [
+  "1797325705-KBA-20261215-NV-ai-automation-research-summary.docx"
+ ],
+ "points": 58,
+ "earned": 58,
+ "score": 1.0,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "The implications respond directly to the findings and risks, e.g. reskilling for exposed groups, discretion and quality tracking, oversight funding, and data governance."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "Each study has bulleted implications."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "Each study has bulleted key findings."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "Citations are in APA form with authors, (year), title, journal and volume or issue; a few lack volume details, which is minor."
+  },
+  {
+   "i": 4,
+   "met": false,
+   "why": "The deliverable states all five are open access, so no paywalled sources are evident. The worker's message about reading from mirrors is a doubt but not proof."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "Five articles on AI and automation in government and the impact on administrative work are reviewed."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "The implications address clerical and back-office reskilling, caseworker autonomy, staff shifting to exceptions and monitoring, and HR planning."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "The items listed are relevant to administrative support positions and functions in government."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "A research summary table was produced to inform five-year strategic planning."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "All five are published in peer-reviewed journals."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "A .docx file was delivered."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "The worker describes it as one landscape page and the content is a compact table. The text cannot confirm the page count, but nothing contradicts it."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "The summary is presented as a table."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "Five articles are included."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "There is a Key Findings column for every study."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "The studies were published in 2021 and 2023."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "All studies concern government or public administration (Brazilian federal government, Swedish municipality, Italian public administration, Danish administration, Austria/EU)."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "Each study addresses administrative work, such as clerical roles, RPA caseworker work, administrative decisions and procedures, and clerks' routine tasks."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "Full titles are given."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "Authors are listed."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "The publication year and a Setting line appear for each study."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "The setting names the country, level or sector for each study."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "A Goal line is given for each study."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "Key findings are bulleted."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "Implications are bulleted."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "All five studies sit in one table."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "The articles are open-access and findable through an internet search per the deliverable."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "Cells are broken into separate lines or bullets, so no unbroken block exceeds 60 words."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "The worker states the page is landscape, and the wide three-column table is consistent with that."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "Each study has at least one implication phrased with a directive, such as Plan, Budget, Give, Rank, must, Fund, Require or Match."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 5560,
+  "completion_tokens": 2629,
+  "total_tokens": 8189,
+  "cost": 0.03741,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.03741,
+   "upstream_inference_prompt_cost": 0.01112,
+   "upstream_inference_completions_cost": 0.02629
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1442,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 30,
+ "rubric_items": 30
+}

@@ -1,0 +1,239 @@
+{
+ "task_id": "fccaa4a1-1c39-49ac-b701-55361a19966b",
+ "bia": "sam",
+ "occupation": "Concierges",
+ "files": [
+  "1799226380-KBA-20270106-SO-Early Access Statue of Liberty & Ellis Island Tour.pdf"
+ ],
+ "points": 54,
+ "earned": 50,
+ "score": 0.926,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "Delivered as a PDF."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "Location is given as New York City, United States."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "Duration is stated as 4 hours."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "The Highlights section uses short headed items."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "First group of the day and early access timing are explained."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "A licensed New York City guide is stated."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "Maximum of 25 guests is stated."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Ellis Island is listed in the highlights."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "The Manhattan skyline is listed in the highlights."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "A 'Sites you will visit' list names Liberty Island, the Statue of Liberty and Ellis Island."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "A timed, ordered itinerary runs from 08:15 to 12:30."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "Harbor House, 22 Battery Place, in Battery Park is stated."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "The end point is Ellis Island or the ferry back to Battery Park with the guide."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "Language is given as English."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "Crown access and Pedestal access are listed under Not included."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "Gratuities are listed as not included."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "Hotel pick-up and drop-off is listed as not included."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "Difficulty is stated as moderate."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "The guided portion is 08:30–12:30, which is four hours. The 08:15 meet time is only an early-arrival buffer."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "Eight concrete inclusions are listed."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "The tour begins at Battery Park."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "The guide tells the statue's story from the Parisian workshop to the New York pedestal."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "The Statue of Liberty Museum and the original torch are included."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "The itinerary has a ferry crossing to Ellis Island after the Liberty Island visit."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "The guide gives a guided introduction and walks the group through the arrivals' route, then leaves free time."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "The American Family Immigration History Center is described as having searchable passenger records for family names."
+  },
+  {
+   "i": 26,
+   "met": false,
+   "why": "No cafeteria or food options on Ellis Island are mentioned."
+  },
+  {
+   "i": 27,
+   "met": false,
+   "why": "'Pier A' does not appear in the meeting location."
+  },
+  {
+   "i": 28,
+   "met": false,
+   "why": "No subway or taxi directions are given."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "Tours run rain or shine, and a light waterproof layer is advised."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "An accessibility paragraph covers ramps, lifts and wheelchair users."
+  },
+  {
+   "i": 31,
+   "met": true,
+   "why": "The ferry is included to both islands, the crossing runs both ways, and the ticket covers the return."
+  },
+  {
+   "i": 32,
+   "met": true,
+   "why": "Airport-style security screening is mentioned."
+  },
+  {
+   "i": 33,
+   "met": true,
+   "why": "'Licensed, English-speaking New York City guide' is in the Inclusions list."
+  },
+  {
+   "i": 34,
+   "met": false,
+   "why": "'Expertly guided walking tour' is not listed; only 'Guided visit to the Statue of Liberty (exterior access)' appears."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "A pre-reserved ferry ticket to Liberty Island is listed, alongside guided exterior access."
+  },
+  {
+   "i": 36,
+   "met": true,
+   "why": "Entry to the Ellis Island Immigration Museum is included."
+  },
+  {
+   "i": 37,
+   "met": true,
+   "why": "The official Ellis Island audio guide is included."
+  },
+  {
+   "i": 38,
+   "met": true,
+   "why": "Only clear containers and bottles are allowed through screening, and clear water bottles are advised."
+  },
+  {
+   "i": 39,
+   "met": true,
+   "why": "Clean, structured layout with icons, a photo, the requested section headers and a two-page itinerary. Minor duplicate labels and a 6-page length."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 7750,
+  "completion_tokens": 2622,
+  "total_tokens": 10372,
+  "cost": 0.04172,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.04172,
+   "upstream_inference_prompt_cost": 0.0155,
+   "upstream_inference_completions_cost": 0.02622
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1055,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 40,
+ "rubric_items": 40
+}

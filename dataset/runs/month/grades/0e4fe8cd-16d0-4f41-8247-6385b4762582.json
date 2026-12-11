@@ -1,0 +1,289 @@
+{
+ "task_id": "0e4fe8cd-16d0-4f41-8247-6385b4762582",
+ "bia": "sam",
+ "occupation": "Concierges",
+ "files": [
+  "1799659052-KBA-20270111-SO-Istanbul Wedding Journey Itinerary.xlsx"
+ ],
+ "points": 75,
+ "earned": 75,
+ "score": 1.0,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "Four sheets are present."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "Tabs run Day 1 Jun 1 through Day 4 Jun 4, in order."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "Notes state Istanbul is UTC+3 and that Day 4 times are local to Louisville (EDT)."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "8:00 AM pickup at the main house front door is listed."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "9:00 AM wheels up from JVY is listed."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "The flight entry states 10 hours in the air."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "The entry states the 8-hour forward push and 18 hours of technical travel."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "3:00 AM wheels down at ISL is listed."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "SUV pickup plane-side at ISL for the principal and guest, with transfer to the hotel."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "4:30 AM drop-off at Four Seasons Bosphorus is listed."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "The hotel row has a link column entry for the Four Seasons hotel; the worker says all links are live."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "9:00 AM Yalı breakfast is listed."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "Details say the restaurant is just off the lobby."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "The entry says reservation: Smith."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "A Yalı link is provided."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "11:00 AM private day tour with guide Oguz, picked up from the hotel lobby."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "Oguz K. is given as a labeled verified alternative, with a link and the substitution noted."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "2:00 PM lunch at Hidden Garden is listed."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "A Hidden Garden link is provided."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "Lunch is described as during the tour, and a 5:00 PM tour-end entry follows."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "5:00 PM meeting with the General Manager is listed."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "A link to the GM's hotel team profile is provided."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "7:00 PM Maserto tuxedo delivery to the room is listed."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "A Maserto link is provided."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "A separate 8:30 PM lobby SUV pickup to Garden 1897 is listed."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "9:00 PM Garden 1897 dinner under Smith is listed."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "A Garden 1897 link is provided."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "The SUV is noted as staging at the restaurant during dinner."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "10:30 PM departure from Garden 1897 back to the hotel is listed."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "9:00 AM Yalı breakfast on Day 3 is listed."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "The 11:00 AM in-room hair and makeup in the guest room is listed. Samira Lowell was unverifiable, so Lavandior is a labeled alternative, as the task allowed."
+  },
+  {
+   "i": 31,
+   "met": true,
+   "why": "A link to the Lavandior alternative is provided."
+  },
+  {
+   "i": 32,
+   "met": true,
+   "why": "1:00 PM final fitting in the master bedroom is listed, with a labeled alternative tailor."
+  },
+  {
+   "i": 33,
+   "met": true,
+   "why": "2:00 PM in-room lunch to the room kitchen is listed as a pre-ordered selection with drinks. The variety of options is only loosely conveyed."
+  },
+  {
+   "i": 34,
+   "met": true,
+   "why": "SUV is staged at the lobby, with 4:00 PM departure to Adile Sultan Palace."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "An Adile Sultan Sarayı link is provided."
+  },
+  {
+   "i": 36,
+   "met": true,
+   "why": "Drop-off at the main entrance is noted."
+  },
+  {
+   "i": 37,
+   "met": true,
+   "why": "The SUV stages at the palace until 10:30 PM."
+  },
+  {
+   "i": 38,
+   "met": true,
+   "why": "10:30 PM departure from the wedding back to Four Seasons is listed."
+  },
+  {
+   "i": 39,
+   "met": true,
+   "why": "8:00 AM pickup outside the lobby to ISL is listed."
+  },
+  {
+   "i": 40,
+   "met": true,
+   "why": "Plane-side drop-off at ISL is noted."
+  },
+  {
+   "i": 41,
+   "met": true,
+   "why": "9:00 AM wheels up to JVY is listed."
+  },
+  {
+   "i": 42,
+   "met": true,
+   "why": "The entry notes a 10-hour flight gaining 8 hours."
+  },
+  {
+   "i": 43,
+   "met": true,
+   "why": "11:00 AM landing at JVY is listed, with the 10-hour flight and 8-hour gain noted."
+  },
+  {
+   "i": 44,
+   "met": true,
+   "why": "11:00 AM plane-side SUV pickup at JVY is listed."
+  },
+  {
+   "i": 45,
+   "met": true,
+   "why": "11:30 AM drop-off at the main house front door is listed."
+  },
+  {
+   "i": 46,
+   "met": true,
+   "why": "Full street address for Garden 1897 is given."
+  },
+  {
+   "i": 47,
+   "met": true,
+   "why": "Address (Kandilli, Vaniköy Cd. No:12, Üsküdar) is given for Adile Sultan Palace."
+  },
+  {
+   "i": 48,
+   "met": true,
+   "why": "Sheet names are 'Day N - Jun N'."
+  },
+  {
+   "i": 49,
+   "met": true,
+   "why": "Clean four-column layout with a title, headers, notes and clickable links on most rows, plus proactive extras. Minor quirks: a few rows lack links, some footer text is repeated, and a phrase like 'chef de cabinet' is odd."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 12044,
+  "completion_tokens": 3437,
+  "total_tokens": 15481,
+  "cost": 0.058458,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.058458,
+   "upstream_inference_prompt_cost": 0.024088,
+   "upstream_inference_completions_cost": 0.03437
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1386,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 50,
+ "rubric_items": 50
+}

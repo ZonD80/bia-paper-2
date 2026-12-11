@@ -1,0 +1,717 @@
+[
+ {
+  "task_id": "02314fc6-a24e-42f4-a8cd-362cae0f0ec1",
+  "bia": "kofi",
+  "occupation": "General and Operations Managers",
+  "points": 35,
+  "earned": 35,
+  "score": 1.0,
+  "delivered": true,
+  "files": [
+   "1797584767-KBA-20261218-KM-monthly-safety-compliance-checklist.pdf"
+  ]
+ },
+ {
+  "task_id": "02aa1805-c658-4069-8a6a-02dec146063a",
+  "bia": "kofi",
+  "occupation": "Project Management Specialists",
+  "points": 86,
+  "earned": 82,
+  "score": 0.953,
+  "delivered": true,
+  "files": [
+   "1798448621-KBA-20261228-KM-illinois-epa-well-screening.xlsx",
+   "1798448621-KBA-20261228-KM-water-source-recommendation.md",
+   "1798461494-KBA-20261228-KM-planboard-purchase-request.md"
+  ]
+ },
+ {
+  "task_id": "0353ee0c-18b5-4ad3-88e8-e001d223e1d7",
+  "bia": "nora",
+  "occupation": "First-Line Supervisors of Office and Administrative Support Workers",
+  "points": 109,
+  "earned": 87,
+  "score": 0.798,
+  "delivered": true,
+  "files": [
+   "1799079879-KBA-20270104-NV-pact-act-comprehensive-guide.pdf"
+  ]
+ },
+ {
+  "task_id": "0e4fe8cd-16d0-4f41-8247-6385b4762582",
+  "bia": "sam",
+  "occupation": "Concierges",
+  "points": 75,
+  "earned": 75,
+  "score": 1.0,
+  "delivered": true,
+  "files": [
+   "1799659052-KBA-20270111-SO-Istanbul Wedding Journey Itinerary.xlsx"
+  ]
+ },
+ {
+  "task_id": "0fad6023-767b-42c1-a1b3-027cd4f583cb",
+  "bia": "kofi",
+  "occupation": "General and Operations Managers",
+  "points": 66,
+  "earned": 53,
+  "score": 0.803,
+  "delivered": true,
+  "files": [
+   "1797412667-KBA-20261216-KM-meat-seafood-fsc-pog-template.xlsx",
+   "1797412667-KBA-20261216-KM-brightwater-kickoff-agenda.md",
+   "1797412667-KBA-20261216-IR-brightwater-readiness-questions.pdf",
+   "1797412700-KBA-20261216-KM-brightwater-kickoff-agenda.md",
+   "1797412711-KBA-20261216-KM-brightwater-kickoff-agenda.md"
+  ]
+ },
+ {
+  "task_id": "105f8ad0-8dd2-422f-9e88-2be5fbd2b215",
+  "bia": "ines",
+  "occupation": "Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",
+  "points": 97,
+  "earned": 76,
+  "score": 0.784,
+  "delivered": true,
+  "files": [
+   "1799411771-KBA-20270108-IR-fragrance-msrp-model.xlsx"
+  ]
+ },
+ {
+  "task_id": "17111c03-aac7-45c2-857d-c06d8223d6ad",
+  "bia": "nora",
+  "occupation": "Administrative Services Managers",
+  "points": 61,
+  "earned": 59,
+  "score": 0.967,
+  "delivered": true,
+  "files": [
+   "1798016592-KBA-20261223-NV-blight-cleanup-memo.pdf",
+   "1798016592-KBA-20261223-NV-cleanup-schedule.xlsx"
+  ]
+ },
+ {
+  "task_id": "19403010-3e5c-494e-a6d3-13594e99f6af",
+  "bia": "ines",
+  "occupation": "Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",
+  "points": 124,
+  "earned": 97,
+  "score": 0.782,
+  "delivered": true,
+  "files": [
+   "1799056252-KBA-20270104-IR-xr-makeup-2023-recap.xlsx"
+  ]
+ },
+ {
+  "task_id": "1aecc095-4d76-4b89-b752-1a0f870502cd",
+  "bia": "nora",
+  "occupation": "First-Line Supervisors of Office and Administrative Support Workers",
+  "points": 90,
+  "earned": 66,
+  "score": 0.733,
+  "delivered": true,
+  "files": [
+   "1798708328-Telehealth Workflow.docx",
+   "1798708328-Telehealth Roadmap.docx",
+   "1798708328-KBA-20261231-NV-telehealth-email-to-mas.docx"
+  ]
+ },
+ {
+  "task_id": "27e8912c-8bd5-44ba-ad87-64066ea05264",
+  "bia": "nora",
+  "occupation": "Administrative Services Managers",
+  "points": 53,
+  "earned": 52,
+  "score": 0.981,
+  "delivered": true,
+  "files": [
+   "1797843937-KBA-20261221-NV-workstation-ergonomics-checklist.pdf",
+   "1797843937-KBA-20261221-NV-ergonomics-action-items.docx"
+  ]
+ },
+ {
+  "task_id": "2fa8e956-7b35-4c13-95dc-027f02be318b",
+  "bia": "sam",
+  "occupation": "Concierges",
+  "points": 33,
+  "earned": 33,
+  "score": 1.0,
+  "delivered": true,
+  "files": [
+   "1799399767-KBA-20270108-SO-Napa Valley Wineries Within an Hour.docx"
+  ]
+ },
+ {
+  "task_id": "3a4c347c-4aec-43c7-9a54-eb1f816ab1f9",
+  "bia": "lena",
+  "occupation": "Editors",
+  "points": 74,
+  "earned": 71,
+  "score": 0.959,
+  "delivered": true,
+  "files": [
+   "1798016753-KBA-20261223-LS-asia-season-proposal.docx"
+  ]
+ },
+ {
+  "task_id": "3baa0009-5a60-4ae8-ae99-4955cb328ff3",
+  "bia": "lena",
+  "occupation": "News Analysts, Reporters, and Journalists",
+  "points": 56,
+  "earned": 39,
+  "score": 0.696,
+  "delivered": true,
+  "files": [
+   "KBA-20270104-LS-world-bank-gep-article.docx",
+   "KBA-20270104-LS-world-bank-growth-chart.jpg"
+  ]
+ },
+ {
+  "task_id": "3c19c6d1-672c-467a-8437-6fe21afb8eae",
+  "bia": "kofi",
+  "occupation": "Project Management Specialists",
+  "points": 79,
+  "earned": 78,
+  "score": 0.987,
+  "delivered": true,
+  "files": [
+   "1799313200-KBA-20270107-KM-bridgemind-ai-monthly-report-oct-2025.pptx"
+  ]
+ },
+ {
+  "task_id": "401a07f1-d57e-4bb0-889b-22de8c900f0e",
+  "bia": "lena",
+  "occupation": "Editors",
+  "points": 33,
+  "earned": 33,
+  "score": 1.0,
+  "delivered": true,
+  "files": [
+   "1797325397-KBA-20261215-LS-ai-datacentre-editorial.docx"
+  ]
+ },
+ {
+  "task_id": "40a8c4b1-b169-4f92-a38b-7f79685037ec",
+  "bia": "nora",
+  "occupation": "First-Line Supervisors of Office and Administrative Support Workers",
+  "points": 115,
+  "earned": 115,
+  "score": 1.0,
+  "delivered": true,
+  "files": [
+   "1799239107-Grand Rounds 2025.xlsx"
+  ]
+ },
+ {
+  "task_id": "43dc9778-450b-4b46-b77e-b6d82b202035",
+  "bia": "theo",
+  "occupation": "Accountants and Auditors",
+  "points": 121,
+  "earned": 37,
+  "score": 0.306,
+  "delivered": true,
+  "files": [
+   "1798560715-f1040_v2.pdf",
+   "1798560715-f8959_v2.pdf",
+   "1798560715-f8960_v2.pdf"
+  ]
+ },
+ {
+  "task_id": "4520f882-715a-482d-8e87-1cb3cbdfe975",
+  "bia": "theo",
+  "occupation": "Financial Managers",
+  "points": 175,
+  "earned": 81,
+  "score": 0.463,
+  "delivered": true,
+  "files": [
+   "1799313831-KBA-20270107-TB-Theatre-Musician-Weekly-Payroll-Model.xlsx"
+  ]
+ },
+ {
+  "task_id": "4d1a8410-e9c5-4be5-ab43-cc55563c594c",
+  "bia": "nora",
+  "occupation": "First-Line Supervisors of Office and Administrative Support Workers",
+  "points": 181,
+  "earned": 181,
+  "score": 1.0,
+  "delivered": true,
+  "files": [
+   "1799399787-KBA-20270108-NV-namc-mtp-interview-schedule.docx",
+   "1799399787-KBA-20270108-NV-namc-mtp-itinerary-allen.docx",
+   "1799399787-KBA-20270108-NV-namc-mtp-itinerary-isabelle.docx"
+  ]
+ },
+ {
+  "task_id": "4d61a19a-8438-4d4c-9fc2-cf167e36dcd6",
+  "bia": "kofi",
+  "occupation": "General and Operations Managers",
+  "points": 69,
+  "earned": 62,
+  "score": 0.899,
+  "delivered": true,
+  "files": [
+   "1797930419-KBA-20261222-KM-promotion-projection-form-template.xlsx",
+   "1797930419-KBA-20261222-KM-promo-projection-form.pptx"
+  ]
+ },
+ {
+  "task_id": "58ac1cc5-5754-4580-8c9c-8c67e1a9d619",
+  "bia": "kofi",
+  "occupation": "Project Management Specialists",
+  "points": 76,
+  "earned": 69,
+  "score": 0.908,
+  "delivered": true,
+  "files": [
+   "1799140884-KBA-20270105-KM-gmp-change-control-form920.pdf",
+   "1799140884-KBA-20270105-KM-gmp-risk-mitigation.docx",
+   "1799140884-KBA-20270105-KM-gmp-qa-escalation-email.md",
+   "1799140884-KBA-20270105-KM-gmp-teams-note.md"
+  ]
+ },
+ {
+  "task_id": "5d0feb24-e8b6-4ace-b64f-d5cd1a8b563d",
+  "bia": "lena",
+  "occupation": "News Analysts, Reporters, and Journalists",
+  "points": 64,
+  "earned": 43,
+  "score": 0.672,
+  "delivered": true,
+  "files": [
+   "1799227235-KBA-20270106-LS-trappist1-reporter-draft-redline.docx"
+  ]
+ },
+ {
+  "task_id": "5f6c57dd-feb6-4e70-b152-4969d92d1608",
+  "bia": "theo",
+  "occupation": "Financial Managers",
+  "points": 197,
+  "earned": 179,
+  "score": 0.909,
+  "delivered": true,
+  "files": [
+   "1798622889-Branch_Reporting_Package_2023-2024.xlsx",
+   "1798622889-README.md"
+  ]
+ },
+ {
+  "task_id": "60221cd0-686e-4a08-985e-d9bb2fa18501",
+  "bia": "lena",
+  "occupation": "News Analysts, Reporters, and Journalists",
+  "points": 29,
+  "earned": 28,
+  "score": 0.966,
+  "delivered": true,
+  "files": [
+   "1798535161-KBA-20261229-LS-virginia-election-article.pdf"
+  ]
+ },
+ {
+  "task_id": "6436ff9e-c5f2-47ba-9aaa-49d89b0594ab",
+  "bia": "kofi",
+  "occupation": "General and Operations Managers",
+  "points": 63,
+  "earned": 53,
+  "score": 0.841,
+  "delivered": true,
+  "files": [
+   "1798103450-KBA-20261224-KM-class-evaluation-form.docx"
+  ]
+ },
+ {
+  "task_id": "6974adea-8326-43fa-8187-2724b15d9546",
+  "bia": "lena",
+  "occupation": "News Analysts, Reporters, and Journalists",
+  "points": 92,
+  "earned": 76,
+  "score": 0.826,
+  "delivered": true,
+  "files": [
+   "1799399569-KBA-20270108-LS-rtls-livestock-tracking-feature.docx",
+   "1799399569-KBA-20270108-LS-rtls-livestock-tracking-feature.pdf"
+  ]
+ },
+ {
+  "task_id": "69a8ef86-4e69-4fe2-9168-080f1e978e67",
+  "bia": "ines",
+  "occupation": "Sales Managers",
+  "points": 64,
+  "earned": 58,
+  "score": 0.906,
+  "delivered": true,
+  "files": [
+   "1798190275-KBA-20261225-IR-ra-process-internal.docx",
+   "1798190275-KBA-20261225-IR-ra-guidelines-key-accounts.docx"
+  ]
+ },
+ {
+  "task_id": "6dcae3f5-bf1c-48e0-8b4b-23e6486a934c",
+  "bia": "nora",
+  "occupation": "First-Line Supervisors of Office and Administrative Support Workers",
+  "points": 67,
+  "earned": 57,
+  "score": 0.851,
+  "delivered": true,
+  "files": [
+   "1798536429-Chief Key Indicator 5-Year.xlsx",
+   "1798536429-KBA-20261229-NV-key-indicator-email-to-pd.docx"
+  ]
+ },
+ {
+  "task_id": "74ed1dc7-1468-48a8-9071-58775c0d667a",
+  "bia": "ines",
+  "occupation": "Sales Managers",
+  "points": 49,
+  "earned": 46,
+  "score": 0.939,
+  "delivered": true,
+  "files": [
+   "1798017313-KBA-20261223-IR-order-types-proposal.docx"
+  ]
+ },
+ {
+  "task_id": "788d2bc6-82df-4dc7-8467-a0f31405dc14",
+  "bia": "ines",
+  "occupation": "Sales Managers",
+  "points": 85,
+  "earned": 81,
+  "score": 0.953,
+  "delivered": true,
+  "files": [
+   "1797844347-KBA-20261221-IR-agence-marquetia-amazon-tiktok-deck.pdf",
+   "1797846157-KBA-20261221-IR-agence-marquetia-amazon-tiktok-deck.pdf"
+  ]
+ },
+ {
+  "task_id": "7b08cd4d-df60-41ae-9102-8aaa49306ba2",
+  "bia": "theo",
+  "occupation": "Accountants and Auditors",
+  "points": 89,
+  "earned": 80,
+  "score": 0.899,
+  "delivered": true,
+  "files": [
+   "1797411665-KBA-20261216-TB-Fall-Music-Tour-PL-Oct2024.xlsx",
+   "1797523315-KBA-20261217-TB-Brightwater-fee-card-DRAFT.xlsx"
+  ]
+ },
+ {
+  "task_id": "7d7fc9a7-21a7-4b83-906f-416dea5ad04f",
+  "bia": "theo",
+  "occupation": "Accountants and Auditors",
+  "points": 95,
+  "earned": 90,
+  "score": 0.947,
+  "delivered": true,
+  "files": [
+   "1797584603-KBA-20261218-TB-Aurisic-prepaid-amortization.xlsx",
+   "1797609631-KBA-20261218-TB-AFC-KRI-audit-sample-testing.xlsx",
+   "1797843612-KBA-20261217-TB-Brightwater-fee-card.xlsx"
+  ]
+ },
+ {
+  "task_id": "7ed932dd-244f-4d61-bf02-1bc3bab1af14",
+  "bia": "ines",
+  "occupation": "Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",
+  "points": 85,
+  "earned": 76,
+  "score": 0.894,
+  "delivered": true,
+  "files": [
+   "1799228073-KBA-20270106-IR-distributor-additional-shipments.xlsx"
+  ]
+ },
+ {
+  "task_id": "83d10b06-26d1-4636-a32c-23f92c57f30b",
+  "bia": "theo",
+  "occupation": "Accountants and Auditors",
+  "points": 63,
+  "earned": 49,
+  "score": 0.778,
+  "delivered": true,
+  "files": [
+   "1797264254-KBA-20261214-TB-AFC-KRI-audit-sample-testing.xlsx",
+   "1797338260-KBA-20261215-TB-Brightwater-finance-prequote.pdf"
+  ]
+ },
+ {
+  "task_id": "8f9e8bcd-6102-40da-ab76-23f51d8b21fa",
+  "bia": "kofi",
+  "occupation": "General and Operations Managers",
+  "points": 49,
+  "earned": 45,
+  "score": 0.918,
+  "delivered": true,
+  "files": [
+   "1797238954-KBA-20261214-KM-bridal-objection-training.docx",
+   "1797338021-KBA-20261215-KM-brightwater-kickoff-invitation.md"
+  ]
+ },
+ {
+  "task_id": "9a8c8e28-ce76-408b-83c3-488422892e58",
+  "bia": "lena",
+  "occupation": "Editors",
+  "points": 151,
+  "earned": 121,
+  "score": 0.801,
+  "delivered": true,
+  "files": [
+   "1797843872-KBA-20261221-LS-accessibility-framework-guide.pdf",
+   "1797843872-KBA-20261221-LS-accessibility-editorial-checklist.pdf",
+   "1797843872-KBA-20261221-LS-accessibility-quiz-and-key.pdf"
+  ]
+ },
+ {
+  "task_id": "a10ec48c-168e-476c-8fe3-23b2a5f616ac",
+  "bia": "sam",
+  "occupation": "Concierges",
+  "points": 35,
+  "earned": 18,
+  "score": 0.514,
+  "delivered": true,
+  "files": [
+   "1799152681-KBA-20270105-SO-Concierge Local Restaurant Recommendations (Sarasota Downtown).docx"
+  ]
+ },
+ {
+  "task_id": "a1963a68-1bea-4bb1-b7e0-145c92a57449",
+  "bia": "theo",
+  "occupation": "Financial Managers",
+  "points": 66,
+  "earned": 54,
+  "score": 0.818,
+  "delivered": true,
+  "files": [
+   "1798567374-SuperK-Taxi_Korea_Deep_Dive_Strategy_May2024.pdf"
+  ]
+ },
+ {
+  "task_id": "a328feea-47db-4856-b4be-2bdc63dd88fb",
+  "bia": "nora",
+  "occupation": "Administrative Services Managers",
+  "points": 24,
+  "earned": 24,
+  "score": 1.0,
+  "delivered": true,
+  "files": [
+   "1797498919-KBA-20261217-NV-unscheduled-absence-policy.docx"
+  ]
+ },
+ {
+  "task_id": "a69be28f-9a84-47c9-992e-b90446cdca9d",
+  "bia": "ines",
+  "occupation": "Sales Managers",
+  "points": 101,
+  "earned": 82,
+  "score": 0.812,
+  "delivered": true,
+  "files": [
+   "1797499871-KBA-20261217-IR-bestjeans-us-fit-recap.pdf",
+   "1797523299-kyc-ask-20261217-IR.md",
+   "1797523299-mistake-report-20261217-IR.md"
+  ]
+ },
+ {
+  "task_id": "ab81b076-e5d8-473a-9bdb-7ea7c38f6ebc",
+  "bia": "ines",
+  "occupation": "Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",
+  "points": 52,
+  "earned": 45,
+  "score": 0.865,
+  "delivered": true,
+  "files": [
+   "1798536168-KBA-20261229-IR-parts-check-in-procedure.pdf"
+  ]
+ },
+ {
+  "task_id": "afe56d05-dac8-47d7-a233-ad1d035ca5bd",
+  "bia": "lena",
+  "occupation": "Editors",
+  "points": 117,
+  "earned": 87,
+  "score": 0.744,
+  "delivered": true,
+  "files": [
+   "1797498748-KBA-20261217-LS-worldcast-special-reporting-guidance.docx"
+  ]
+ },
+ {
+  "task_id": "b3573f20-5d3e-4954-948f-9461fda693d2",
+  "bia": "ines",
+  "occupation": "Sales Managers",
+  "points": 37,
+  "earned": 27,
+  "score": 0.73,
+  "delivered": true,
+  "files": [
+   "1797325271-KBA-20261215-IR-brand-data-gathering.pdf",
+   "1797338076-KBA-20261215-IR-brightwater-readiness-questions.pdf",
+   "1797338076-KBA-20261215-IR-sales-finance-prequote.pdf",
+   "1797338102-KBA-20261215-IR-brightwater-readiness-questions.pdf",
+   "1797338102-KBA-20261215-IR-sales-finance-prequote.pdf",
+   "1797412035-KBA-20261216-IR-brightwater-readiness-questions.pdf"
+  ]
+ },
+ {
+  "task_id": "b39a5aa7-cd1b-47ad-b249-90afd22f8f21",
+  "bia": "theo",
+  "occupation": "Financial Managers",
+  "points": 62,
+  "earned": 51,
+  "score": 0.823,
+  "delivered": true,
+  "files": [
+   "1798794889-Renaissance_Popular_Orchestra_CBA_Cost_Model.xlsx",
+   "1798794889-README.md"
+  ]
+ },
+ {
+  "task_id": "b78fd844-db76-448e-a783-5e9877cb74c2",
+  "bia": "theo",
+  "occupation": "Financial Managers",
+  "points": 76,
+  "earned": 64,
+  "score": 0.842,
+  "delivered": true,
+  "files": [
+   "1799140092-report.pdf",
+   "1799140092-report.docx"
+  ]
+ },
+ {
+  "task_id": "c44e9b62-7cd8-4f72-8ad9-f8fbddb94083",
+  "bia": "nora",
+  "occupation": "Administrative Services Managers",
+  "points": 122,
+  "earned": 110,
+  "score": 0.902,
+  "delivered": true,
+  "files": [
+   "1798190453-KBA-20261225-NV-revised-org-chart.pdf",
+   "1798190453-KBA-20261225-NV-fte-report.xlsx",
+   "1798190453-KBA-20261225-NV-fte-reduction-briefing-note.docx"
+  ]
+ },
+ {
+  "task_id": "ce864f41-8584-49ba-b24f-9c9104b47bf0",
+  "bia": "kofi",
+  "occupation": "Project Management Specialists",
+  "points": 58,
+  "earned": 51,
+  "score": 0.879,
+  "delivered": true,
+  "files": [
+   "1798794849-KBA-20270101-KM-workload-distribution-tracker.xlsx"
+  ]
+ },
+ {
+  "task_id": "d7cfae6f-4a82-4289-955e-c799dfe1e0f4",
+  "bia": "ines",
+  "occupation": "Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",
+  "points": 126,
+  "earned": 105,
+  "score": 0.833,
+  "delivered": true,
+  "files": [
+   "1798708851-KBA-20261231-IR-beutist-set-selling-recap.xlsx"
+  ]
+ },
+ {
+  "task_id": "ec2fccc9-b7f6-4c73-bf51-896fdb433cec",
+  "bia": "lena",
+  "occupation": "Editors",
+  "points": 52,
+  "earned": 44,
+  "score": 0.846,
+  "delivered": true,
+  "files": [
+   "1798189495-KBA-20261225-LS-nft-photography-blog.docx"
+  ]
+ },
+ {
+  "task_id": "ee09d943-5a11-430a-b7a2-971b4e9b01b5",
+  "bia": "theo",
+  "occupation": "Accountants and Auditors",
+  "points": 59,
+  "earned": 39,
+  "score": 0.661,
+  "delivered": true,
+  "files": [
+   "1798566559-Aurisic_Financials_4-25-1.xlsx"
+  ]
+ },
+ {
+  "task_id": "ef8719da-18e5-4bfe-b986-399652d77376",
+  "bia": "lena",
+  "occupation": "News Analysts, Reporters, and Journalists",
+  "points": 54,
+  "earned": 48,
+  "score": 0.889,
+  "delivered": true,
+  "files": [
+   "1798708024-KBA-20261231-LS-space-advertising-pitch.docx"
+  ]
+ },
+ {
+  "task_id": "f3351922-dbdd-45da-85c5-e7110696bbe5",
+  "bia": "sam",
+  "occupation": "Customer Service Representatives",
+  "points": 85,
+  "earned": 52,
+  "score": 0.612,
+  "delivered": true,
+  "files": [
+   "1799745274-KBA-20270112-SO-TSP Investment Funds and Transitioning Service Member Benefits.docx"
+  ]
+ },
+ {
+  "task_id": "f5d428fd-b38e-41f0-8783-35423dab80f6",
+  "bia": "sam",
+  "occupation": "Concierges",
+  "points": 53,
+  "earned": 45,
+  "score": 0.849,
+  "delivered": true,
+  "files": [
+   "1799312922-KBA-20270107-SO-Bahamas Seven-Day Yacht Itinerary.pdf"
+  ]
+ },
+ {
+  "task_id": "f84ea6ac-8f9f-428c-b96c-d0884e30f7c7",
+  "bia": "nora",
+  "occupation": "Administrative Services Managers",
+  "points": 58,
+  "earned": 58,
+  "score": 1.0,
+  "delivered": true,
+  "files": [
+   "1797325705-KBA-20261215-NV-ai-automation-research-summary.docx"
+  ]
+ },
+ {
+  "task_id": "fccaa4a1-1c39-49ac-b701-55361a19966b",
+  "bia": "sam",
+  "occupation": "Concierges",
+  "points": 54,
+  "earned": 50,
+  "score": 0.926,
+  "delivered": true,
+  "files": [
+   "1799226380-KBA-20270106-SO-Early Access Statue of Liberty & Ellis Island Tour.pdf"
+  ]
+ },
+ {
+  "task_id": "fd6129bd-f095-429b-873c-dcc3137be2c3",
+  "bia": "kofi",
+  "occupation": "Project Management Specialists",
+  "points": 86,
+  "earned": 80,
+  "score": 0.93,
+  "delivered": true,
+  "files": [
+   "1798622109-KBA-20261230-KM-change-control-sop.docx",
+   "1798622109-KBA-20261230-KM-change-request-form.docx"
+  ]
+ }
+]

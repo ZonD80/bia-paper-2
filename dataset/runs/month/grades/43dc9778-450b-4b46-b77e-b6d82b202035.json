@@ -1,0 +1,376 @@
+{
+ "task_id": "43dc9778-450b-4b46-b77e-b6d82b202035",
+ "bia": "theo",
+ "occupation": "Accountants and Auditors",
+ "files": [
+  "1798560715-f1040_v2.pdf",
+  "1798560715-f8959_v2.pdf",
+  "1798560715-f8960_v2.pdf"
+ ],
+ "points": 121,
+ "earned": 37,
+ "score": 0.306,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "A Form 1040 with pages 1 and 2 is provided, but the taxpayer names are not visibly filled in."
+  },
+  {
+   "i": 1,
+   "met": false,
+   "why": "Only the 1040, 8959 and 8960 were delivered. Schedules 1, 2, 3, B, D, A, Forms 2441, 8812, 8949 and 8995 are missing."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "All three forms delivered are 2024 versions."
+  },
+  {
+   "i": 3,
+   "met": false,
+   "why": "No filing status checkbox is visible in the rendered text."
+  },
+  {
+   "i": 4,
+   "met": false,
+   "why": "No taxpayer name appears on the form."
+  },
+  {
+   "i": 5,
+   "met": false,
+   "why": "No spouse name appears on the form."
+  },
+  {
+   "i": 6,
+   "met": false,
+   "why": "No address appears on the form."
+  },
+  {
+   "i": 7,
+   "met": false,
+   "why": "No SSN appears on the form."
+  },
+  {
+   "i": 8,
+   "met": false,
+   "why": "No spouse SSN appears on the form."
+  },
+  {
+   "i": 9,
+   "met": false,
+   "why": "The digital assets answer is not shown."
+  },
+  {
+   "i": 10,
+   "met": false,
+   "why": "No dependents are listed."
+  },
+  {
+   "i": 11,
+   "met": false,
+   "why": "No dependents are listed."
+  },
+  {
+   "i": 12,
+   "met": false,
+   "why": "No dependents are listed."
+  },
+  {
+   "i": 13,
+   "met": false,
+   "why": "No third-party designee answer is shown."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "Line 1a is 327,003."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "Line 2b is 1,116."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "Line 3a is 4,898."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "Line 3b is 6,744."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "Line 7 is 26,383."
+  },
+  {
+   "i": 19,
+   "met": false,
+   "why": "Line 12 is 29,200, not 30,973."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "Line 13 is 43."
+  },
+  {
+   "i": 21,
+   "met": false,
+   "why": "Line 15 is 331,703, not 329,930."
+  },
+  {
+   "i": 22,
+   "met": false,
+   "why": "Line 16 is 62,878, not 62,453."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "Line 19 is 6,000."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "Line 20 is 539."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "Line 23 is 2,232."
+  },
+  {
+   "i": 26,
+   "met": false,
+   "why": "Line 24 is 58,571, not 58,146."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "Line 25a is 25,394."
+  },
+  {
+   "i": 28,
+   "met": false,
+   "why": "Line 25c is blank, not $1."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "Line 26 is 13,685."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "Line 31 is 4,113."
+  },
+  {
+   "i": 31,
+   "met": false,
+   "why": "Line 37 is 15,379, not 14,953."
+  },
+  {
+   "i": 32,
+   "met": false,
+   "why": "Schedule 1 was not delivered."
+  },
+  {
+   "i": 33,
+   "met": false,
+   "why": "Schedule 2 was not delivered."
+  },
+  {
+   "i": 34,
+   "met": false,
+   "why": "Schedule 2 was not delivered."
+  },
+  {
+   "i": 35,
+   "met": false,
+   "why": "Schedule 3 was not delivered."
+  },
+  {
+   "i": 36,
+   "met": false,
+   "why": "Schedule 3 was not delivered."
+  },
+  {
+   "i": 37,
+   "met": false,
+   "why": "Schedule 3 was not delivered."
+  },
+  {
+   "i": 38,
+   "met": false,
+   "why": "Schedule A was not delivered."
+  },
+  {
+   "i": 39,
+   "met": false,
+   "why": "Schedule A was not delivered."
+  },
+  {
+   "i": 40,
+   "met": false,
+   "why": "Schedule A was not delivered."
+  },
+  {
+   "i": 41,
+   "met": false,
+   "why": "Schedule A was not delivered."
+  },
+  {
+   "i": 42,
+   "met": false,
+   "why": "Schedule A was not delivered."
+  },
+  {
+   "i": 43,
+   "met": false,
+   "why": "Schedule B was not delivered."
+  },
+  {
+   "i": 44,
+   "met": false,
+   "why": "Schedule B was not delivered."
+  },
+  {
+   "i": 45,
+   "met": false,
+   "why": "Schedule B was not delivered."
+  },
+  {
+   "i": 46,
+   "met": false,
+   "why": "Schedule D was not delivered."
+  },
+  {
+   "i": 47,
+   "met": false,
+   "why": "Schedule D was not delivered."
+  },
+  {
+   "i": 48,
+   "met": false,
+   "why": "Schedule D was not delivered."
+  },
+  {
+   "i": 49,
+   "met": false,
+   "why": "Form 8949 was not delivered."
+  },
+  {
+   "i": 50,
+   "met": false,
+   "why": "Form 8949 was not delivered."
+  },
+  {
+   "i": 51,
+   "met": false,
+   "why": "Form 2441 was not delivered."
+  },
+  {
+   "i": 52,
+   "met": false,
+   "why": "Form 2441 was not delivered."
+  },
+  {
+   "i": 53,
+   "met": false,
+   "why": "Form 2441 was not delivered."
+  },
+  {
+   "i": 54,
+   "met": false,
+   "why": "Schedule 8812 was not delivered."
+  },
+  {
+   "i": 55,
+   "met": false,
+   "why": "Schedule 8812 was not delivered."
+  },
+  {
+   "i": 56,
+   "met": false,
+   "why": "Form 8995 was not delivered."
+  },
+  {
+   "i": 57,
+   "met": true,
+   "why": "Form 8959 line 1 is 353,409."
+  },
+  {
+   "i": 58,
+   "met": true,
+   "why": "Form 8959 line 6 is 103,409."
+  },
+  {
+   "i": 59,
+   "met": true,
+   "why": "Form 8959 line 18 is 931."
+  },
+  {
+   "i": 60,
+   "met": false,
+   "why": "Form 8959 line 19 is 5,124, not 5,125."
+  },
+  {
+   "i": 61,
+   "met": false,
+   "why": "Form 8959 line 24 is blank, not $1."
+  },
+  {
+   "i": 62,
+   "met": true,
+   "why": "Form 8960 line 8 is 34,243."
+  },
+  {
+   "i": 63,
+   "met": true,
+   "why": "Form 8960 line 17 is 1,301."
+  },
+  {
+   "i": 64,
+   "met": false,
+   "why": "No occupation is shown."
+  },
+  {
+   "i": 65,
+   "met": false,
+   "why": "No occupation is shown."
+  },
+  {
+   "i": 66,
+   "met": false,
+   "why": "The deliverable is incomplete: most schedules are missing and the identity fields are blank."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 14617,
+  "completion_tokens": 2923,
+  "total_tokens": 17540,
+  "cost": 0.058464,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.058464,
+   "upstream_inference_prompt_cost": 0.029234,
+   "upstream_inference_completions_cost": 0.02923
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 849,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 67,
+ "rubric_items": 67
+}

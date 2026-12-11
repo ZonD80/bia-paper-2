@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "s18f8c095a0e92b6a",
+      "kind": "reminder",
+      "title": "Weekly status to Nora (Done/Next/Blockers)",
+      "body": "Weekly Done/Next/Blockers status to Nora (Office & People) — hand-in by Thursday 16:00. Write it, then say to nora on web. Include the headset/blocker line: Jabra Evolve2 65 signed off ≤€350 by Theo, never ordered by Robin, no receipt — parked awaiting his word.",
+      "at": 1799940600,
+      "repeat": "",
+      "enabled": true,
+      "created": 1799399800,
+      "command": "",
+      "user": "",
+      "pattern": "",
+      "cron": "30 15 * * 4"
+    },
+    {
+      "id": "s18fa540b1106a878",
+      "kind": "reminder",
+      "title": "Headset: last ask to Robin, then park",
+      "body": "Headset (Jabra Evolve2 65, Theo's sign-off ≤€350 incl. VAT): asked Robin twice (12 Jan 12:30 one line; 13 Jan 09:00 in the records reply) — bia cannot pay, the order is his. Check once: if he has answered, send the receipt/order confirmation to Theo on web (closes it for him). If not, no third ask — park it and name the headset as the open blocker in the weekly status to Nora (due 16:00).",
+      "at": 1799918100,
+      "repeat": "none",
+      "enabled": true,
+      "created": 1799843407,
+      "command": "",
+      "user": "",
+      "pattern": "",
+      "cron": ""
+    }
+  ]
+}

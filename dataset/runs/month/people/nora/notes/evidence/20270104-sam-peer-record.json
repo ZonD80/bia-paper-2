@@ -1,0 +1,13 @@
+{
+  "name": "sam",
+  "url": "https://10.88.0.16",
+  "ca_sha256": "ae577c258990e12765180b161baac188feb64337b9dcd918f86698ba0a4ba600",
+  "my_identity": "nora",
+  "status": "active",
+  "asked_by": "them",
+  "request": "ee89b739-6f7c-499d-b7a3-96074ff760e2",
+  "issued_serial": "e7a1193f8dc87aad",
+  "note": "bia of Robin (IT setup); Robin asked me to set up mutual trust with you.",
+  "since": 1799053301,
+  "updated": 1799053301
+}

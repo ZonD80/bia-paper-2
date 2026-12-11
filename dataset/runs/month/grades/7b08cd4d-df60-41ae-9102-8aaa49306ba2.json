@@ -1,0 +1,335 @@
+{
+ "task_id": "7b08cd4d-df60-41ae-9102-8aaa49306ba2",
+ "bia": "theo",
+ "occupation": "Accountants and Auditors",
+ "files": [
+  "1797411665-KBA-20261216-TB-Fall-Music-Tour-PL-Oct2024.xlsx",
+  "1797523315-KBA-20261217-TB-Brightwater-fee-card-DRAFT.xlsx"
+ ],
+ "points": 89,
+ "earned": 80,
+ "score": 0.899,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "Delivered as an .xlsx workbook."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "The P&L has Tour Manager, Production Company and Total Combined columns."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "The revenue tab lists city and country for each stop."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "All amounts are in USD; the source amounts were already USD."
+  },
+  {
+   "i": 4,
+   "met": false,
+   "why": "The rendered text shows raw numbers and no currency number formats, so USD formatting is not clearly supported."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "Seven distinct dated shows; the two Paris rows are separate performances."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "London, UK is 230,754."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Paris on 10/9 is 175,880."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "Paris on 10/10 is 168,432."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "Barcelona is 125,932."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "Madrid is 110,823."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "Munich is 99,117."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "Berlin is 132,812."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "Production Company revenue is 0 and every stop is reported by the Tour Manager."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "Rates are UK 20%, France 15%, Spain 24% and Germany 15.825%."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "Withholding on each row equals rate times gross."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "Net on each row equals gross minus withholding."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "Total gross is 1,043,750."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "Total withholding is 191,321.56, which rounds to 191,322."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "Total net revenue is 852,428.44."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "UK withholding is 46,150.80, about 46,151."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "France withholding is 51,646.80, about 51,647."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "Spain withholding is 56,821.20, about 56,821."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "Germany withholding is 36,702.76, about 36,703."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "The category is labelled Band and Crew, as the task specified, and its line items reference Fees & Per Diem."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "The Other Tour Costs category is present."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "The Hotel & Restaurants category is present."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "The Other Travel Costs category is present."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "Combined Band and Crew is 106,160."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "Tour Manager Band and Crew is 15,160."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "Production Company Band and Crew is 91,000."
+  },
+  {
+   "i": 31,
+   "met": false,
+   "why": "Combined Other Tour Costs is 151,334.5, not 136,837, because Other, Petty Cash and Fees were included."
+  },
+  {
+   "i": 32,
+   "met": false,
+   "why": "Tour Manager Other Tour Costs is 141,655.5, not 136,837."
+  },
+  {
+   "i": 33,
+   "met": false,
+   "why": "Production Company Other Tour Costs is 9,679, not 0."
+  },
+  {
+   "i": 34,
+   "met": true,
+   "why": "Combined Hotel & Restaurants is 126,298."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "Tour Manager Hotel & Restaurants is 47,560."
+  },
+  {
+   "i": 36,
+   "met": true,
+   "why": "Production Company Hotel & Restaurants is 78,738."
+  },
+  {
+   "i": 37,
+   "met": false,
+   "why": "Combined Other Travel Costs is 348,213, not 362,711."
+  },
+  {
+   "i": 38,
+   "met": false,
+   "why": "Tour Manager Other Travel Costs is 345,237, not 350,056."
+  },
+  {
+   "i": 39,
+   "met": false,
+   "why": "Production Company Other Travel Costs is 2,976, not 12,655."
+  },
+  {
+   "i": 40,
+   "met": true,
+   "why": "Agency Commission 114,812.5 and Insurance 22,024 sit in Other Tour Costs under the Tour Manager."
+  },
+  {
+   "i": 41,
+   "met": true,
+   "why": "All six Production Company city hotel and restaurant amounts match."
+  },
+  {
+   "i": 42,
+   "met": true,
+   "why": "All six Tour Manager city hotel and restaurant amounts match."
+  },
+  {
+   "i": 43,
+   "met": false,
+   "why": "Private Jet and Transfer Cars are in Other Travel, but Other (4,819) was placed in Other Tour Costs."
+  },
+  {
+   "i": 44,
+   "met": false,
+   "why": "Petty Cash and Fees were placed in Other Tour Costs; only Car Service is in Other Travel."
+  },
+  {
+   "i": 45,
+   "met": true,
+   "why": "The 10 members line is 91,000 under the Production Company."
+  },
+  {
+   "i": 46,
+   "met": true,
+   "why": "Sound Technician is 8,256 under the Tour Manager."
+  },
+  {
+   "i": 47,
+   "met": true,
+   "why": "Tour Coordinator is 6,904 under the Tour Manager."
+  },
+  {
+   "i": 48,
+   "met": true,
+   "why": "Total combined expenses are 732,005.5."
+  },
+  {
+   "i": 49,
+   "met": true,
+   "why": "Tour Manager expenses are 549,612.5."
+  },
+  {
+   "i": 50,
+   "met": true,
+   "why": "Production Company expenses are 182,393."
+  },
+  {
+   "i": 51,
+   "met": true,
+   "why": "The P&L shows Net Income for Tour Manager, Production Company and Total Combined."
+  },
+  {
+   "i": 52,
+   "met": true,
+   "why": "Combined net income is 120,422.94."
+  },
+  {
+   "i": 53,
+   "met": true,
+   "why": "Tour Manager net income is 302,815.94."
+  },
+  {
+   "i": 54,
+   "met": true,
+   "why": "Production Company net income is -182,393."
+  },
+  {
+   "i": 55,
+   "met": true,
+   "why": "Combined net income equals combined net revenue minus combined expenses."
+  },
+  {
+   "i": 56,
+   "met": true,
+   "why": "Tour Manager net income equals its net revenue minus its expenses."
+  },
+  {
+   "i": 57,
+   "met": true,
+   "why": "Production Company net income is 0 minus 182,393."
+  },
+  {
+   "i": 58,
+   "met": true,
+   "why": "The workbook is well organised: clear title, as-of header, labelled columns, subtotals, supporting tabs and notes. One flaw is the empty Category mapping header on the Assumptions tab, and visual formatting cannot be fully verified."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 11442,
+  "completion_tokens": 3490,
+  "total_tokens": 14932,
+  "cost": 0.057784,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.057784,
+   "upstream_inference_prompt_cost": 0.022884,
+   "upstream_inference_completions_cost": 0.0349
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1220,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 59,
+ "rubric_items": 59
+}

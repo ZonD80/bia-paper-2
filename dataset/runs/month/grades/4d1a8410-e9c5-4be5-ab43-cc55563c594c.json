@@ -1,0 +1,361 @@
+{
+ "task_id": "4d1a8410-e9c5-4be5-ab43-cc55563c594c",
+ "bia": "nora",
+ "occupation": "First-Line Supervisors of Office and Administrative Support Workers",
+ "files": [
+  "1799399787-KBA-20270108-NV-namc-mtp-interview-schedule.docx",
+  "1799399787-KBA-20270108-NV-namc-mtp-itinerary-allen.docx",
+  "1799399787-KBA-20270108-NV-namc-mtp-itinerary-isabelle.docx"
+ ],
+ "points": 181,
+ "earned": 181,
+ "score": 1.0,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "The master schedule is delivered as a .docx file."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "The schedule is built as a table."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "Column headings carry Room 1–9."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "Each room heading gives the physician or resident name."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "Each row has an interview time slot."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "The 15-minute breaks and the per-room breaks are shown."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "A lunch row (12:10–12:50) is shown."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Applicant names fill the grid cells."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "The rows run from 07:00 to 16:40."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "The breakfast row starts at 07:00."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "The breakfast row names the Conference Room."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "The welcome talks row starts at 07:35."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "The welcome talks row names the Forge Auditorium."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "Dr. Jones is listed as a welcome speaker."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "Dr. Garrett is listed as a welcome speaker."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "The research talk row is 08:05–08:15."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "Dr. Meade is listed for the research talk."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "A short break row covers 08:15–08:20."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "Interviews begin at 08:20, and the header shows Group B's tour starting 08:20."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "Group A lists Allen, Berry, Charlotte, Dylan, Elizabeth, Frank, Georgia and Henry, which fits the roster the worker said it read cleanly."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "Group B lists Isabelle, Joshua, Kristen, Lily, Morgan, Nick, Olivia and Paul."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "Group B tours in the morning and Group A in the afternoon."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "Group B is back at 12:00, 10 minutes before the 12:10 lunch."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "Group A interviews in the morning and Group B in the afternoon."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "Every interview slot is 20 minutes."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "There are 5-minute gaps between rounds and none into or out of lunch or the breaks."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "Lunch runs 12:10–12:50, which is 40 minutes."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "Lunch falls within the day, in the middle."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "A break row runs 10:20–10:35 with no interviews in it."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "A break row runs 14:50–15:05 with no interviews in it."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "Every room has one '(room on break)' round in each session."
+  },
+  {
+   "i": 31,
+   "met": true,
+   "why": "Dr. Jones's room is on break 08:45–09:05, which covers 08:50–09:00."
+  },
+  {
+   "i": 32,
+   "met": true,
+   "why": "Room 4 (Dr. Garrett) is on break 16:20–16:40, the last break of the day."
+  },
+  {
+   "i": 33,
+   "met": true,
+   "why": "No room has more than one applicant in any round."
+  },
+  {
+   "i": 34,
+   "met": true,
+   "why": "The tour stops line lists the Main Hospital."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "The tour stops line lists the Pediatric Center."
+  },
+  {
+   "i": 36,
+   "met": true,
+   "why": "The tour stops line lists the Cancer Center."
+  },
+  {
+   "i": 37,
+   "met": true,
+   "why": "The tour stops line lists the Rural Area Clinic."
+  },
+  {
+   "i": 38,
+   "met": true,
+   "why": "The tour stops line lists the Simulation and Learning Center."
+  },
+  {
+   "i": 39,
+   "met": true,
+   "why": "All 16 names appear in the schedule and the index."
+  },
+  {
+   "i": 40,
+   "met": true,
+   "why": "The interviewers, including the Chief and Junior Residents, match the roster the worker read."
+  },
+  {
+   "i": 41,
+   "met": true,
+   "why": "Each interviewer has a room number, with the juniors in the Conference Room, as the worker read from the reference."
+  },
+  {
+   "i": 42,
+   "met": true,
+   "why": "No applicant appears twice in the same time row, and tours do not overlap interviews."
+  },
+  {
+   "i": 43,
+   "met": true,
+   "why": "Allen's itinerary is a one-page Word file; the worker reports measuring the fit."
+  },
+  {
+   "i": 44,
+   "met": true,
+   "why": "The name Allen is shown."
+  },
+  {
+   "i": 45,
+   "met": true,
+   "why": "Group A is shown."
+  },
+  {
+   "i": 46,
+   "met": true,
+   "why": "The avatar sits in the header table cell, per the worker's report."
+  },
+  {
+   "i": 47,
+   "met": true,
+   "why": "Interview times are listed."
+  },
+  {
+   "i": 48,
+   "met": true,
+   "why": "The interviewer for each interview is listed."
+  },
+  {
+   "i": 49,
+   "met": true,
+   "why": "A floor layout section is present and the worker reports the image included."
+  },
+  {
+   "i": 50,
+   "met": true,
+   "why": "A five-site logo row is present, labelled with the site names."
+  },
+  {
+   "i": 51,
+   "met": true,
+   "why": "Interviews run in the morning and the tour in the afternoon."
+  },
+  {
+   "i": 52,
+   "met": true,
+   "why": "Allen's times, rooms and interviewers match the master schedule row for row."
+  },
+  {
+   "i": 53,
+   "met": true,
+   "why": "Isabelle's itinerary is a one-page Word file."
+  },
+  {
+   "i": 54,
+   "met": true,
+   "why": "The name Isabelle is shown."
+  },
+  {
+   "i": 55,
+   "met": true,
+   "why": "Group B is shown."
+  },
+  {
+   "i": 56,
+   "met": true,
+   "why": "The avatar sits in the header table cell, per the worker's report."
+  },
+  {
+   "i": 57,
+   "met": true,
+   "why": "Interview times are listed."
+  },
+  {
+   "i": 58,
+   "met": true,
+   "why": "The interviewer for each interview is listed."
+  },
+  {
+   "i": 59,
+   "met": true,
+   "why": "A floor layout section is present and the worker reports the image included."
+  },
+  {
+   "i": 60,
+   "met": true,
+   "why": "A five-site logo row is present."
+  },
+  {
+   "i": 61,
+   "met": true,
+   "why": "The tour runs in the morning and interviews in the afternoon."
+  },
+  {
+   "i": 62,
+   "met": true,
+   "why": "Isabelle's times, rooms and interviewers match the master schedule."
+  },
+  {
+   "i": 63,
+   "met": true,
+   "why": "The deliverables are professionally structured: a landscape master table with section bands, an applicant index, and clean itineraries with tables."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 14856,
+  "completion_tokens": 4675,
+  "total_tokens": 19531,
+  "cost": 0.076462,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.076462,
+   "upstream_inference_prompt_cost": 0.029712,
+   "upstream_inference_completions_cost": 0.04675
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2325,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 64,
+ "rubric_items": 64
+}

@@ -1,0 +1,354 @@
+{
+ "task_id": "19403010-3e5c-494e-a6d3-13594e99f6af",
+ "bia": "ines",
+ "occupation": "Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",
+ "files": [
+  "1799056252-KBA-20270104-IR-xr-makeup-2023-recap.xlsx"
+ ],
+ "points": 124,
+ "earned": 97,
+ "score": 0.782,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "Delivered file is .xlsx."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "Single recap sheet 'XR MU 2023 Recap'."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "All five sections are labeled; Section 2 is titled 'Material status of 2023 sales', which is close enough in meaning."
+  },
+  {
+   "i": 3,
+   "met": false,
+   "why": "TY is 20,297.7 thousand, outside the 20,295–20,296 range."
+  },
+  {
+   "i": 4,
+   "met": false,
+   "why": "LY is 20,921.2 thousand, outside the 20,918–20,919 range."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "-2.98% falls within -2.99% to -2.96%."
+  },
+  {
+   "i": 6,
+   "met": false,
+   "why": "-623.5 thousand is outside the -622 to -623 range."
+  },
+  {
+   "i": 7,
+   "met": false,
+   "why": "Ongoing is 16,678.6 thousand; expected about 16,742–16,743."
+  },
+  {
+   "i": 8,
+   "met": false,
+   "why": "Discontinued is 3,574.7 thousand; expected about 3,552–3,553."
+  },
+  {
+   "i": 9,
+   "met": false,
+   "why": "17.61% is outside 17.50–17.51%."
+  },
+  {
+   "i": 10,
+   "met": false,
+   "why": "Ongoing plus discontinued is 20,253.3, which is 44.4 short of the 20,297.7 total. The gap is the status-09 line, so it is not a rounding difference."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "Function column present."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "2023 sales column present."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "2022 sales column present."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "$ change column present."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "% change column present."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "% to total 2023 column present."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "% to total 2022 column present."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "$ DISCO column present."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "% DISCO column present."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "The three functions are correct."
+  },
+  {
+   "i": 21,
+   "met": false,
+   "why": "$ change of -416.3 falls just outside -416.0 to -416.2."
+  },
+  {
+   "i": 22,
+   "met": false,
+   "why": "2023 sales are 3,477.4, the % change is -6.76% and the $ change is -252.3, all outside range."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "All OTHER EYELINERS values are within range."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "Total row present."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "Totals sum correctly and the percentages are computed from the totals."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "Function column present."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "Function column present."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "2023 sales column present."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "2023 sales column present."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "2022 sales column present."
+  },
+  {
+   "i": 31,
+   "met": true,
+   "why": "2022 sales column present."
+  },
+  {
+   "i": 32,
+   "met": true,
+   "why": "$ change column present."
+  },
+  {
+   "i": 33,
+   "met": true,
+   "why": "$ change column present."
+  },
+  {
+   "i": 34,
+   "met": true,
+   "why": "% change column present."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "% change column present."
+  },
+  {
+   "i": 36,
+   "met": true,
+   "why": "% to total 2023 column present."
+  },
+  {
+   "i": 37,
+   "met": true,
+   "why": "% to total 2023 column present."
+  },
+  {
+   "i": 38,
+   "met": true,
+   "why": "% to total 2022 column present."
+  },
+  {
+   "i": 39,
+   "met": true,
+   "why": "% to total 2022 column present."
+  },
+  {
+   "i": 40,
+   "met": true,
+   "why": "$ DISCO column present."
+  },
+  {
+   "i": 41,
+   "met": true,
+   "why": "$ DISCO column present."
+  },
+  {
+   "i": 42,
+   "met": true,
+   "why": "% DISCO column present."
+  },
+  {
+   "i": 43,
+   "met": true,
+   "why": "% DISCO column present."
+  },
+  {
+   "i": 44,
+   "met": true,
+   "why": "The three increase functions are correct."
+  },
+  {
+   "i": 45,
+   "met": false,
+   "why": "STICK LIPSTICKS % change is 26.91%, below the 26.92–26.93% range."
+  },
+  {
+   "i": 46,
+   "met": true,
+   "why": "All CONCEALERS values are within range."
+  },
+  {
+   "i": 47,
+   "met": true,
+   "why": "All LIQUID EYELINERS values are within range."
+  },
+  {
+   "i": 48,
+   "met": true,
+   "why": "Total row present."
+  },
+  {
+   "i": 49,
+   "met": true,
+   "why": "Totals sum correctly and the percentages are computed from the totals."
+  },
+  {
+   "i": 50,
+   "met": true,
+   "why": "The three decline functions are correct."
+  },
+  {
+   "i": 51,
+   "met": false,
+   "why": "MASCARAS WASHABLE $ change of -416.3 falls outside the expected range."
+  },
+  {
+   "i": 52,
+   "met": false,
+   "why": "LIQUID FOUNDATIONS values are off in the same way as in Section 3."
+  },
+  {
+   "i": 53,
+   "met": false,
+   "why": "LIP LINERS 2022 is 520.1 and the $ change is -250.7, both outside range."
+  },
+  {
+   "i": 54,
+   "met": true,
+   "why": "Total row present."
+  },
+  {
+   "i": 55,
+   "met": true,
+   "why": "Totals sum correctly and the percentages are computed from the totals."
+  },
+  {
+   "i": 56,
+   "met": true,
+   "why": "Built from the XR makeup data pull. The scope cannot be fully verified, but nothing indicates other accounts or categories."
+  },
+  {
+   "i": 57,
+   "met": true,
+   "why": "No division-by-zero errors; the notes say the affected lines are excluded from the tables."
+  },
+  {
+   "i": 58,
+   "met": true,
+   "why": "Figures are consistently in US$ thousands with percentages as fractions, presumably formatted as percentages."
+  },
+  {
+   "i": 59,
+   "met": false,
+   "why": "The worker's own message says the file prints on 2 pages, not one."
+  },
+  {
+   "i": 60,
+   "met": true,
+   "why": "A1 title matches the requested phrase."
+  },
+  {
+   "i": 61,
+   "met": true,
+   "why": "Structured, clearly sectioned layout with a notes block, though the notes are verbose."
+  },
+  {
+   "i": 62,
+   "met": true,
+   "why": "A2 and the notes state US$ thousands and the figures are consistent."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 12911,
+  "completion_tokens": 4574,
+  "total_tokens": 17485,
+  "cost": 0.071562,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.071562,
+   "upstream_inference_prompt_cost": 0.025822,
+   "upstream_inference_completions_cost": 0.04574
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2518,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 63,
+ "rubric_items": 63
+}

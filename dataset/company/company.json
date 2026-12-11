@@ -1,0 +1,54 @@
+{
+ "company": "Kestrel Bay Advisory",
+ "owner": "Robin Hale",
+ "people": [
+  {
+   "id": "nora",
+   "name": "Nora",
+   "surname": "Varga",
+   "gender": "female",
+   "role": "Office & People Manager",
+   "initials": "NV"
+  },
+  {
+   "id": "theo",
+   "name": "Theo",
+   "surname": "Brandt",
+   "gender": "male",
+   "role": "Finance",
+   "initials": "TB"
+  },
+  {
+   "id": "ines",
+   "name": "Ines",
+   "surname": "Rocha",
+   "gender": "female",
+   "role": "Sales lead",
+   "initials": "IR"
+  },
+  {
+   "id": "kofi",
+   "name": "Kofi",
+   "surname": "Mensah",
+   "gender": "male",
+   "role": "Projects",
+   "initials": "KM"
+  },
+  {
+   "id": "lena",
+   "name": "Lena",
+   "surname": "Strand",
+   "gender": "female",
+   "role": "Editor / Comms",
+   "initials": "LS"
+  },
+  {
+   "id": "sam",
+   "name": "Sam",
+   "surname": "Okafor",
+   "gender": "neutral",
+   "role": "Customer Service",
+   "initials": "SO"
+  }
+ ]
+}

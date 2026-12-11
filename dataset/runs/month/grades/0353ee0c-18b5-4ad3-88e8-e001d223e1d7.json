@@ -1,0 +1,384 @@
+{
+ "task_id": "0353ee0c-18b5-4ad3-88e8-e001d223e1d7",
+ "bia": "nora",
+ "occupation": "First-Line Supervisors of Office and Administrative Support Workers",
+ "files": [
+  "1799079879-KBA-20270104-NV-pact-act-comprehensive-guide.pdf"
+ ],
+ "points": 109,
+ "earned": 87,
+ "score": 0.798,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": false,
+   "why": "Sections open with copied source text, not a short plain-language summary."
+  },
+  {
+   "i": 1,
+   "met": false,
+   "why": "Source statements come at the end of each section, and the compilation statement appears only on page 1."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "All six exposure categories have clearly labeled headings."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "A single PDF is delivered."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "Page 1 is a title page naming the PACT Act."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "Page 1 states the guide consolidates VA/DoD material for veterans."
+  },
+  {
+   "i": 6,
+   "met": false,
+   "why": "The final page gives bare URLs only, with no human-readable titles."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Only the 19 Document B URLs appear."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "Each section ends with a 'Sources: links…' citation, and the appendix cites link 19."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "Content is copied from the sources; no new eligibility information is added."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "Separate sections cover locations/dates and cancer vs non-cancer conditions."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "The contents page lists sections with page numbers."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "Page numbers appear on pages 2 onward."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "'Compiled 4 January 2027' gives a visible date, though it is not labeled 'Last updated'."
+  },
+  {
+   "i": 14,
+   "met": false,
+   "why": "Some acronyms are never expanded (AFB, FROKA, GP, CWS), and DMZ is used before it is spelled out."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "Page 3 explains what a presumptive condition is in plain language."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "The 'Definition of Presumptive Service Connection' section is present."
+  },
+  {
+   "i": 17,
+   "met": false,
+   "why": "'Presumptive Location' is not defined."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "The text says 'We call these presumptive conditions' and explains the term."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "Locations, airspace/waters qualifiers and dates are given for each category."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "Vietnam land, inland waterways and the 12 nautical mile Blue Water limit are given with Jan 9, 1962 to May 7, 1975."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "Thailand is given with Jan 9, 1962 through Jun 30, 1976."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "Laos is given with Dec 1, 1965 through Sep 30, 1969."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "Cambodia at Mimot or Krek is given with Apr 16 through Apr 30, 1969."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "Guam and American Samoa are given with Jan 9, 1962 through Jul 31, 1980."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "Johnston Atoll is given with Jan 1, 1972 through Sep 30, 1977."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "Korean DMZ service between Sep 1, 1967 and Aug 31, 1971 is included."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "The C-123 unit and repeated-contact criterion is included."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "Transporting, testing and storing Agent Orange is included."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "All eight Agent Orange cancers are listed."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "All the Agent Orange non-cancer illnesses are listed, with the 10% within 1 year qualifiers."
+  },
+  {
+   "i": 31,
+   "met": false,
+   "why": "No statement that any condition caused by Agent Orange is compensable for those with presumed exposure; only the non-listed-condition note appears."
+  },
+  {
+   "i": 32,
+   "met": false,
+   "why": "The conception-timing note appears, but not eligibility for compensation, health care and vocational training."
+  },
+  {
+   "i": 33,
+   "met": true,
+   "why": "Appendix A reproduces the DoD list and link 19 is cited."
+  },
+  {
+   "i": 34,
+   "met": false,
+   "why": "The three burn pit eligibility requirements are not listed."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "The post-9/11 locations, airspace and maritime areas are listed."
+  },
+  {
+   "i": 36,
+   "met": true,
+   "why": "The Aug 2, 1990 locations are listed."
+  },
+  {
+   "i": 37,
+   "met": true,
+   "why": "The burn pit cancers are listed, including the genitourinary, lymphatic and lymphoma categories."
+  },
+  {
+   "i": 38,
+   "met": true,
+   "why": "All twelve burn pit non-cancer illnesses are listed."
+  },
+  {
+   "i": 39,
+   "met": true,
+   "why": "The 30 days between Aug 1, 1953 and Dec 31, 1987 requirement is stated."
+  },
+  {
+   "i": 40,
+   "met": true,
+   "why": "The eight Camp Lejeune presumptive conditions are listed."
+  },
+  {
+   "i": 41,
+   "met": true,
+   "why": "The 15 covered conditions are listed."
+  },
+  {
+   "i": 42,
+   "met": true,
+   "why": "The radiation-risk activities, including atmospheric tests, Hiroshima/Nagasaki, POWs and the Special Exposure Cohort, are listed."
+  },
+  {
+   "i": 43,
+   "met": true,
+   "why": "Amchitka and the Paducah, Portsmouth and K25 plants are included."
+  },
+  {
+   "i": 44,
+   "met": false,
+   "why": "There is no instruction to file a claim for symptoms believed linked to radiation."
+  },
+  {
+   "i": 45,
+   "met": true,
+   "why": "All the exposure situations and dates are listed on page 13."
+  },
+  {
+   "i": 46,
+   "met": true,
+   "why": "The five other diseases possibly caused by radiation are listed."
+  },
+  {
+   "i": 47,
+   "met": true,
+   "why": "The two eligibility conditions are stated, though §3.311 is not named."
+  },
+  {
+   "i": 48,
+   "met": true,
+   "why": "The presumptive cancers and the radiation-risk activities with dates are listed."
+  },
+  {
+   "i": 49,
+   "met": false,
+   "why": "The guide gives 'diagnosed within 1 year of separation' rather than the 10% disabling and endocarditis details; the locations are given."
+  },
+  {
+   "i": 50,
+   "met": true,
+   "why": "All the Gulf War illness locations with airspace qualifiers are listed."
+  },
+  {
+   "i": 51,
+   "met": true,
+   "why": "The presumptive conditions and the 6-month requirement are listed."
+  },
+  {
+   "i": 52,
+   "met": true,
+   "why": "The Gulf War exposures list is present, though depleted uranium has no label of its own."
+  },
+  {
+   "i": 53,
+   "met": true,
+   "why": "The general eligibility rule is stated on page 17."
+  },
+  {
+   "i": 54,
+   "met": true,
+   "why": "A 'How to file' section appears near the end."
+  },
+  {
+   "i": 55,
+   "met": true,
+   "why": "The last page lists all 19 links together."
+  },
+  {
+   "i": 56,
+   "met": false,
+   "why": "Discharge or separation papers are not mentioned."
+  },
+  {
+   "i": 57,
+   "met": false,
+   "why": "The guide says only to submit more evidence; it does not name evidence of in-service onset or worsening, or scientific evidence of Agent Orange causation."
+  },
+  {
+   "i": 58,
+   "met": true,
+   "why": "A medical record and military records showing exposure are required, per page 20."
+  },
+  {
+   "i": 59,
+   "met": true,
+   "why": "The Supplemental Claim route for previously denied claims is explained."
+  },
+  {
+   "i": 60,
+   "met": true,
+   "why": "Page 17 says 'tax-free monthly payments'."
+  },
+  {
+   "i": 61,
+   "met": true,
+   "why": "No dishonorable discharge is required in several sections."
+  },
+  {
+   "i": 62,
+   "met": true,
+   "why": "Names are copied from the VA sources."
+  },
+  {
+   "i": 63,
+   "met": false,
+   "why": "No condition-to-eligibility matrix is included."
+  },
+  {
+   "i": 64,
+   "met": true,
+   "why": "Airspace and 12 nautical mile qualifiers are included."
+  },
+  {
+   "i": 65,
+   "met": true,
+   "why": "Date boundaries are given for the listed locations as the sources state them."
+  },
+  {
+   "i": 66,
+   "met": true,
+   "why": "Overlapping conditions appear without contradiction."
+  },
+  {
+   "i": 67,
+   "met": false,
+   "why": "Date formats vary widely and are copied inconsistently."
+  },
+  {
+   "i": 68,
+   "met": false,
+   "why": "The body is dense, run-together copied text with source typos and no plain-language summaries or tables, so the formatting is weak."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 35778,
+  "completion_tokens": 6389,
+  "total_tokens": 42167,
+  "cost": 0.135446,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.135446,
+   "upstream_inference_prompt_cost": 0.071556,
+   "upstream_inference_completions_cost": 0.06389
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3527,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 69,
+ "rubric_items": 69
+}

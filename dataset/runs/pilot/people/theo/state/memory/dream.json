@@ -1,0 +1,18 @@
+{
+  "settings": {
+    "enabled": true
+  },
+  "current_gen": 1,
+  "previous_gen": null,
+  "night_done": "",
+  "night": null,
+  "night_now": false,
+  "open": null,
+  "rebuild": null,
+  "report": null,
+  "spine": false,
+  "window": null,
+  "seq": 0,
+  "estimate_at": 0,
+  "updates_done": ""
+}

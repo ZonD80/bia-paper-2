@@ -1,0 +1,354 @@
+{
+ "task_id": "d7cfae6f-4a82-4289-955e-c799dfe1e0f4",
+ "bia": "ines",
+ "occupation": "Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",
+ "files": [
+  "1798708851-KBA-20261231-IR-beutist-set-selling-recap.xlsx"
+ ],
+ "points": 126,
+ "earned": 105,
+ "score": 0.833,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "Delivered as an .xlsx workbook."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "Skin Care, Makeup and Fragrance are all present."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "No extra axis; only the three source axes appear."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "All 19 source brands are carried, including Other skincare."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "No brand outside the source appears."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "Each brand sits under its source axis."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "YTD 2023 column is broken out by axis and brand."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Axis total rows are included."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "Grand total of 10,734.7 is shown."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "Brand-level YTD 2023 values come straight from TAB 1 and the controls reconcile."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "Skin Care total is 8,625.8."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "Makeup total is 1,850.7."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "Fragrance total is 258.2."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "Grand total is 10,734.7."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "Values are in USD."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "Prior-year YTD column is broken out by axis and brand."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "Axis totals are included."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "Grand total is included."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "Brand-level prior-year values come from TAB 1 column D and the controls reconcile."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "Skin Care prior-year total is 6,237.6."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "Makeup prior-year total is 1,308.1."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "Fragrance prior-year total is 215.0."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "Grand total is 7,760.7."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "Values are in USD."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "YTD % change column is present by axis and brand."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "Axis total % changes are included."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "Grand total % change is included (38.3%)."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "Brand % change is (YTD − PY)/PY; n/a only for two brands with a zero or negative base."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "Skin Care is 38.29%."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "Makeup is 41.48%, within 41% ± 0.5."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "Fragrance is 20.09%."
+  },
+  {
+   "i": 31,
+   "met": true,
+   "why": "Grand total is 38.32%."
+  },
+  {
+   "i": 32,
+   "met": true,
+   "why": "Shown as a percentage."
+  },
+  {
+   "i": 33,
+   "met": true,
+   "why": "Expected sales column is broken out by axis and brand."
+  },
+  {
+   "i": 34,
+   "met": true,
+   "why": "Axis totals are included."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "Grand total of 10,734.5 is included."
+  },
+  {
+   "i": 36,
+   "met": true,
+   "why": "Brand values are the sum of Q3 2022, Q4 2022 and Q1 2023, shown on the Basis sheet."
+  },
+  {
+   "i": 37,
+   "met": true,
+   "why": "Skin Care is 8,625.8."
+  },
+  {
+   "i": 38,
+   "met": true,
+   "why": "Makeup is 1,850.6."
+  },
+  {
+   "i": 39,
+   "met": true,
+   "why": "Fragrance is 258.1."
+  },
+  {
+   "i": 40,
+   "met": true,
+   "why": "Grand total is 10,734.5."
+  },
+  {
+   "i": 41,
+   "met": true,
+   "why": "Values are in USD."
+  },
+  {
+   "i": 42,
+   "met": true,
+   "why": "Supply less expected sales ($) is broken out by axis and brand."
+  },
+  {
+   "i": 43,
+   "met": true,
+   "why": "Axis totals are included."
+  },
+  {
+   "i": 44,
+   "met": true,
+   "why": "Grand total is included."
+  },
+  {
+   "i": 45,
+   "met": true,
+   "why": "Brand-level difference equals OH+OO + Oct + Q1 2024 − expected sales."
+  },
+  {
+   "i": 46,
+   "met": true,
+   "why": "Skin Care is 768.9."
+  },
+  {
+   "i": 47,
+   "met": true,
+   "why": "Makeup is −334.0."
+  },
+  {
+   "i": 48,
+   "met": true,
+   "why": "Fragrance is 1,295.8."
+  },
+  {
+   "i": 49,
+   "met": true,
+   "why": "Grand total is 1,730.7."
+  },
+  {
+   "i": 50,
+   "met": true,
+   "why": "Values are in dollars."
+  },
+  {
+   "i": 51,
+   "met": false,
+   "why": "The column is (supply − expected)/expected, not supply as a percentage of expected sales."
+  },
+  {
+   "i": 52,
+   "met": false,
+   "why": "Axis totals show the excess percentage (8.9%, −18.1%, 502%), not supply ÷ expected."
+  },
+  {
+   "i": 53,
+   "met": false,
+   "why": "Grand total shows 16.1% instead of about 116%."
+  },
+  {
+   "i": 54,
+   "met": false,
+   "why": "Brand percentages use the difference over expected, not supply ÷ expected, so each is 100 points lower."
+  },
+  {
+   "i": 55,
+   "met": false,
+   "why": "Skin Care shows 8.9%, not 109%."
+  },
+  {
+   "i": 56,
+   "met": false,
+   "why": "Makeup shows −18.1%, not 82%."
+  },
+  {
+   "i": 57,
+   "met": false,
+   "why": "Fragrance shows 502%, not 602%."
+  },
+  {
+   "i": 58,
+   "met": false,
+   "why": "Grand total shows 16.1%, not 116%."
+  },
+  {
+   "i": 59,
+   "met": true,
+   "why": "The percentage column is presented as a percentage."
+  },
+  {
+   "i": 60,
+   "met": true,
+   "why": "A Comments column with a header is included."
+  },
+  {
+   "i": 61,
+   "met": true,
+   "why": "Comments cells are blank."
+  },
+  {
+   "i": 62,
+   "met": true,
+   "why": "Clean, well-organized layout with axis subtotals, a grand total, footnotes and a Basis sheet with controls."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 14169,
+  "completion_tokens": 3077,
+  "total_tokens": 17246,
+  "cost": 0.059108,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.059108,
+   "upstream_inference_prompt_cost": 0.028338,
+   "upstream_inference_completions_cost": 0.03077
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 977,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 63,
+ "rubric_items": 63
+}

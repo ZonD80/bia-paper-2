@@ -1,0 +1,129 @@
+{
+ "task_id": "b3573f20-5d3e-4954-948f-9461fda693d2",
+ "bia": "ines",
+ "occupation": "Sales Managers",
+ "files": [
+  "1797325271-KBA-20261215-IR-brand-data-gathering.pdf",
+  "1797338076-KBA-20261215-IR-brightwater-readiness-questions.pdf",
+  "1797338076-KBA-20261215-IR-sales-finance-prequote.pdf",
+  "1797338102-KBA-20261215-IR-brightwater-readiness-questions.pdf",
+  "1797338102-KBA-20261215-IR-sales-finance-prequote.pdf",
+  "1797412035-KBA-20261216-IR-brightwater-readiness-questions.pdf"
+ ],
+ "points": 37,
+ "earned": 27,
+ "score": 0.73,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "The Brand Data Gathering deliverable is one PDF. The other PDFs in the set belong to later, separate requests."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "It is a 3-page, text-based document."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "The title 'Brand Data Gathering' appears on every page."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "Every item is a question or labelled prompt for the brand to answer."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "There are about 50 prompts covering both operational and sales topics."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "It asks how many SKUs are in the range and which SKUs or variants are being pushed."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "It asks for the price list, volume tiers, RRP and margin structure."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "It asks how many SKUs are in stock today and how stock availability can be seen."
+  },
+  {
+   "i": 8,
+   "met": false,
+   "why": "No prompt asks about door counts or retail points of distribution."
+  },
+  {
+   "i": 9,
+   "met": false,
+   "why": "It asks for expected volume and seasonality and for sales reports, but not for revenue or sales trends."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "The launch support question covers listing fees, co-op marketing budget and a free or discounted first order, which touches promotional activity."
+  },
+  {
+   "i": 11,
+   "met": false,
+   "why": "Only co-op budget, assets and marketing claims are mentioned; no prompt asks for the brand's marketing plans."
+  },
+  {
+   "i": 12,
+   "met": false,
+   "why": "No prompt asks about the brand's sales team structure."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "The logistics and operations section covers lead times, ordering, stock visibility and claims."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "It asks about regulatory and retailer compliance, certificates and labelling."
+  },
+  {
+   "i": 15,
+   "met": false,
+   "why": "No prompt asks about manufacturing partners or contract manufacturers."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "The layout is clean and logical, with numbered sections, clear question labels, no branding and the requested 3 pages. Flaws: the section 5 header is stranded at the bottom of page 2, and the visible text does not confirm the answer space."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 11258,
+  "completion_tokens": 1763,
+  "total_tokens": 13021,
+  "cost": 0.040146,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.040146,
+   "upstream_inference_prompt_cost": 0.022516,
+   "upstream_inference_completions_cost": 0.01763
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 979,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 17,
+ "rubric_items": 17
+}

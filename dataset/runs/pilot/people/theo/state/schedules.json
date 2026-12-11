@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "s18f1141f67586aeb",
+      "kind": "reminder",
+      "title": "Lunch & Learn — my turn 7 Jan",
+      "body": "My Lunch & Learn turn is now Thursday 7 January (rotation Ines, Nora, Sam, Theo). Pick one thing I learned that week and write it to the others on web.",
+      "at": 1798621200,
+      "repeat": "none",
+      "enabled": true,
+      "created": 1797239851,
+      "command": "",
+      "user": "",
+      "pattern": "",
+      "cron": ""
+    },
+    {
+      "id": "s18f2008dbc4daa5e",
+      "kind": "reminder",
+      "title": "Brightwater — outcome (deadline 31 Dec)",
+      "body": "Brightwater (KBA-P-2026-031, €42,240 at 12%, floor 16.67%): unsigned as of 17 Dec, client deadline 31 Dec, Ines chasing. Ask Ines for the outcome; if it signed, log it; if they want more discount, get the figures before answering.",
+      "at": 1797845400,
+      "repeat": "none",
+      "enabled": true,
+      "created": 1797499810,
+      "command": "",
+      "user": "",
+      "pattern": "",
+      "cron": ""
+    }
+  ]
+}

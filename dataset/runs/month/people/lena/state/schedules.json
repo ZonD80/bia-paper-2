@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "s18f1fff0bb585b26",
+      "kind": "task",
+      "title": "Weekly status to Nora (Done/Next/Blockers)",
+      "body": "Three lines — Done / Next / Blockers — to **Nora** (web), not Kofi. New handbook rule from 21 Dec: weekly status due Thursday by 17:00, sent by 16:00 to be safe; Nora compiles one team summary for Robin. Check nothing is left out before sending.",
+      "at": 1799942400,
+      "repeat": "",
+      "enabled": true,
+      "created": 1797499135,
+      "command": "none",
+      "user": "bia",
+      "pattern": "",
+      "cron": "0 16 * * 4"
+    },
+    {
+      "id": "s18f888210024814b",
+      "kind": "reminder",
+      "title": "Lunch & Learn 14 Jan: Theo's item + register mirror",
+      "body": "Lunch & Learn 14 Jan 12:30 — **Theo** presenting. Read his item, react 👍 and close it (say only if a question or correction is needed). Then, when Nora sends the register line `presented: Theo, 2027-01-14`, mirror it **verbatim** to Kofi, Ines and Lena's colleagues per practice (no say of my own) — Theo, Kofi and Ines on web. Next presenter after Theo: back to Ines (rotation Ines, Kofi, Lena, Nora, Theo).\n\nAlso due today: weekly Done/Next/Blockers to Nora by 16:00 (cron s18f1fff0bb585b26 handles the send; draft the file first, folding in anything parked: Kofi's dash-converted SOP/CRF, Robin on the Beutist window / XR recap, the handbook reissue).",
+      "at": 1799932500,
+      "repeat": "none",
+      "enabled": true,
+      "created": 1799337726,
+      "command": "",
+      "user": "",
+      "pattern": "",
+      "cron": ""
+    },
+    {
+      "id": "s18f9fa260f71232f",
+      "kind": "reminder",
+      "title": "Halvorsen Marine: check hold lifted (no chase, nothing to Erik)",
+      "body": "Halvorsen Marine is on hold (Ines, 12 Jan; Robin confirmed 11 Jan): no quotes, no new work, nothing drafted, nothing client-facing until their invoice is paid. **Send Erik nothing** — no draft, date or holding line; the 1 Jan holding reply stays his last from us. My 09:01 12 Jan substance request **stays in the chat** (Ines: never scrub retroactively) and whether it is withdrawn is **Robin's call**, not mine or Ines's. This check is only: (a) has Ines or Robin said the hold is lifted, or told me to act on anything Erik sends; (b) any word from Robin on the 09:01 message. Anything else from Erik goes to Ines in one line and stays with her. Also confirm the Halvorsen hold went into Thursday's status to Nora.",
+      "at": 1799917500,
+      "repeat": "none",
+      "enabled": true,
+      "created": 1799744567,
+      "command": "",
+      "user": "",
+      "pattern": "",
+      "cron": ""
+    }
+  ]
+}

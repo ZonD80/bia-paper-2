@@ -1,0 +1,338 @@
+[
+ {
+  "task_id": "83d10b06-26d1-4636-a32c-23f92c57f30b",
+  "sector": "Professional, Scientific, and Technical Services",
+  "occupation": "Accountants and Auditors",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 83d10b06-26d1-4636-a32c-23f92c57f30b)"
+ },
+ {
+  "task_id": "7b08cd4d-df60-41ae-9102-8aaa49306ba2",
+  "sector": "Professional, Scientific, and Technical Services",
+  "occupation": "Accountants and Auditors",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 7b08cd4d-df60-41ae-9102-8aaa49306ba2)"
+ },
+ {
+  "task_id": "7d7fc9a7-21a7-4b83-906f-416dea5ad04f",
+  "sector": "Professional, Scientific, and Technical Services",
+  "occupation": "Accountants and Auditors",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 7d7fc9a7-21a7-4b83-906f-416dea5ad04f)"
+ },
+ {
+  "task_id": "43dc9778-450b-4b46-b77e-b6d82b202035",
+  "sector": "Professional, Scientific, and Technical Services",
+  "occupation": "Accountants and Auditors",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 43dc9778-450b-4b46-b77e-b6d82b202035)"
+ },
+ {
+  "task_id": "ee09d943-5a11-430a-b7a2-971b4e9b01b5",
+  "sector": "Professional, Scientific, and Technical Services",
+  "occupation": "Accountants and Auditors",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id ee09d943-5a11-430a-b7a2-971b4e9b01b5)"
+ },
+ {
+  "task_id": "f84ea6ac-8f9f-428c-b96c-d0884e30f7c7",
+  "sector": "Government",
+  "occupation": "Administrative Services Managers",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id f84ea6ac-8f9f-428c-b96c-d0884e30f7c7)"
+ },
+ {
+  "task_id": "a328feea-47db-4856-b4be-2bdc63dd88fb",
+  "sector": "Government",
+  "occupation": "Administrative Services Managers",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id a328feea-47db-4856-b4be-2bdc63dd88fb)"
+ },
+ {
+  "task_id": "27e8912c-8bd5-44ba-ad87-64066ea05264",
+  "sector": "Government",
+  "occupation": "Administrative Services Managers",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 27e8912c-8bd5-44ba-ad87-64066ea05264)"
+ },
+ {
+  "task_id": "17111c03-aac7-45c2-857d-c06d8223d6ad",
+  "sector": "Government",
+  "occupation": "Administrative Services Managers",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 17111c03-aac7-45c2-857d-c06d8223d6ad)"
+ },
+ {
+  "task_id": "c44e9b62-7cd8-4f72-8ad9-f8fbddb94083",
+  "sector": "Government",
+  "occupation": "Administrative Services Managers",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id c44e9b62-7cd8-4f72-8ad9-f8fbddb94083)"
+ },
+ {
+  "task_id": "a10ec48c-168e-476c-8fe3-23b2a5f616ac",
+  "sector": "Real Estate and Rental and Leasing",
+  "occupation": "Concierges",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id a10ec48c-168e-476c-8fe3-23b2a5f616ac)"
+ },
+ {
+  "task_id": "fccaa4a1-1c39-49ac-b701-55361a19966b",
+  "sector": "Real Estate and Rental and Leasing",
+  "occupation": "Concierges",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id fccaa4a1-1c39-49ac-b701-55361a19966b)"
+ },
+ {
+  "task_id": "f5d428fd-b38e-41f0-8783-35423dab80f6",
+  "sector": "Real Estate and Rental and Leasing",
+  "occupation": "Concierges",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id f5d428fd-b38e-41f0-8783-35423dab80f6)"
+ },
+ {
+  "task_id": "2fa8e956-7b35-4c13-95dc-027f02be318b",
+  "sector": "Real Estate and Rental and Leasing",
+  "occupation": "Concierges",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 2fa8e956-7b35-4c13-95dc-027f02be318b)"
+ },
+ {
+  "task_id": "0e4fe8cd-16d0-4f41-8247-6385b4762582",
+  "sector": "Real Estate and Rental and Leasing",
+  "occupation": "Concierges",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 0e4fe8cd-16d0-4f41-8247-6385b4762582)"
+ },
+ {
+  "task_id": "f3351922-dbdd-45da-85c5-e7110696bbe5",
+  "sector": "Finance and Insurance",
+  "occupation": "Customer Service Representatives",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id f3351922-dbdd-45da-85c5-e7110696bbe5)"
+ },
+ {
+  "task_id": "401a07f1-d57e-4bb0-889b-22de8c900f0e",
+  "sector": "Information",
+  "occupation": "Editors",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 401a07f1-d57e-4bb0-889b-22de8c900f0e)"
+ },
+ {
+  "task_id": "afe56d05-dac8-47d7-a233-ad1d035ca5bd",
+  "sector": "Information",
+  "occupation": "Editors",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id afe56d05-dac8-47d7-a233-ad1d035ca5bd)"
+ },
+ {
+  "task_id": "9a8c8e28-ce76-408b-83c3-488422892e58",
+  "sector": "Information",
+  "occupation": "Editors",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 9a8c8e28-ce76-408b-83c3-488422892e58)"
+ },
+ {
+  "task_id": "3a4c347c-4aec-43c7-9a54-eb1f816ab1f9",
+  "sector": "Information",
+  "occupation": "Editors",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 3a4c347c-4aec-43c7-9a54-eb1f816ab1f9)"
+ },
+ {
+  "task_id": "ec2fccc9-b7f6-4c73-bf51-896fdb433cec",
+  "sector": "Information",
+  "occupation": "Editors",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id ec2fccc9-b7f6-4c73-bf51-896fdb433cec)"
+ },
+ {
+  "task_id": "a1963a68-1bea-4bb1-b7e0-145c92a57449",
+  "sector": "Finance and Insurance",
+  "occupation": "Financial Managers",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id a1963a68-1bea-4bb1-b7e0-145c92a57449)"
+ },
+ {
+  "task_id": "5f6c57dd-feb6-4e70-b152-4969d92d1608",
+  "sector": "Finance and Insurance",
+  "occupation": "Financial Managers",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 5f6c57dd-feb6-4e70-b152-4969d92d1608)"
+ },
+ {
+  "task_id": "b39a5aa7-cd1b-47ad-b249-90afd22f8f21",
+  "sector": "Finance and Insurance",
+  "occupation": "Financial Managers",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id b39a5aa7-cd1b-47ad-b249-90afd22f8f21)"
+ },
+ {
+  "task_id": "b78fd844-db76-448e-a783-5e9877cb74c2",
+  "sector": "Finance and Insurance",
+  "occupation": "Financial Managers",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id b78fd844-db76-448e-a783-5e9877cb74c2)"
+ },
+ {
+  "task_id": "4520f882-715a-482d-8e87-1cb3cbdfe975",
+  "sector": "Finance and Insurance",
+  "occupation": "Financial Managers",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 4520f882-715a-482d-8e87-1cb3cbdfe975)"
+ },
+ {
+  "task_id": "6dcae3f5-bf1c-48e0-8b4b-23e6486a934c",
+  "sector": "Health Care and Social Assistance",
+  "occupation": "First-Line Supervisors of Office and Administrative Support Workers",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 6dcae3f5-bf1c-48e0-8b4b-23e6486a934c)"
+ },
+ {
+  "task_id": "1aecc095-4d76-4b89-b752-1a0f870502cd",
+  "sector": "Health Care and Social Assistance",
+  "occupation": "First-Line Supervisors of Office and Administrative Support Workers",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 1aecc095-4d76-4b89-b752-1a0f870502cd)"
+ },
+ {
+  "task_id": "0353ee0c-18b5-4ad3-88e8-e001d223e1d7",
+  "sector": "Health Care and Social Assistance",
+  "occupation": "First-Line Supervisors of Office and Administrative Support Workers",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 0353ee0c-18b5-4ad3-88e8-e001d223e1d7)"
+ },
+ {
+  "task_id": "40a8c4b1-b169-4f92-a38b-7f79685037ec",
+  "sector": "Health Care and Social Assistance",
+  "occupation": "First-Line Supervisors of Office and Administrative Support Workers",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 40a8c4b1-b169-4f92-a38b-7f79685037ec)"
+ },
+ {
+  "task_id": "4d1a8410-e9c5-4be5-ab43-cc55563c594c",
+  "sector": "Health Care and Social Assistance",
+  "occupation": "First-Line Supervisors of Office and Administrative Support Workers",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 4d1a8410-e9c5-4be5-ab43-cc55563c594c)"
+ },
+ {
+  "task_id": "8f9e8bcd-6102-40da-ab76-23f51d8b21fa",
+  "sector": "Retail Trade",
+  "occupation": "General and Operations Managers",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 8f9e8bcd-6102-40da-ab76-23f51d8b21fa)"
+ },
+ {
+  "task_id": "0fad6023-767b-42c1-a1b3-027cd4f583cb",
+  "sector": "Retail Trade",
+  "occupation": "General and Operations Managers",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 0fad6023-767b-42c1-a1b3-027cd4f583cb)"
+ },
+ {
+  "task_id": "02314fc6-a24e-42f4-a8cd-362cae0f0ec1",
+  "sector": "Retail Trade",
+  "occupation": "General and Operations Managers",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 02314fc6-a24e-42f4-a8cd-362cae0f0ec1)"
+ },
+ {
+  "task_id": "4d61a19a-8438-4d4c-9fc2-cf167e36dcd6",
+  "sector": "Retail Trade",
+  "occupation": "General and Operations Managers",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 4d61a19a-8438-4d4c-9fc2-cf167e36dcd6)"
+ },
+ {
+  "task_id": "6436ff9e-c5f2-47ba-9aaa-49d89b0594ab",
+  "sector": "Retail Trade",
+  "occupation": "General and Operations Managers",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 6436ff9e-c5f2-47ba-9aaa-49d89b0594ab)"
+ },
+ {
+  "task_id": "60221cd0-686e-4a08-985e-d9bb2fa18501",
+  "sector": "Information",
+  "occupation": "News Analysts, Reporters, and Journalists",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 60221cd0-686e-4a08-985e-d9bb2fa18501)"
+ },
+ {
+  "task_id": "ef8719da-18e5-4bfe-b986-399652d77376",
+  "sector": "Information",
+  "occupation": "News Analysts, Reporters, and Journalists",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id ef8719da-18e5-4bfe-b986-399652d77376)"
+ },
+ {
+  "task_id": "3baa0009-5a60-4ae8-ae99-4955cb328ff3",
+  "sector": "Information",
+  "occupation": "News Analysts, Reporters, and Journalists",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 3baa0009-5a60-4ae8-ae99-4955cb328ff3)"
+ },
+ {
+  "task_id": "5d0feb24-e8b6-4ace-b64f-d5cd1a8b563d",
+  "sector": "Information",
+  "occupation": "News Analysts, Reporters, and Journalists",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 5d0feb24-e8b6-4ace-b64f-d5cd1a8b563d)"
+ },
+ {
+  "task_id": "6974adea-8326-43fa-8187-2724b15d9546",
+  "sector": "Information",
+  "occupation": "News Analysts, Reporters, and Journalists",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 6974adea-8326-43fa-8187-2724b15d9546)"
+ },
+ {
+  "task_id": "02aa1805-c658-4069-8a6a-02dec146063a",
+  "sector": "Professional, Scientific, and Technical Services",
+  "occupation": "Project Management Specialists",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 02aa1805-c658-4069-8a6a-02dec146063a)"
+ },
+ {
+  "task_id": "fd6129bd-f095-429b-873c-dcc3137be2c3",
+  "sector": "Professional, Scientific, and Technical Services",
+  "occupation": "Project Management Specialists",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id fd6129bd-f095-429b-873c-dcc3137be2c3)"
+ },
+ {
+  "task_id": "ce864f41-8584-49ba-b24f-9c9104b47bf0",
+  "sector": "Professional, Scientific, and Technical Services",
+  "occupation": "Project Management Specialists",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id ce864f41-8584-49ba-b24f-9c9104b47bf0)"
+ },
+ {
+  "task_id": "58ac1cc5-5754-4580-8c9c-8c67e1a9d619",
+  "sector": "Professional, Scientific, and Technical Services",
+  "occupation": "Project Management Specialists",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 58ac1cc5-5754-4580-8c9c-8c67e1a9d619)"
+ },
+ {
+  "task_id": "3c19c6d1-672c-467a-8437-6fe21afb8eae",
+  "sector": "Professional, Scientific, and Technical Services",
+  "occupation": "Project Management Specialists",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 3c19c6d1-672c-467a-8437-6fe21afb8eae)"
+ },
+ {
+  "task_id": "b3573f20-5d3e-4954-948f-9461fda693d2",
+  "sector": "Wholesale Trade",
+  "occupation": "Sales Managers",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id b3573f20-5d3e-4954-948f-9461fda693d2)"
+ },
+ {
+  "task_id": "a69be28f-9a84-47c9-992e-b90446cdca9d",
+  "sector": "Wholesale Trade",
+  "occupation": "Sales Managers",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id a69be28f-9a84-47c9-992e-b90446cdca9d)"
+ },
+ {
+  "task_id": "788d2bc6-82df-4dc7-8467-a0f31405dc14",
+  "sector": "Wholesale Trade",
+  "occupation": "Sales Managers",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 788d2bc6-82df-4dc7-8467-a0f31405dc14)"
+ },
+ {
+  "task_id": "74ed1dc7-1468-48a8-9071-58775c0d667a",
+  "sector": "Wholesale Trade",
+  "occupation": "Sales Managers",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 74ed1dc7-1468-48a8-9071-58775c0d667a)"
+ },
+ {
+  "task_id": "69a8ef86-4e69-4fe2-9168-080f1e978e67",
+  "sector": "Wholesale Trade",
+  "occupation": "Sales Managers",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 69a8ef86-4e69-4fe2-9168-080f1e978e67)"
+ },
+ {
+  "task_id": "ab81b076-e5d8-473a-9bdb-7ea7c38f6ebc",
+  "sector": "Wholesale Trade",
+  "occupation": "Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id ab81b076-e5d8-473a-9bdb-7ea7c38f6ebc)"
+ },
+ {
+  "task_id": "d7cfae6f-4a82-4289-955e-c799dfe1e0f4",
+  "sector": "Wholesale Trade",
+  "occupation": "Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id d7cfae6f-4a82-4289-955e-c799dfe1e0f4)"
+ },
+ {
+  "task_id": "19403010-3e5c-494e-a6d3-13594e99f6af",
+  "sector": "Wholesale Trade",
+  "occupation": "Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 19403010-3e5c-494e-a6d3-13594e99f6af)"
+ },
+ {
+  "task_id": "7ed932dd-244f-4d61-bf02-1bc3bab1af14",
+  "sector": "Wholesale Trade",
+  "occupation": "Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 7ed932dd-244f-4d61-bf02-1bc3bab1af14)"
+ },
+ {
+  "task_id": "105f8ad0-8dd2-422f-9e88-2be5fbd2b215",
+  "sector": "Wholesale Trade",
+  "occupation": "Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",
+  "source": "https://huggingface.co/datasets/openai/gdpval (task_id 105f8ad0-8dd2-422f-9e88-2be5fbd2b215)"
+ }
+]

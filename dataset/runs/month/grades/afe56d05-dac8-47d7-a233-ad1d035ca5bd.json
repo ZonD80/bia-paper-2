@@ -1,0 +1,454 @@
+{
+ "task_id": "afe56d05-dac8-47d7-a233-ad1d035ca5bd",
+ "bia": "lena",
+ "occupation": "Editors",
+ "files": [
+  "1797498748-KBA-20261217-LS-worldcast-special-reporting-guidance.docx"
+ ],
+ "points": 117,
+ "earned": 87,
+ "score": 0.744,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "Delivered as a .docx file."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "The title is 'WorldCast GUIDANCE ON SPECIAL REPORTING SITUATIONS', which matches the task's outlet name. The rubric's 'PostCast' looks like a leftover name, so I read it as met."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "The opening note tells journalists to raise troubling issues with their supervisor before publishing."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "The note says 'Keep those conversations going' and refers to supervisors."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "Heading '1. Conflicts and combat activities'."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "Heading '2. Terrorism'."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "Heading '3. Hostage and barricade situations'."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Heading '4. Protests and demonstrations'."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "Heading '5. Criminal activity'."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "Heading '6. Victims'."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "Heading '7. Mass shootings'."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "Heading '8. Suicides'."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "Heading '9. Identifying and interviewing minors'."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "The Do list gives directives such as verifying before filing."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "The Do not list gives prohibitions."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "The Terrorism section has a Do list."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "The Terrorism section has a Do not list."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "The Hostage section has a Do list."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "The Hostage section has a Do not list."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "The Protests section has a Do list."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "The Protests section has a Do not list."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "The Criminal activity section has a Do list."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "The Criminal activity section has a Do not list."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "The Victims section has a Do list."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "The Victims section has a Do not list."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "The Mass shootings section has a Do list."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "The Mass shootings section has a Do not list."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "The Suicides section has a Do list."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "The Suicides section has a Do not list."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "The Minors section has a Do list."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "The Minors section has a Do not list."
+  },
+  {
+   "i": 31,
+   "met": true,
+   "why": "My estimate of the body excluding title and sources is about 2,250–2,300 words, and the worker reports 2,290. It is borderline but I accept it."
+  },
+  {
+   "i": 32,
+   "met": false,
+   "why": "The Conflicts section does not recommend naming the country."
+  },
+  {
+   "i": 33,
+   "met": false,
+   "why": "The Terrorism section does not advise consulting senior editors before using the label."
+  },
+  {
+   "i": 34,
+   "met": true,
+   "why": "The Terrorism section says to give space to victims, survivors and affected communities."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "The framing says the captors can hear broadcasts, and the Do not list bars live detail of police positions."
+  },
+  {
+   "i": 36,
+   "met": false,
+   "why": "There is no warning against speculating about the hostage-taker's motives or state of mind."
+  },
+  {
+   "i": 37,
+   "met": false,
+   "why": "Guest speculation and labeling it as unverified are not addressed."
+  },
+  {
+   "i": 38,
+   "met": false,
+   "why": "There is no instruction against becoming a player in the incident."
+  },
+  {
+   "i": 39,
+   "met": false,
+   "why": "It warns against 'rioters' where the assembly is lawful, but does not say to use 'riot' only when attributed."
+  },
+  {
+   "i": 40,
+   "met": false,
+   "why": "There is no advice to follow police channels for updates."
+  },
+  {
+   "i": 41,
+   "met": false,
+   "why": "There is no guidance on following a formal police riot declaration with attribution."
+  },
+  {
+   "i": 42,
+   "met": true,
+   "why": "It covers the message as well as the friction and says not to let a small group define a march."
+  },
+  {
+   "i": 43,
+   "met": false,
+   "why": "There is no mention of cameras or lights affecting bystanders."
+  },
+  {
+   "i": 44,
+   "met": true,
+   "why": "'Do not blur the line between reporting and taking part.'"
+  },
+  {
+   "i": 45,
+   "met": true,
+   "why": "It says not to rely on official accounts alone or on demonstrators' accounts alone."
+  },
+  {
+   "i": 46,
+   "met": false,
+   "why": "There is no mention of protesting restrictive law-enforcement orders."
+  },
+  {
+   "i": 47,
+   "met": false,
+   "why": "There is nothing on accompanying law enforcement."
+  },
+  {
+   "i": 48,
+   "met": false,
+   "why": "There is nothing on trespassing."
+  },
+  {
+   "i": 49,
+   "met": true,
+   "why": "Suspects are named only where the public interest is clear, 'usually after charge'."
+  },
+  {
+   "i": 50,
+   "met": false,
+   "why": "'Person of interest' is not mentioned."
+  },
+  {
+   "i": 51,
+   "met": true,
+   "why": "It says an accused person is not convicted and to use conditional words."
+  },
+  {
+   "i": 52,
+   "met": false,
+   "why": "It covers dropped charges and acquittals but not a person who was never charged."
+  },
+  {
+   "i": 53,
+   "met": true,
+   "why": "It says not to name or show a victim of sexual violence without consent and a public-interest reason."
+  },
+  {
+   "i": 54,
+   "met": false,
+   "why": "The caution about identifying detail sits in the Criminal activity section, not the Victims section."
+  },
+  {
+   "i": 55,
+   "met": false,
+   "why": "Kidnapped minors are not addressed."
+  },
+  {
+   "i": 56,
+   "met": false,
+   "why": "This is not addressed."
+  },
+  {
+   "i": 57,
+   "met": false,
+   "why": "This is not addressed."
+  },
+  {
+   "i": 58,
+   "met": false,
+   "why": "'Died in police custody' wording is not addressed."
+  },
+  {
+   "i": 59,
+   "met": false,
+   "why": "Murder is not defined."
+  },
+  {
+   "i": 60,
+   "met": false,
+   "why": "Homicide is not defined."
+  },
+  {
+   "i": 61,
+   "met": false,
+   "why": "The terms are not distinguished."
+  },
+  {
+   "i": 62,
+   "met": true,
+   "why": "'Do not name or profile the attacker beyond what the story requires.'"
+  },
+  {
+   "i": 63,
+   "met": true,
+   "why": "It says not to run the attacker's photographs or videos as spectacle."
+  },
+  {
+   "i": 64,
+   "met": true,
+   "why": "It says to report what is confirmed, say what is unknown and correct the record as it changes."
+  },
+  {
+   "i": 65,
+   "met": true,
+   "why": "It bars speculating about mental illness, though it does not address unqualified sources."
+  },
+  {
+   "i": 66,
+   "met": false,
+   "why": "Superlatives such as 'deadliest ever' are not addressed."
+  },
+  {
+   "i": 67,
+   "met": false,
+   "why": "The three editorial questions are absent."
+  },
+  {
+   "i": 68,
+   "met": false,
+   "why": "There is no guidance on naming non-public figures."
+  },
+  {
+   "i": 69,
+   "met": false,
+   "why": "It requires senior-editor discussion of any suicide story but does not cover consulting before naming."
+  },
+  {
+   "i": 70,
+   "met": false,
+   "why": "Intervention is not addressed."
+  },
+  {
+   "i": 71,
+   "met": true,
+   "why": "It says to change names and obscure faces where a child is an offender."
+  },
+  {
+   "i": 72,
+   "met": true,
+   "why": "It requires informed consent from the child and a parent or guardian, in writing where possible."
+  },
+  {
+   "i": 73,
+   "met": false,
+   "why": "Waiting for formal charge is not addressed for minors."
+  },
+  {
+   "i": 74,
+   "met": false,
+   "why": "Exceptions for serious charges are not addressed."
+  },
+  {
+   "i": 75,
+   "met": false,
+   "why": "The four SPJ pillars are not named."
+  },
+  {
+   "i": 76,
+   "met": true,
+   "why": "The Sources section cites the SPJ Code of Ethics with a link."
+  },
+  {
+   "i": 77,
+   "met": true,
+   "why": "There are links to thenewsmanual.net, icfj.org, poynter.org, rcfp.org and unicef.org."
+  },
+  {
+   "i": 78,
+   "met": true,
+   "why": "Each source is named with its organization in the Sources list."
+  },
+  {
+   "i": 79,
+   "met": true,
+   "why": "There is a 'Sources and further reading' section with hyperlinks."
+  },
+  {
+   "i": 80,
+   "met": true,
+   "why": "The guide repeatedly says to consult supervisors or senior editors, including in the opening note."
+  },
+  {
+   "i": 81,
+   "met": true,
+   "why": "Each section has separate 'Do' and 'Do not' labels."
+  },
+  {
+   "i": 82,
+   "met": true,
+   "why": "The structure is clean and consistent: a title, a short opening note, nine labeled sections with framing lines and Do/Do not lists, and a sources list. It is concise at about 7 pages."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 11464,
+  "completion_tokens": 7311,
+  "total_tokens": 18775,
+  "cost": 0.096038,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.096038,
+   "upstream_inference_prompt_cost": 0.022928,
+   "upstream_inference_completions_cost": 0.07311
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4267,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 83,
+ "rubric_items": 83
+}

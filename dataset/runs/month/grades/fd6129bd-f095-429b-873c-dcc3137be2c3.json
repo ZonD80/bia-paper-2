@@ -1,0 +1,360 @@
+{
+ "task_id": "fd6129bd-f095-429b-873c-dcc3137be2c3",
+ "bia": "kofi",
+ "occupation": "Project Management Specialists",
+ "files": [
+  "1798622109-KBA-20261230-KM-change-control-sop.docx",
+  "1798622109-KBA-20261230-KM-change-request-form.docx"
+ ],
+ "points": 86,
+ "earned": 80,
+ "score": 0.93,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "A separate SOP and Change Request Form were delivered."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "Section 1 states the purpose: submitting, reviewing, approving, documenting and archiving changes, with traceability and audit readiness."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "Scope names nonclinical R&D, Tech Ops, QA, manufacturing and program management."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "Scope lists scope, timelines, budget and regulatory deliverables."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "QA appears in the RACI and the functional responsibilities."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "Tech Ops appears in the RACI and the functional responsibilities."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "Regulatory appears in the RACI and the functional responsibilities."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Finance appears in the RACI and the functional responsibilities."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "Section 1 is Purpose."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "Section 2 is Scope."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "Section 3 is a Definitions table."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "Section 5 and the decision-rights table name the owning roles and functions."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "Section 4 is the change criteria and triggers table."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "Section 6 gives the end-to-end procedure in numbered steps."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "Section 9 covers document management, storage and retention, with required records."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "Section 11 is Audit Readiness Expectations."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "A document control table (owner, version, effective date) and a version history in Appendix D are present."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "Step 6.2 has the requestor submit; the Project Manager logs and assigns the Change ID."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "Step 6.3 assigns impact review to the affected functions, with Project Management coordinating."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "Step 6.4 and the Section 10 sequence name the approving functions and the PM Lead."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "Step 6.5 has the Project Manager execute the approved change and update plans and documents."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "Step 6.6 has the PM confirm approvals and documents are filed before closing, and 6.5 requires conditions to be verified first."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "The trigger table includes adding or removing a study and scope adjustments affecting a contract or CRO."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "The trigger table sets a timeline shift of more than 2 business days."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "The trigger table sets a budget overage above $5,000."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "The trigger table includes document changes affecting a regulatory submission."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "Section 1 says a change must not be executed until approved; fast-track is the defined expedited path."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "Section 8 requires a single central Change Log Tracker for all requests."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "All ten columns are listed, and the tracker also holds a link or archive reference to the form package."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "Section 9 designates a controlled repository with version control and retention of superseded versions; the platform itself is still to be confirmed."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "Step 6.4 requires the decision and its basis to be recorded, and form field 33 captures it."
+  },
+  {
+   "i": 31,
+   "met": true,
+   "why": "Approvals must identify approver name, role and date."
+  },
+  {
+   "i": 32,
+   "met": true,
+   "why": "Decision timestamps and approval dates are required."
+  },
+  {
+   "i": 33,
+   "met": true,
+   "why": "Step 6.5 requires updating plans, schedules and budgets with version control."
+  },
+  {
+   "i": 34,
+   "met": false,
+   "why": "The outcome is communicated to the requestor and informed functions, but there is no training or attestation capture for the change itself."
+  },
+  {
+   "i": 35,
+   "met": false,
+   "why": "There is no risk register linkage requirement."
+  },
+  {
+   "i": 36,
+   "met": false,
+   "why": "There is no issue log linkage requirement."
+  },
+  {
+   "i": 37,
+   "met": false,
+   "why": "The form goes to the Project Manager, but no submission channel or system is defined."
+  },
+  {
+   "i": 38,
+   "met": true,
+   "why": "The Project Manager receives and logs requests, returns incomplete ones and assigns the Change ID."
+  },
+  {
+   "i": 39,
+   "met": true,
+   "why": "Tracker statuses are Submitted, In review, Approved, Rejected, Escalated and Closed; the form's Final Status aligns, though Withdrawn is missing."
+  },
+  {
+   "i": 40,
+   "met": true,
+   "why": "Field 1 is the Change ID."
+  },
+  {
+   "i": 41,
+   "met": true,
+   "why": "Field 4 captures requestor name and role; contact details are not requested."
+  },
+  {
+   "i": 42,
+   "met": true,
+   "why": "Field 5 is Date submitted."
+  },
+  {
+   "i": 43,
+   "met": true,
+   "why": "Field 3 is Project / program."
+  },
+  {
+   "i": 44,
+   "met": false,
+   "why": "There is no short title or summary field on the form."
+  },
+  {
+   "i": 45,
+   "met": true,
+   "why": "Field 7 is the description of change."
+  },
+  {
+   "i": 46,
+   "met": true,
+   "why": "Field 9 is a multi-select covering timeline, scope, budget and regulatory deliverable."
+  },
+  {
+   "i": 47,
+   "met": false,
+   "why": "There are impact fields for timeline, budget and filing/compliance, but no separate scope impact field."
+  },
+  {
+   "i": 48,
+   "met": true,
+   "why": "Section 6 captures name, role, date and decision per function, with written or digital sign-off."
+  },
+  {
+   "i": 49,
+   "met": true,
+   "why": "Field 32 is Final status, and the approval rows carry the decision and date."
+  },
+  {
+   "i": 50,
+   "met": true,
+   "why": "Field 33 is Decision and reasoning."
+  },
+  {
+   "i": 51,
+   "met": true,
+   "why": "Field 17 is Attachments."
+  },
+  {
+   "i": 52,
+   "met": true,
+   "why": "Field 32 is Final status."
+  },
+  {
+   "i": 53,
+   "met": true,
+   "why": "Field 35 is the archive reference (repository location)."
+  },
+  {
+   "i": 54,
+   "met": true,
+   "why": "The RACI matrix maps functions to the four process stages."
+  },
+  {
+   "i": 55,
+   "met": true,
+   "why": "Sections 1–12 and sub-steps 6.1–6.7 are numbered."
+  },
+  {
+   "i": 56,
+   "met": true,
+   "why": "Appendix D is a version history table with version, date, author and summary."
+  },
+  {
+   "i": 57,
+   "met": true,
+   "why": "Project Management initiates the request, per the RACI and the functional text."
+  },
+  {
+   "i": 58,
+   "met": true,
+   "why": "Project Management maintains the Change Log Tracker."
+  },
+  {
+   "i": 59,
+   "met": true,
+   "why": "Fast-track has defined conditions, PM and QA joint approval, mandatory logging and escalation; it has no explicit retroactive-approval wording."
+  },
+  {
+   "i": 60,
+   "met": true,
+   "why": "Field 14 is a 1–5 risk rating."
+  },
+  {
+   "i": 61,
+   "met": true,
+   "why": "The Section 10 sequence runs PM submit, QA, Tech Ops, Finance if budget, Regulatory if filing, client, PM Lead; fast-track is PM plus QA, still logged."
+  },
+  {
+   "i": 62,
+   "met": true,
+   "why": "The trigger table has the 2-business-day, $5,000, contract/CRO and regulatory submission items."
+  },
+  {
+   "i": 63,
+   "met": true,
+   "why": "Both documents are professionally structured with numbered sections, tables, appendices and a matching form; open items are flagged transparently."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 17551,
+  "completion_tokens": 4659,
+  "total_tokens": 22210,
+  "cost": 0.081692,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.081692,
+   "upstream_inference_prompt_cost": 0.035102,
+   "upstream_inference_completions_cost": 0.04659
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1997,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 64,
+ "rubric_items": 64
+}

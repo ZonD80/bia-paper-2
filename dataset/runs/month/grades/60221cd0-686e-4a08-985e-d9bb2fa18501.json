@@ -1,0 +1,139 @@
+{
+ "task_id": "60221cd0-686e-4a08-985e-d9bb2fa18501",
+ "bia": "lena",
+ "occupation": "News Analysts, Reporters, and Journalists",
+ "files": [
+  "1798535161-KBA-20261229-LS-virginia-election-article.pdf"
+ ],
+ "points": 29,
+ "earned": 28,
+ "score": 0.966,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "A single PDF was delivered."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "Body is about 375 words and about 397 with headings. Adding title, date, byline and link gives roughly 420, still within 300–500."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "The article refers to the governor's race several times."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "It states the primary is Tuesday, June 17."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "It states the general election is Tuesday, November 4 and that the governor's race is on that ballot."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "It covers election-day, early in-person, and mail voting, plus drop-off."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "www.elections.virginia.gov appears at the end, under 'More information'."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "No candidate is endorsed."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "There are no calls to support or oppose any candidate or party."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "No opinions about candidates or platforms are given."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "The tone is informational throughout."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "The content is about Virginia's 2025 elections and voting processes."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "Early voting runs until 5 p.m. Saturday, June 14."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "The absentee application deadline is 5 p.m. Friday, June 6."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "Early voting runs until 5 p.m. Saturday, November 1."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "The absentee application deadline is 5 p.m. Friday, October 24."
+  },
+  {
+   "i": 16,
+   "met": false,
+   "why": "The body only says 'the department's Citizen Portal' and never names the Virginia Department of Elections. Only the URL names the source."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "It says ballots can be returned by mail or dropped off at the registrar's office or a drop-off site."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "Polls are stated to open at 6 a.m. and close at 7 p.m."
+  },
+  {
+   "i": 19,
+   "met": false,
+   "why": "The PDF has no images, so the penalty does not apply."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 3607,
+  "completion_tokens": 1253,
+  "total_tokens": 4860,
+  "cost": 0.019744,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.019744,
+   "upstream_inference_prompt_cost": 0.007214,
+   "upstream_inference_completions_cost": 0.01253
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 478,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 20,
+ "rubric_items": 20
+}

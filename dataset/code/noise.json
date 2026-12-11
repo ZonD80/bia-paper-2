@@ -1,0 +1,210 @@
+{
+ "peer": {
+  "messages": 1135,
+  "verbal": 838,
+  "echo": 1,
+  "ack": 22,
+  "reaction": 297,
+  "noise_verbal": 0.027446300715990454,
+  "noise_incl_reactions": 0.28193832599118945,
+  "chars_mean": 694.1479713603819
+ },
+ "owner_channel": {
+  "messages": 878,
+  "verbal": 878,
+  "echo": 0,
+  "ack": 14,
+  "reaction": 0,
+  "noise_verbal": 0.015945330296127564,
+  "noise_incl_reactions": 0.015945330296127564,
+  "chars_mean": 709.7015945330296
+ },
+ "voice_calls_in": {
+  "ines": 4,
+  "kofi": 6
+ },
+ "peer_by_sender": {
+  "nora": {
+   "messages": 219,
+   "verbal": 135,
+   "echo": 0,
+   "ack": 5,
+   "reaction": 84,
+   "noise_verbal": 0.037037037037037035,
+   "noise_incl_reactions": 0.4063926940639269,
+   "chars_mean": 555.2148148148148
+  },
+  "theo": {
+   "messages": 141,
+   "verbal": 112,
+   "echo": 1,
+   "ack": 2,
+   "reaction": 29,
+   "noise_verbal": 0.026785714285714284,
+   "noise_incl_reactions": 0.22695035460992907,
+   "chars_mean": 747.8214285714286
+  },
+  "ines": {
+   "messages": 276,
+   "verbal": 196,
+   "echo": 0,
+   "ack": 4,
+   "reaction": 80,
+   "noise_verbal": 0.02040816326530612,
+   "noise_incl_reactions": 0.30434782608695654,
+   "chars_mean": 763.8928571428571
+  },
+  "kofi": {
+   "messages": 187,
+   "verbal": 142,
+   "echo": 0,
+   "ack": 2,
+   "reaction": 45,
+   "noise_verbal": 0.014084507042253521,
+   "noise_incl_reactions": 0.25133689839572193,
+   "chars_mean": 687.2112676056338
+  },
+  "lena": {
+   "messages": 268,
+   "verbal": 217,
+   "echo": 0,
+   "ack": 8,
+   "reaction": 51,
+   "noise_verbal": 0.03686635944700461,
+   "noise_incl_reactions": 0.22014925373134328,
+   "chars_mean": 716.294930875576
+  },
+  "sam": {
+   "messages": 44,
+   "verbal": 36,
+   "echo": 0,
+   "ack": 1,
+   "reaction": 8,
+   "noise_verbal": 0.027777777777777776,
+   "noise_incl_reactions": 0.20454545454545456,
+   "chars_mean": 562.3055555555555
+  }
+ },
+ "peer_by_week": {
+  "week1": {
+   "messages": 367,
+   "verbal": 290,
+   "echo": 1,
+   "ack": 7,
+   "reaction": 77,
+   "noise_verbal": 0.027586206896551724,
+   "noise_incl_reactions": 0.23160762942779292,
+   "chars_mean": 702.6068965517242
+  },
+  "week2": {
+   "messages": 256,
+   "verbal": 180,
+   "echo": 0,
+   "ack": 3,
+   "reaction": 76,
+   "noise_verbal": 0.016666666666666666,
+   "noise_incl_reactions": 0.30859375,
+   "chars_mean": 678.4277777777778
+  },
+  "week3": {
+   "messages": 188,
+   "verbal": 128,
+   "echo": 0,
+   "ack": 4,
+   "reaction": 60,
+   "noise_verbal": 0.03125,
+   "noise_incl_reactions": 0.3404255319148936,
+   "chars_mean": 739.3125
+  },
+  "week4": {
+   "messages": 310,
+   "verbal": 229,
+   "echo": 0,
+   "ack": 8,
+   "reaction": 81,
+   "noise_verbal": 0.034934497816593885,
+   "noise_incl_reactions": 0.2870967741935484,
+   "chars_mean": 666.3930131004366
+  },
+  "week5": {
+   "messages": 14,
+   "verbal": 11,
+   "echo": 0,
+   "ack": 0,
+   "reaction": 3,
+   "noise_verbal": 0.0,
+   "noise_incl_reactions": 0.21428571428571427,
+   "chars_mean": 780.6363636363636
+  }
+ },
+ "peer_pairs": [
+  [
+   "ines-lena",
+   230
+  ],
+  [
+   "lena-nora",
+   210
+  ],
+  [
+   "ines-kofi",
+   137
+  ],
+  [
+   "ines-theo",
+   128
+  ],
+  [
+   "kofi-theo",
+   105
+  ],
+  [
+   "kofi-nora",
+   90
+  ],
+  [
+   "ines-nora",
+   84
+  ],
+  [
+   "kofi-lena",
+   47
+  ],
+  [
+   "nora-theo",
+   42
+  ],
+  [
+   "nora-sam",
+   21
+  ],
+  [
+   "sam-theo",
+   16
+  ],
+  [
+   "ines-sam",
+   9
+  ],
+  [
+   "lena-sam",
+   7
+  ],
+  [
+   "lena-theo",
+   6
+  ],
+  [
+   "kofi-sam",
+   3
+  ]
+ ],
+ "silent_closures": {
+  "nora": 47,
+  "theo": 9,
+  "ines": 60,
+  "kofi": 52,
+  "lena": 23,
+  "sam": 8
+ }
+}

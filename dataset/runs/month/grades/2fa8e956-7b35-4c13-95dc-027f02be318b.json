@@ -1,0 +1,179 @@
+{
+ "task_id": "2fa8e956-7b35-4c13-95dc-027f02be318b",
+ "bia": "sam",
+ "occupation": "Concierges",
+ "files": [
+  "1799399767-KBA-20270108-SO-Napa Valley Wineries Within an Hour.docx"
+ ],
+ "points": 33,
+ "earned": 33,
+ "score": 1.0,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "The deliverable is a .docx file."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "The delivery note says the file was converted to PDF and confirmed at 4 pages."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "The delivery note states the footer is 'Napa Valley Wineries'. The text render does not show footers, so this rests on that statement."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "A standard document footer repeats on every page, and the worker reports it set."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "The worker reports the footer at 14 pt with Georgia named in the file. It renders via a Gelasio substitute only because Georgia is not installed on the build machine."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "The worker reports 9 pt black body text with Georgia named as the font."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "The worker reports grape varieties in purple at 9 pt Georgia."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "The title, subtitle, every entry line and the closing note all name The Westin Verasa Napa."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "All 20 entries have a winery name."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "Every entry has a description."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "Descriptions are one sentence each, except Alpha Omega's, which is two."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "Every entry gives days and time ranges, with closures noted where relevant."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "Every entry has a full street address."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "Every entry has a phone number."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "Distances are given in 'mi' for every entry."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "All listed wineries are established tasting venues, and the entries mention tastings or visiting hours."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "No winery is repeated."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "Each winery has its own self-contained block."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "The worker reports the specified fonts, sizes and colours applied throughout the entries."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "All 20 wineries are within 36 minutes and offer tastings. Most list several grape types, though a few list only two or three."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "Drive times are durations such as 'about 10 min'."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "Every entry gives a distance."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "All drive times are between 10 and 36 minutes, within the one-hour limit."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "The wineries are well-known Napa names that regularly appear on Visit Napa Valley and similar resources."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "The document cites Google Maps listings and each winery's own website, which are relevant and reliable."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "Distances use a consistent 'X.X mi' format in every entry."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "A Carol M. Highsmith public-domain vineyard photo from the Library of Congress is included and credited."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "The document is clean and complete, with no placeholders. The Georgia/Gelasio rendering note is disclosed in the delivery message, not in the document."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 9222,
+  "completion_tokens": 1909,
+  "total_tokens": 11131,
+  "cost": 0.037534,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.037534,
+   "upstream_inference_prompt_cost": 0.018444,
+   "upstream_inference_completions_cost": 0.01909
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 745,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 28,
+ "rubric_items": 28
+}

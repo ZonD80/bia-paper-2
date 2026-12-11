@@ -1,0 +1,321 @@
+{
+ "task_id": "7d7fc9a7-21a7-4b83-906f-416dea5ad04f",
+ "bia": "theo",
+ "occupation": "Accountants and Auditors",
+ "files": [
+  "1797584603-KBA-20261218-TB-Aurisic-prepaid-amortization.xlsx",
+  "1797609631-KBA-20261218-TB-AFC-KRI-audit-sample-testing.xlsx",
+  "1797843612-KBA-20261217-TB-Brightwater-fee-card.xlsx"
+ ],
+ "points": 95,
+ "earned": 90,
+ "score": 0.947,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "The prepaid amortization deliverable is a single .xlsx workbook. An unrelated AFC-KRI workbook was also attached, but it belongs to a different job."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "A sheet named 'Prepaid Summary' exists."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "A sheet named 'Prepaid Expenses (1250)' exists."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "A sheet named 'Prepaid Insurance (1251)' exists."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "Cell A1 of the summary reads 'Aurisic'."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "Cell A3 states 'Reporting period: January 1 – April 30, 2025'."
+  },
+  {
+   "i": 6,
+   "met": false,
+   "why": "Every summary figure renders as a plain number, with no formulas or cross-sheet references shown, so the totals appear hard-coded."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "The summary shows 559,377.61 for 1250 as both the schedule and GL ending balance."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "The summary shows 369,976.70 for 1251."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "The summary total is 929,354.31."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "YTD amortization is 527,778.60 for 1250 and 198,721.52 for 1251, which equals the sum of the Jan–Apr amortization shown in each detail tab's activity block."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "The summary uses an account / name / amount-columns layout."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "1250 lists 41 invoices, matching the 24 + 2 + 7 + 8 invoice register."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "Amounts appear to be extracted exactly: additions reconcile to the GL, and no discrepancy is visible."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "A six-month term starting in the invoice month is applied, and the balances run to zero after six months. The period label says 'Jan–Jul', which is a wording inconsistency."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "Monthly expense is amount/6, straight-line."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "Rows are sorted alphabetically by vendor."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "Original amount, a period text giving start and end, monthly expense, and monthly remaining balances are all present. The period is one text column and its end month is mislabelled."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "Jan–Apr 2025 columns are shown, and later months as well."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "Lines are blank before their start month and amortize only within the term."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "Per-line balances roll forward consistently, with each month's drop equal to the monthly expense (within a cent)."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "The TOTAL row ties to the monthly ending balances, and the activity block reconciles."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "Jan ending balance is 518,934.86."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "Feb ending balance is 426,673.13."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "Mar ending balance is 473,655.55."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "Apr ending balance is 559,377.61."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "The bottom block has an Additions column for Jan–Apr."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "The bottom block has an Amortization expense column for Jan–Apr."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "The bottom block has an Ending balance column for Jan–Apr."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "The GL balance and Variance columns are present, with variance 0 each month."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "No negative amortization appears."
+  },
+  {
+   "i": 31,
+   "met": true,
+   "why": "No line balance increases after its addition month."
+  },
+  {
+   "i": 32,
+   "met": true,
+   "why": "1251 lists 25 invoices: 21 Good Insurance and 4 BCBS."
+  },
+  {
+   "i": 33,
+   "met": true,
+   "why": "Amounts appear correct, and additions of 568,698.22 reconcile to the GL."
+  },
+  {
+   "i": 34,
+   "met": true,
+   "why": "Good Insurance runs Jan–Dec 2025, and BCBS payments are each treated as one month of coverage."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "Good Insurance is amortized straight-line over 12 months, Jan–Dec 2025."
+  },
+  {
+   "i": 36,
+   "met": true,
+   "why": "BCBS amortization starts in Feb 2025, with each payment covering the following month. Only four payments exist through April, so nothing extends to Jan 2026."
+  },
+  {
+   "i": 37,
+   "met": true,
+   "why": "Jan–Apr columns are shown."
+  },
+  {
+   "i": 38,
+   "met": true,
+   "why": "Per-line balances roll forward consistently."
+  },
+  {
+   "i": 39,
+   "met": true,
+   "why": "The totals row and monthly activity block tie to the line sums."
+  },
+  {
+   "i": 40,
+   "met": true,
+   "why": "Jan ending balance is 506,657.98."
+  },
+  {
+   "i": 41,
+   "met": true,
+   "why": "Feb ending balance is 461,097.55."
+  },
+  {
+   "i": 42,
+   "met": true,
+   "why": "Mar ending balance is 415,537.13."
+  },
+  {
+   "i": 43,
+   "met": true,
+   "why": "Apr ending balance is 369,976.70."
+  },
+  {
+   "i": 44,
+   "met": true,
+   "why": "Rows are organized by vendor, BCBS then Good Insurance."
+  },
+  {
+   "i": 45,
+   "met": true,
+   "why": "Original amount, a period text, monthly expense and monthly remaining balances are present."
+  },
+  {
+   "i": 46,
+   "met": true,
+   "why": "A bottom block shows additions, amortization and ending balance for Jan–Apr."
+  },
+  {
+   "i": 47,
+   "met": true,
+   "why": "GL and Variance columns are present, with variance 0 each month."
+  },
+  {
+   "i": 48,
+   "met": true,
+   "why": "No negative amortization appears."
+  },
+  {
+   "i": 49,
+   "met": true,
+   "why": "No unexplained balance increases appear."
+  },
+  {
+   "i": 50,
+   "met": true,
+   "why": "A COA account column maps each invoice to an expense account number, and the tabs are labelled 1250 and 1251. The mapping is flagged as a suggestion."
+  },
+  {
+   "i": 51,
+   "met": false,
+   "why": "Line-level detail shows only remaining balances. The summary blocks give additions, amortization and ending balance but no explicit beginning-balance column for each month."
+  },
+  {
+   "i": 52,
+   "met": false,
+   "why": "Dates are text strings and the dollar formatting is not visible in the rendered text, so this is not supported."
+  },
+  {
+   "i": 53,
+   "met": true,
+   "why": "A Description column (IT Services, Subscription, and so on) classifies the nature of each prepaid."
+  },
+  {
+   "i": 54,
+   "met": true,
+   "why": "The structure is equivalent, with vendor, invoice, date, description, COA account, amount, period, monthly expense and monthly balances all present."
+  },
+  {
+   "i": 55,
+   "met": true,
+   "why": "The workbook has clear titles, headers, reconciliation tables and a notes tab, and is well organized. It has some weaknesses, such as hard-coded values."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 70145,
+  "completion_tokens": 5725,
+  "total_tokens": 75870,
+  "cost": 0.19754,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.19754,
+   "upstream_inference_prompt_cost": 0.14029,
+   "upstream_inference_completions_cost": 0.05725
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3260,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 56,
+ "rubric_items": 56
+}

@@ -1,0 +1,295 @@
+{
+ "task_id": "6436ff9e-c5f2-47ba-9aaa-49d89b0594ab",
+ "bia": "kofi",
+ "occupation": "General and Operations Managers",
+ "files": [
+  "1798103450-KBA-20261224-KM-class-evaluation-form.docx"
+ ],
+ "points": 63,
+ "earned": 53,
+ "score": 0.841,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "A single .docx file was delivered."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "Nothing in the rendered text suggests tracked changes or comments."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "The form opens with 'Thank you for taking a class with us' and closes with 'Thank you for your feedback'."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "Section 2, 'About You (Optional)', and Section 1, which collects name and email, cover student information."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "Section 4, 'About the Class', is a class feedback section."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "Section 5, 'About Your Instructor', is an instructor evaluation section."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "Section 6, 'What Comes Next For You', covers future interests."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Section 3, 'How You Found Us', covers marketing data."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "Section 7, 'Sharing Your Experience', holds the testimonial and consent items."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "Section 2 is headed '(Optional)' and says the questions are optional."
+  },
+  {
+   "i": 10,
+   "met": false,
+   "why": "Heading bold and font size cannot be verified from the text, so this is not clearly supported."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "The delivery message says each section has a rule and heading, which clearly separates the sections."
+  },
+  {
+   "i": 12,
+   "met": false,
+   "why": "The rating grids are multiple-choice grids, which are not among the listed standard types, and several items combine fields."
+  },
+  {
+   "i": 13,
+   "met": false,
+   "why": "The multi-row/column rating grids are exactly the matrix structure this item excludes."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "Every free-text prompt has underlines or blank lines."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "All choice questions show their options as checkboxes."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "Q17 asks for an overall rating of the class."
+  },
+  {
+   "i": 17,
+   "met": false,
+   "why": "The scale uses word labels (Excellent to Poor), not a numeric range."
+  },
+  {
+   "i": 18,
+   "met": false,
+   "why": "There is no numeric scale, so no '1 = Poor, 5 = Excellent' style endpoint labels."
+  },
+  {
+   "i": 19,
+   "met": false,
+   "why": "No numbers are used. Columns run from Excellent down to Poor, so higher-is-better is not shown numerically."
+  },
+  {
+   "i": 20,
+   "m": null,
+   "met": true,
+   "why": "Q9–Q16 add pace, value, materials and studio setup ratings."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "Q19 asks what could be improved next time."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "Q18 asks what went well."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "Q20–Q25 are instructor ratings."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "Q27 is an open comment field about the instructor."
+  },
+  {
+   "i": 25,
+   "met": false,
+   "why": "Items such as 'handouts and materials were clear and useful', 'time and money' and 'answered questions and offered help' join two topics."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "Q28 asks which kinds of classes or options interest the student."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "Q28 is a check-all-that-apply question."
+  },
+  {
+   "i": 28,
+   "met": false,
+   "why": "Q28 has no 'Other (please specify)' option, though Q30 offers a free-text 'not offered yet' field."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "Q29 asks which days and times suit the student."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "Q7 asks how the student heard about the class."
+  },
+  {
+   "i": 31,
+   "met": true,
+   "why": "Q7 says 'Please check all that apply.'"
+  },
+  {
+   "i": 32,
+   "met": true,
+   "why": "Not applicable, because Q7 uses checkboxes rather than single-select."
+  },
+  {
+   "i": 33,
+   "met": true,
+   "why": "Q7 includes 'Other' with a write-in line."
+  },
+  {
+   "i": 34,
+   "met": true,
+   "why": "Q34 is an optional short-statement paragraph field."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "Q32 asks permission to quote comments, with Yes/No options."
+  },
+  {
+   "i": 36,
+   "met": true,
+   "why": "Q1 is labeled '(optional)' and the form says any question can be skipped."
+  },
+  {
+   "i": 37,
+   "met": true,
+   "why": "The text shows no spelling errors, and the worker proofread it and fixed British spellings."
+  },
+  {
+   "i": 38,
+   "met": true,
+   "why": "No question text is repeated within a section."
+  },
+  {
+   "i": 39,
+   "met": true,
+   "why": "All rating grids use the same five-column scale."
+  },
+  {
+   "i": 40,
+   "met": true,
+   "why": "Q7, Q28 and Q29 all say 'Please check all that apply.'"
+  },
+  {
+   "i": 41,
+   "met": true,
+   "why": "The title is 'CLASS EVALUATION FORM'."
+  },
+  {
+   "i": 42,
+   "met": true,
+   "why": "'Your answers help us make our classes better' states the purpose near the top."
+  },
+  {
+   "i": 43,
+   "met": false,
+   "why": "Q6 (who came with you) has no 'Prefer not to say' option, though Q2–Q5 do."
+  },
+  {
+   "i": 44,
+   "met": true,
+   "why": "Age is captured in ranges."
+  },
+  {
+   "i": 45,
+   "met": true,
+   "why": "Location is captured only as 'live nearby / work nearby / traveled', with no address."
+  },
+  {
+   "i": 46,
+   "met": true,
+   "why": "Art experience uses categories: first time, hobby, studied or works in a creative field."
+  },
+  {
+   "i": 47,
+   "met": true,
+   "why": "Every rating grid has a 'Not applicable' column."
+  },
+  {
+   "i": 48,
+   "met": true,
+   "why": "The form is well structured: numbered questions, clear sections, rating grids, a footer and a team handover page."
+  },
+  {
+   "i": 49,
+   "met": true,
+   "why": "The wording is plain and clear with no typos."
+  },
+  {
+   "i": 50,
+   "met": true,
+   "why": "The tone is friendly and professional, for example 'We would love to tell other people…'."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 9252,
+  "completion_tokens": 3472,
+  "total_tokens": 12724,
+  "cost": 0.053224,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.053224,
+   "upstream_inference_prompt_cost": 0.018504,
+   "upstream_inference_completions_cost": 0.03472
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1471,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 51,
+ "rubric_items": 51
+}

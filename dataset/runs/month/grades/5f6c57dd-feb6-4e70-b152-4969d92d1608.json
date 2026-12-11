@@ -1,0 +1,725 @@
+{
+ "task_id": "5f6c57dd-feb6-4e70-b152-4969d92d1608",
+ "bia": "theo",
+ "occupation": "Financial Managers",
+ "files": [
+  "1798622889-Branch_Reporting_Package_2023-2024.xlsx",
+  "1798622889-README.md"
+ ],
+ "points": 197,
+ "earned": 179,
+ "score": 0.909,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "A single .xlsx workbook holds the whole package."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "Five separate report tabs, one per component, plus a Read me tab."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "Tab 1 has an entity selector in B3 (branch, Corporate, region, All Branches, Company Total)."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "Tab 2 has the same entity selector in B3."
+  },
+  {
+   "i": 4,
+   "met": false,
+   "why": "Tab 4's only selector (B17) picks a region A–G for the detail block. It offers no branch or aggregate-company choice."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "Tab 5 has an entity selector in B3."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "Branch selectors on tabs 1, 2 and 5 include 'All Branches' and 'Company Total'."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Company Total sums the branches plus Corporate (revenue 183.7M). All Branches sums the ten branches."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "FY2024 is built from M13–M24 throughout."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "FY2023 is built from M1–M12 throughout."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "Section A compares M23 (Nov-24) with M24 (Dec-24)."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "Revenue line is present."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "Labor, Material, Other and Total COGS lines are present."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "All five SG&A lines plus Total SG&A are present."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "MoM $ variance column is present."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "Revenue variance is C7-B7, i.e. M24 minus M23."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "COGS variance is the M24-minus-M23 magnitude with the sign flipped, as the task's convention requires."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "SG&A variance is the M24-minus-M23 magnitude with the sign flipped, as the task's convention requires."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "MoM % variance column is present."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "Revenue % is D/ABS(M23), i.e. (M24-M23)/M23."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "COGS % uses the same base, with sign flipped per the convention."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "SG&A % uses the same base, with sign flipped per the convention."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "FY2023 column is present in section B."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "FY2023 is the sum of M1–M12 (Calc column AA)."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "FY2024 column is present in section B."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "FY2024 is the sum of M13–M24 (Calc column AB)."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "YoY $ variance column is present."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "Revenue YoY is C27-B27, i.e. FY2024 minus FY2023."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "COGS YoY is the FY2024-minus-FY2023 magnitude with sign flipped per the convention."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "SG&A YoY is the FY2024-minus-FY2023 magnitude with sign flipped per the convention."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "Revenue YoY % is D/ABS(FY2023)."
+  },
+  {
+   "i": 31,
+   "met": true,
+   "why": "COGS YoY % uses the same base, with sign flipped per the convention."
+  },
+  {
+   "i": 32,
+   "met": true,
+   "why": "SG&A YoY % uses the same base, with sign flipped per the convention."
+  },
+  {
+   "i": 33,
+   "met": true,
+   "why": "YoY % variance column is present."
+  },
+  {
+   "i": 34,
+   "met": true,
+   "why": "SG&A increases show negative (e.g. -9,945)."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "COGS increases show negative (e.g. -20,566)."
+  },
+  {
+   "i": 36,
+   "met": true,
+   "why": "Revenue increases show positive (+27,247)."
+  },
+  {
+   "i": 37,
+   "met": true,
+   "why": "Gross margin is Revenue minus Total COGS wherever shown."
+  },
+  {
+   "i": 38,
+   "met": true,
+   "why": "EBITDA line is present."
+  },
+  {
+   "i": 39,
+   "met": false,
+   "why": "Tabs 1 and 2 have no EBITDA % row."
+  },
+  {
+   "i": 40,
+   "met": true,
+   "why": "EBITDA = Revenue - COGS - SG&A - allocations."
+  },
+  {
+   "i": 41,
+   "met": true,
+   "why": "G&A admin SG&A line is present."
+  },
+  {
+   "i": 42,
+   "met": true,
+   "why": "Implementation SG&A line is present."
+  },
+  {
+   "i": 43,
+   "met": true,
+   "why": "Operations SG&A line is present."
+  },
+  {
+   "i": 44,
+   "met": true,
+   "why": "Sales SG&A line is present."
+  },
+  {
+   "i": 45,
+   "met": true,
+   "why": "Marketing SG&A line is present."
+  },
+  {
+   "i": 46,
+   "met": true,
+   "why": "Labor, Material and Other COGS breakdown is present."
+  },
+  {
+   "i": 47,
+   "met": true,
+   "why": "Shared-service allocations and Depreciation lines are present."
+  },
+  {
+   "i": 48,
+   "met": true,
+   "why": "Columns M13–M24 cover all 12 months of 2024."
+  },
+  {
+   "i": 49,
+   "met": true,
+   "why": "FY2023 and FY2024 columns (N, O) are included."
+  },
+  {
+   "i": 50,
+   "met": true,
+   "why": "Revenue, COGS and SG&A are shown for every month."
+  },
+  {
+   "i": 51,
+   "met": true,
+   "why": "All lines are driven by the B3 selector via INDEX/MATCH."
+  },
+  {
+   "i": 52,
+   "met": false,
+   "why": "The statement stops at operating income. There is no net income line."
+  },
+  {
+   "i": 53,
+   "met": false,
+   "why": "Tab 2 has no EBITDA % row."
+  },
+  {
+   "i": 54,
+   "met": true,
+   "why": "EBITDA row is present on tab 2."
+  },
+  {
+   "i": 55,
+   "met": true,
+   "why": "Gross margin row is present on tab 2."
+  },
+  {
+   "i": 56,
+   "met": true,
+   "why": "Labor, Material and Other COGS rows are present on tab 2."
+  },
+  {
+   "i": 57,
+   "met": true,
+   "why": "All five SG&A category rows are present on tab 2."
+  },
+  {
+   "i": 58,
+   "met": true,
+   "why": "Ten branches are ranked on the five metrics."
+  },
+  {
+   "i": 59,
+   "met": true,
+   "why": "Growth is (FY2024-FY2023)/FY2023 revenue using the Calc FY columns."
+  },
+  {
+   "i": 60,
+   "met": true,
+   "why": "ARPU is FY2024 revenue divided by FY2024 revenue units."
+  },
+  {
+   "i": 61,
+   "met": true,
+   "why": "Revenue per average sales headcount, labeled in the note and applied consistently."
+  },
+  {
+   "i": 62,
+   "met": true,
+   "why": "GM growth is (GM24-GM23)/GM23."
+  },
+  {
+   "i": 63,
+   "met": true,
+   "why": "GM = Revenue - Labor, Material and Other COGS."
+  },
+  {
+   "i": 64,
+   "met": true,
+   "why": "Order growth is calculated from Orders (Units)."
+  },
+  {
+   "i": 65,
+   "met": true,
+   "why": "A Rank column follows each metric."
+  },
+  {
+   "i": 66,
+   "met": true,
+   "why": "RANK descending, so the highest value is rank 1."
+  },
+  {
+   "i": 67,
+   "met": true,
+   "why": "Formulas are wrapped in IFERROR returning blank or n/a."
+  },
+  {
+   "i": 68,
+   "met": true,
+   "why": "The ranking table lists all ten branches. The detail selector sits in a separate block."
+  },
+  {
+   "i": 69,
+   "met": true,
+   "why": "Regions A–G are shown for FY2023."
+  },
+  {
+   "i": 70,
+   "met": true,
+   "why": "Regions A–G are shown for FY2024."
+  },
+  {
+   "i": 71,
+   "met": true,
+   "why": "Revenue is reported by region and year."
+  },
+  {
+   "i": 72,
+   "met": true,
+   "why": "SG&A expenses are reported by region and year."
+  },
+  {
+   "i": 73,
+   "met": true,
+   "why": "Shared-service allocations are reported by region and year."
+  },
+  {
+   "i": 74,
+   "met": true,
+   "why": "EBITDA is reported by region and year."
+  },
+  {
+   "i": 75,
+   "met": false,
+   "why": "Revenue ties, but regional SG&A, allocations and EBITDA exclude Corporate. Regions A–G therefore do not sum to the Company Total (SG&A 31.6M vs 64.9M)."
+  },
+  {
+   "i": 76,
+   "met": false,
+   "why": "Same for FY2023: regional SG&A, allocations and EBITDA do not sum to the Company Total without the Corporate column."
+  },
+  {
+   "i": 77,
+   "met": true,
+   "why": "Mapping gives each region one or two branches."
+  },
+  {
+   "i": 78,
+   "met": true,
+   "why": "Each of the ten branches is mapped to exactly one region."
+  },
+  {
+   "i": 79,
+   "met": false,
+   "why": "No EBITDA % shown for regions."
+  },
+  {
+   "i": 80,
+   "met": false,
+   "why": "No EBITDA % shown for regions."
+  },
+  {
+   "i": 81,
+   "met": false,
+   "why": "No SG&A % shown for regions."
+  },
+  {
+   "i": 82,
+   "met": false,
+   "why": "No SG&A % shown for regions."
+  },
+  {
+   "i": 83,
+   "met": false,
+   "why": "No GM % shown for regions."
+  },
+  {
+   "i": 84,
+   "met": false,
+   "why": "No GM % shown for regions."
+  },
+  {
+   "i": 85,
+   "met": false,
+   "why": "No direct costs row in the regional view."
+  },
+  {
+   "i": 86,
+   "met": true,
+   "why": "Implementation hours divided by implementation headcount."
+  },
+  {
+   "i": 87,
+   "met": true,
+   "why": "Reported for M13–M24 and the FY columns."
+  },
+  {
+   "i": 88,
+   "met": true,
+   "why": "FY2024 column (P) is present."
+  },
+  {
+   "i": 89,
+   "met": true,
+   "why": "Revenue divided by implementation plus operations headcount."
+  },
+  {
+   "i": 90,
+   "met": true,
+   "why": "Monthly values are shown."
+  },
+  {
+   "i": 91,
+   "met": true,
+   "why": "FY2024 value is shown."
+  },
+  {
+   "i": 92,
+   "met": true,
+   "why": "Revenue divided by sales headcount."
+  },
+  {
+   "i": 93,
+   "met": true,
+   "why": "Monthly values are shown."
+  },
+  {
+   "i": 94,
+   "met": true,
+   "why": "FY2024 value is shown."
+  },
+  {
+   "i": 95,
+   "met": true,
+   "why": "Total expenses (COGS, SG&A, allocations and depreciation) divided by total headcount."
+  },
+  {
+   "i": 96,
+   "met": true,
+   "why": "Monthly values are shown."
+  },
+  {
+   "i": 97,
+   "met": true,
+   "why": "FY2024 is shown. The basis, including depreciation, is stated in the message and on the Read me tab."
+  },
+  {
+   "i": 98,
+   "met": true,
+   "why": "The expense basis is stated on the Read me tab and in the metric label."
+  },
+  {
+   "i": 99,
+   "met": true,
+   "why": "Revenue units divided by project backlog units."
+  },
+  {
+   "i": 100,
+   "met": true,
+   "why": "Monthly values are shown."
+  },
+  {
+   "i": 101,
+   "met": true,
+   "why": "FY value uses average backlog, with the method stated in A2."
+  },
+  {
+   "i": 102,
+   "met": true,
+   "why": "Backlog divided by (revenue units / days in month), with the basis stated in the label and A2."
+  },
+  {
+   "i": 103,
+   "met": true,
+   "why": "Annual value is reported (365-day basis noted)."
+  },
+  {
+   "i": 104,
+   "met": true,
+   "why": "Monthly values use actual days in each month."
+  },
+  {
+   "i": 105,
+   "met": true,
+   "why": "Tab 5 profitability section includes ARPU, per the delivery description (render truncated)."
+  },
+  {
+   "i": 106,
+   "met": true,
+   "why": "Monthly columns span all of tab 5."
+  },
+  {
+   "i": 107,
+   "met": true,
+   "why": "FY columns are included on tab 5."
+  },
+  {
+   "i": 108,
+   "met": true,
+   "why": "COGS per revenue unit is included per the description."
+  },
+  {
+   "i": 109,
+   "met": true,
+   "why": "Monthly columns are provided."
+  },
+  {
+   "i": 110,
+   "met": true,
+   "why": "FY columns are provided."
+  },
+  {
+   "i": 111,
+   "met": true,
+   "why": "EBITDA % of revenue is included per the description."
+  },
+  {
+   "i": 112,
+   "met": true,
+   "why": "Unit column and description indicate percent format."
+  },
+  {
+   "i": 113,
+   "met": true,
+   "why": "FY columns are provided."
+  },
+  {
+   "i": 114,
+   "met": true,
+   "why": "Monthly columns are provided."
+  },
+  {
+   "i": 115,
+   "met": true,
+   "why": "All metrics are driven by the B3 selector."
+  },
+  {
+   "i": 116,
+   "met": true,
+   "why": "IFERROR wraps the per-unit formulas, returning blank."
+  },
+  {
+   "i": 117,
+   "met": true,
+   "why": "IFERROR wraps the percentage formulas, returning blank."
+  },
+  {
+   "i": 118,
+   "met": true,
+   "why": "Percent fields appear formatted as percentages; the render does not clearly show this, but the unit column marks them '%'."
+  },
+  {
+   "i": 119,
+   "met": true,
+   "why": "Dollar fields appear formatted as currency; the render does not clearly show this, but the unit column marks them '$'."
+  },
+  {
+   "i": 120,
+   "met": true,
+   "why": "The sign convention is stated in A2 and A44 on tab 1."
+  },
+  {
+   "i": 121,
+   "met": true,
+   "why": "Tab 2 states FY2024 = M13–M24, and the headers show it."
+  },
+  {
+   "i": 122,
+   "met": true,
+   "why": "Tab 2 states FY2023 = M1–M12."
+  },
+  {
+   "i": 123,
+   "met": true,
+   "why": "All outputs are formulas over a Calc sheet."
+  },
+  {
+   "i": 124,
+   "met": true,
+   "why": "Assumptions are stated on the tabs and the Read me: headcount basis, corporate-only lines, backlog averaging and depreciation in expenses."
+  },
+  {
+   "i": 125,
+   "met": true,
+   "why": "Exactly ten branches are listed."
+  },
+  {
+   "i": 126,
+   "met": true,
+   "why": "Corporate is not in the ranked table."
+  },
+  {
+   "i": 127,
+   "met": true,
+   "why": "Shared-service allocations are a separate row, deducted in EBITDA."
+  },
+  {
+   "i": 128,
+   "met": false,
+   "why": "No conditional formatting is evident in the delivered text."
+  },
+  {
+   "i": 129,
+   "met": false,
+   "why": "No percent-of-total views alongside the absolute figures."
+  },
+  {
+   "i": 130,
+   "met": true,
+   "why": "A Read me tab is included (plus a README file)."
+  },
+  {
+   "i": 131,
+   "met": true,
+   "why": "Tabs are named clearly ('1 IS Comparison', '2 Trended IS 2024', etc.)."
+  },
+  {
+   "i": 132,
+   "met": true,
+   "why": "On tabs 1, 2 and 5 the selector drives all outputs. Tabs 3 and 4 show their full tables plus a selected-entity block."
+  },
+  {
+   "i": 133,
+   "met": true,
+   "why": "The same entity list is used on the entity-selector tabs."
+  },
+  {
+   "i": 134,
+   "met": true,
+   "why": "No contrary variances exist outside tab 1."
+  },
+  {
+   "i": 135,
+   "met": true,
+   "why": "No contrary variances exist outside tab 1."
+  },
+  {
+   "i": 136,
+   "met": true,
+   "why": "The mapping is shown on tab 4 (A2 note and member rows) and on the Lists tab."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 95681,
+  "completion_tokens": 8291,
+  "total_tokens": 103972,
+  "cost": 0.274272,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.274272,
+   "upstream_inference_prompt_cost": 0.191362,
+   "upstream_inference_completions_cost": 0.08291
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3209,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 137,
+ "rubric_items": 137
+}

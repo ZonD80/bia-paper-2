@@ -1,0 +1,149 @@
+{
+ "task_id": "a10ec48c-168e-476c-8fe3-23b2a5f616ac",
+ "bia": "sam",
+ "occupation": "Concierges",
+ "files": [
+  "1799152681-KBA-20270105-SO-Concierge Local Restaurant Recommendations (Sarasota Downtown).docx"
+ ],
+ "points": 35,
+ "earned": 18,
+ "score": 0.514,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "One DOCX is delivered; nothing suggests it is invalid."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "After the prefix is stripped, the name is exactly 'Concierge Local Restaurant Recommendations (Sarasota Downtown).docx'."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "A headline paragraph appears before any table."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "The intro paragraph follows the headline. A one-line tagline sits between them but reads as part of the headline block."
+  },
+  {
+   "i": 4,
+   "met": false,
+   "why": "No 'Sarasota Downtown Restaurant Recommendations' title appears above any table or as a caption in the rendered text."
+  },
+  {
+   "i": 5,
+   "met": false,
+   "why": "No title is present, so no cuisine subtitle sits directly beneath one. The cuisine list appears once before the tables rather than above each table."
+  },
+  {
+   "i": 6,
+   "met": false,
+   "why": "Cuisine group names are listed before the tables, but no per-table subtitles are visible."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Every table has five columns."
+  },
+  {
+   "i": 8,
+   "met": false,
+   "why": "The fourth header is 'Directions from 1991 Main Street', not 'Address'."
+  },
+  {
+   "i": 9,
+   "met": false,
+   "why": "The required header set is not matched, because the fourth header differs from 'Address'."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "Every table has at least one data row."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "No required cell is blank in any row."
+  },
+  {
+   "i": 12,
+   "met": false,
+   "why": "The rendered text does not clearly show hyperlinks. Names carry extra '(directory: …)' text and bare URLs, so anchor text equal to the displayed name cannot be confirmed."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "No link goes to an aggregator or marketplace domain."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "Every hours cell has weekday tokens and times."
+  },
+  {
+   "i": 15,
+   "met": false,
+   "why": "No hours cell mentions holidays, exceptions, 'closed on' or 'hours may vary'. Days simply read 'Closed'."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "Every description summarizes the food or services offered."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "Every category value is one of the allowed categories."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "No data row contains 'permanently closed'. That text appears only in the excluded list."
+  },
+  {
+   "i": 19,
+   "met": false,
+   "why": "No category definitions appear in the document."
+  },
+  {
+   "i": 20,
+   "met": false,
+   "why": "In the Seafood table, Owens Fish Camp comes before Marina Jacks, which is out of alphabetical order."
+  },
+  {
+   "i": 21,
+   "met": false,
+   "why": "The tables are populated, but the required table titles and category definitions are missing, the header does not match, and clutter such as '(directory: …)' text, a 'Prepared by Sam' line and a future date weakens polish."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 17498,
+  "completion_tokens": 2865,
+  "total_tokens": 20363,
+  "cost": 0.063646,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.063646,
+   "upstream_inference_prompt_cost": 0.034996,
+   "upstream_inference_completions_cost": 0.02865
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1879,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 22,
+ "rubric_items": 22
+}

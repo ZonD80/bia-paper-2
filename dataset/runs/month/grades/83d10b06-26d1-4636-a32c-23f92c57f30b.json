@@ -1,0 +1,230 @@
+{
+ "task_id": "83d10b06-26d1-4636-a32c-23f92c57f30b",
+ "bia": "theo",
+ "occupation": "Accountants and Auditors",
+ "files": [
+  "1797264254-KBA-20261214-TB-AFC-KRI-audit-sample-testing.xlsx",
+  "1797338260-KBA-20261215-TB-Brightwater-finance-prequote.pdf"
+ ],
+ "points": 63,
+ "earned": 49,
+ "score": 0.778,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": false,
+   "why": "The workbook is named AFC-KRI-audit-sample-testing.xlsx once the prefix is stripped, not 'Sample'."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "The tab 'Sample Size Calculation' exists."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "The tab states a 90% confidence level and a 10% tolerable deviation rate."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "N = 1516, which equals the Population's data rows (1517 rows including the header)."
+  },
+  {
+   "i": 4,
+   "met": false,
+   "why": "The reported size of 24 comes from RF/TDR with no finite population correction. The z = 1.645, p = 0.5 formula appears only as a sensitivity check (65 after correction) and is not the final figure."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "Columns A–H on the Sample tab keep the Population order and header text."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "The sampled rows shown match the Population values in A–H."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "G = Q3 and H = Q2, matching the Population layout. The rubric's G = Q2 wording conflicts with the data, so I read it as 'consistent with the Population'."
+  },
+  {
+   "i": 8,
+   "met": false,
+   "why": "Column I is left empty. The variance is in column J."
+  },
+  {
+   "i": 9,
+   "met": false,
+   "why": "Rows with both quarters at zero show 'n/a (Q2 = 0)' in column J, not 0, and column I is empty."
+  },
+  {
+   "i": 10,
+   "met": false,
+   "why": "Column I is empty. The 'n/a (Q2 = 0)' convention is in column J, and the Sample tab has no Q2 = 0, Q3 ≠ 0 rows."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "Column I is empty and has no Excel errors."
+  },
+  {
+   "i": 12,
+   "met": false,
+   "why": "Column J holds the variance, not 1s. The flag is in column K."
+  },
+  {
+   "i": 13,
+   "met": false,
+   "why": "Column J holds variance values or 'n/a', not blank or 0 for non-sampled rows. The Sample tab has only sampled rows."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "The sample count of 24 is stated in a note and meets the required R of 24. There is no sum formula."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "Many sampled rows have |variance| of 20% or more."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "Rows such as No 177 (14271%) and No 1468 (27800%) are flagged."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "Row 685 is Corporate Bank, Corporate Loans, Italy."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "Row 355 is Corporate Bank, Correspondent Banking, Greece."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "Row 863 is Markets, Trading, Luxembourg."
+  },
+  {
+   "i": 20,
+   "met": false,
+   "why": "The Brazil sample, row 138, is Fund Services. No Marine Finance Brazil row is selected."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "Row 1378 is Retail Bank, EMEA, UAE."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "Row 177 is 'Total clients'."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "Row 44 is 'HR Clients'."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "Row 3 is zero in both quarters and is flagged."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "Marine Finance rows 177 and 432 are flagged."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "Correspondent Banking row 355 is flagged."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "Cayman Islands row 160 is flagged."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "Pakistan row 964 is flagged."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "UAE row 1378 is flagged."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "All 4 Divisions are covered."
+  },
+  {
+   "i": 31,
+   "met": true,
+   "why": "All 13 Sub-Divisions are covered."
+  },
+  {
+   "i": 32,
+   "met": true,
+   "why": "The workings show RF/TDR step by step, plus the FPC formula and the z, p and e values."
+  },
+  {
+   "i": 33,
+   "met": true,
+   "why": "The first sheet does not hold the entire Population, so this conditional criterion does not apply."
+  },
+  {
+   "i": 34,
+   "met": true,
+   "why": "The column J header reads 'Quarter-on-quarter variance (%)'."
+  },
+  {
+   "i": 35,
+   "met": false,
+   "why": "There is no specific flag or format for variances of 100% or more. Only a generic criterion-1 note and shading of selected rows."
+  },
+  {
+   "i": 36,
+   "met": true,
+   "why": "The first sheet is named 'Sample'."
+  },
+  {
+   "i": 37,
+   "met": true,
+   "why": "The workbook is clear and well organised, with a criteria column, a reason column, a coverage table and mapping notes. Weaknesses are the empty spacer column I and the file name."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 67427,
+  "completion_tokens": 3700,
+  "total_tokens": 71127,
+  "cost": 0.171854,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.171854,
+   "upstream_inference_prompt_cost": 0.134854,
+   "upstream_inference_completions_cost": 0.037
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1996,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 38,
+ "rubric_items": 38
+}

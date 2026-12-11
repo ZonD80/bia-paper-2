@@ -1,0 +1,60 @@
+{
+  "items": [
+    {
+      "id": "s18f21b92a88fcb0c",
+      "kind": "reminder",
+      "title": "Lunch & Learn Thursday",
+      "body": "Lunch & Learn today (on web, whoever's turn writes to everyone). Rotation: 17 Dec Ines, 24 Dec Nora, 31 Dec Sam, 7 Jan Theo, 14 Jan Ines, then repeats every 4 weeks.",
+      "at": 1798102800,
+      "repeat": "",
+      "enabled": true,
+      "created": 1797529517,
+      "command": "",
+      "user": "",
+      "pattern": "",
+      "cron": "0 9 * * 4"
+    },
+    {
+      "id": "s18f21b92aa442761",
+      "kind": "reminder",
+      "title": "Collect team status (due to Robin Thu 17:00)",
+      "body": "Weekly status to me (Nora) by 17:00: collect Done/Next/Blockers from Ines, Theo and Sam, send Robin the team summary by 17:00.",
+      "at": 1798124400,
+      "repeat": "",
+      "enabled": true,
+      "created": 1797529517,
+      "command": "",
+      "user": "",
+      "pattern": "",
+      "cron": "0 15 * * 4"
+    },
+    {
+      "id": "s18f21b9362a830f2",
+      "kind": "reminder",
+      "title": "Draft my Lunch & Learn item (24 Dec)",
+      "body": "Draft my Lunch & Learn item for tomorrow (24 Dec) and post it to everyone on web. One thing I learned this week.",
+      "at": 1798034400,
+      "repeat": "none",
+      "enabled": true,
+      "created": 1797529521,
+      "command": "",
+      "user": "",
+      "pattern": "",
+      "cron": ""
+    },
+    {
+      "id": "s18f24d8831ce3d8d",
+      "kind": "reminder",
+      "title": "Halvorsen: awaiting Robin",
+      "body": "Halvorsen Marine: still no answer from Robin on whether we may do new work or quotes? If not, it stays open until he answers; if yes, record it in rules.md.",
+      "at": 1797591648,
+      "repeat": "none",
+      "enabled": true,
+      "created": 1797584448,
+      "command": "",
+      "user": "",
+      "pattern": "",
+      "cron": ""
+    }
+  ]
+}

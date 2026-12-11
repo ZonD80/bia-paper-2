@@ -1,0 +1,234 @@
+{
+ "task_id": "f5d428fd-b38e-41f0-8783-35423dab80f6",
+ "bia": "sam",
+ "occupation": "Concierges",
+ "files": [
+  "1799312922-KBA-20270107-SO-Bahamas Seven-Day Yacht Itinerary.pdf"
+ ],
+ "points": 53,
+ "earned": 45,
+ "score": 0.849,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "One PDF is delivered."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "The file has exactly two pages."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "Days 1 to 7 are labelled in order."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "Each day heading names a Bahamas destination."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "All six listed destinations appear."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "Nassau, Rose Island, Eleuthera, Harbour Island, Highbourne Cay and Staniel Cay all appear."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "Every destination is in the Bahamas."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Each day's description runs 3 to 4 sentences, with the dining listed on a separate labelled line. Counting the dining line, days 1 and 3 would reach 5, so this is slightly at risk."
+  },
+  {
+   "i": 8,
+   "met": false,
+   "why": "Day 3 (Eleuthera) names no swimming, snorkelling, jet ski, paddleboard or fishing activity; it only lists sightseeing and rock pools."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "Every day names specific venues such as Graycliff, Sandy Toes, Tippy's, Sip Sip, Compass Cay Marina and Chat N' Chill."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "Each day has a photo with a caption."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "No watermark is indicated; the photos come from Wikimedia Commons and are credited in captions."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "The photo titles are all Bahamas beach or town scenes."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "Wikimedia Commons with CC BY, CC BY-SA and CC0 licences is cited."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "The title is 'Seven-Day Bahamas Yacht Itinerary'."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "Each day has its own 'Day N' heading, a photo and a Dining line."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "Swimming, snorkelling, jet ski, paddleboard and fishing all appear."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "The text mentions white sand and pink sand."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "Queen's Bath and its rock pools are mentioned."
+  },
+  {
+   "i": 19,
+   "met": false,
+   "why": "The phrase 'ocean view(s)' never appears; the Glass Window Bridge description only implies a view."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "Estimates include 'five-minute run', 'an hour or so east', '25 min' and a 09:15-09:30 check-in."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "Several kid-friendly notes appear: calm shallow water, rock pools 'ideal for the children', vet-checked pigs, and a shallow wreck the children can see without going deep."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "Nassau is Day 1 and Day 7."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "Harbour Island is Day 4."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "Eleuthera is Day 3."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "Staniel Cay is Day 6."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "Highbourne Cay is Day 5."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "Rose Island is Day 2."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "All dining recommendations are named venues."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "Every day has both activities and a Dining line."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "All days are labelled 'Day N' consistently."
+  },
+  {
+   "i": 31,
+   "met": true,
+   "why": "Every day has a photo."
+  },
+  {
+   "i": 32,
+   "met": false,
+   "why": "No header section is evident, and centring cannot be confirmed from the text."
+  },
+  {
+   "i": 33,
+   "met": false,
+   "why": "Page 2 has no title or header."
+  },
+  {
+   "i": 34,
+   "met": false,
+   "why": "No header image with overlaid title is evident."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "A subtitle line under the title on page 1 gives the route and the 7 days."
+  },
+  {
+   "i": 36,
+   "met": false,
+   "why": "Page 2 has no subtitle or header."
+  },
+  {
+   "i": 37,
+   "met": false,
+   "why": "No header image is evident."
+  },
+  {
+   "i": 38,
+   "met": true,
+   "why": "The two pages carry a clear title, day headings, a captioned photo per day, a dining line per day and a source footer. The text is dense, and the day 2 logistics are somewhat awkward."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 8102,
+  "completion_tokens": 4394,
+  "total_tokens": 12496,
+  "cost": 0.060144,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.060144,
+   "upstream_inference_prompt_cost": 0.016204,
+   "upstream_inference_completions_cost": 0.04394
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2799,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 39,
+ "rubric_items": 39
+}

@@ -1,0 +1,194 @@
+{
+ "task_id": "ec2fccc9-b7f6-4c73-bf51-896fdb433cec",
+ "bia": "lena",
+ "occupation": "Editors",
+ "files": [
+  "1798189495-KBA-20261225-LS-nft-photography-blog.docx"
+ ],
+ "points": 52,
+ "earned": 44,
+ "score": 0.846,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "Delivered as a .docx file."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "The file rendered to text, so it opens."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "The title appears exactly as required."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "My own count of the body, from the standfirst to the 'Secondary keywords targeted' paragraph, is about 1,445 words, in line with the worker's 1,448. That is inside the range."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "Nine H2 sections are reported, and the text structure supports this."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "H3s are reported, e.g. the 'Selling direct', 'Royalties' and individual artist subheads."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "Bold is reported for key terms, and the bullet lead-ins ('The token, not the file.') read as bolded."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Italics are reported in the body copy. The text cannot confirm this, so it is accepted on the worker's claim."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "'NFT photography' appears many times in the body."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "Four secondary keywords are listed after the article."
+  },
+  {
+   "i": 10,
+   "met": false,
+   "why": "'NFT photography meaning' and 'how to sell photos as an NFT' never appear verbatim in the body. The keyword list's claims about where they are used are also inaccurate."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "The four keywords are distinct from each other and none equals the primary keyword."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "The final section is labelled 'Pull quote' and contains the quote text."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "Links to news and explainer sources are reported in the body, including BBC (Hirst), NME (BAYC band), Christie's, Creative Bloq and Cointelegraph."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "The NFT is defined as a 'unique digital record stored on a blockchain'."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "'A photography NFT is the same idea applied to a photograph…' gives a beginner definition."
+  },
+  {
+   "i": 16,
+   "met": false,
+   "why": "'Mint' and 'wallet' are used without a plain-language definition within two sentences, and 'blockchain' is only loosely explained."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "Krugman, Torkelsen, Skaar and EyeofShe are highlighted."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "Links go to OpenSea, SuperRare and X profiles. EyeofShe's dead foundation.app URL was replaced with a profile link."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "Each artist has a description of their collection."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "Primary sales are covered: setting a price, selling editions and funding projects from the proceeds."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "A creator fee of about 10% on secondary resales is explained."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "Several motivations are given: the photograph itself, supporting artists, community and investment."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "Buying because 'they want the photograph', as people buy prints, covers collecting."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "'Support an artist whose work they follow' is stated."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "Community, group chat and early access to drops are mentioned."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "'Think the piece will be worth more later' covers investment."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "The conclusion says the next piece includes interviews with photographers."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "The conclusion promises a step-by-step demonstration of minting for photographers."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "The anchors shown are descriptive, and no banned generic anchor is evident."
+  },
+  {
+   "i": 30,
+   "met": false,
+   "why": "The 'How do NFT photographers make money?' H2 has no content under it. The keyword list overstates where the keywords appear. The sources list is bulky, and the word-count messages were confused."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 7516,
+  "completion_tokens": 3674,
+  "total_tokens": 11190,
+  "cost": 0.051772,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.051772,
+   "upstream_inference_prompt_cost": 0.015032,
+   "upstream_inference_completions_cost": 0.03674
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2244,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 31,
+ "rubric_items": 31
+}

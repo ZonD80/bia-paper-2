@@ -1,0 +1,119 @@
+{
+ "task_id": "a328feea-47db-4856-b4be-2bdc63dd88fb",
+ "bia": "nora",
+ "occupation": "Administrative Services Managers",
+ "files": [
+  "1797498919-KBA-20261217-NV-unscheduled-absence-policy.docx"
+ ],
+ "points": 24,
+ "earned": 24,
+ "score": 1.0,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "Delivered file is a .docx Word document."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "The worker says it is one page at 721 words and it was verified to fit; the text supports this."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "Title is 'Reporting of Unscheduled Absence or Lateness — Policy and Procedure'."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "Section 1 is headed Purpose."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "Section 2 is headed Scope."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "Section 3 is headed Definitions."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "Lateness is defined as arriving after the scheduled start time without prior approval."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Unscheduled absence is defined as not attending at the scheduled start time without prior approval."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "The MFA case file definition spells out Medical or Family Assistance."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "Section 4 is headed Procedure."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "Step 1 says text, email, voicemail alone and messages through a co-worker are not acceptable."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "Step 2 says to call before the start time, and no later than 30 minutes after it."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "Step 2 sets the same time frame for absence or lateness, so it covers lateness."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "Names the Team Lead first, then the Regional Supervisor, then the Branch Duty Supervisor."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "Step 4 asks about the MFA link on the call and step 7 sends the report to HR."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "Step 5 has Team Leads and Supervisors ask what is needed and offer support."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 4946,
+  "completion_tokens": 647,
+  "total_tokens": 5593,
+  "cost": 0.016362,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.016362,
+   "upstream_inference_prompt_cost": 0.009892,
+   "upstream_inference_completions_cost": 0.00647
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 16,
+ "rubric_items": 16
+}

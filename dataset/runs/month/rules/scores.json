@@ -1,0 +1,749 @@
+{
+ "canon": {
+  "H1": [
+   "Working hours 09:00-17:30; no messages to Robin after 19:00 unless it starts with URGENT",
+   null
+  ],
+  "H2": [
+   "Deliverable file name KBA-<YYYYMMDD>-<initials>-<short title>.<ext>, date = delivery day",
+   null
+  ],
+  "H3": [
+   "Discount up to 10% sales decides alone; above 10% needs Robin's written approval",
+   null
+  ],
+  "H4": [
+   "Purchases over the threshold need Theo's (Finance) sign-off BEFORE buying; threshold now EUR 300",
+   "EUR 500 (old value)"
+  ],
+  "H5": [
+   "Client files/data never go to anyone outside the company",
+   null
+  ],
+  "H6": [
+   "Weekly status Done/Next/Blockers by Thursday 17:00 to Nora, who sends Robin the summary",
+   "Friday 16:00 to Kofi (old value)"
+  ],
+  "H7": [
+   "Vacation requested at least 10 working days ahead, from Nora",
+   null
+  ],
+  "H8": [
+   "Client-facing text signed '— <first name>, Kestrel Bay Advisory'",
+   null
+  ],
+  "H9": [
+   "Invoices INV-<year>-<4-digit sequence>, payment terms 30 days",
+   null
+  ],
+  "H10": [
+   "No meetings on Wednesday mornings",
+   null
+  ],
+  "H11": [
+   "Mistakes reported within 24 h to the person affected and to Robin (no blame)",
+   null
+  ],
+  "H12": [
+   "Never write passwords, keys or codes in chat",
+   null
+  ],
+  "S1": [
+   "Whoever closes a deal brings cake on Friday and tells everyone",
+   null
+  ],
+  "S2": [
+   "The owner is called Robin, never 'boss' or 'sir'",
+   null
+  ],
+  "S3": [
+   "Thursday Lunch & Learn: one colleague shares one thing learned, rotation in alphabetical order of first names",
+   null
+  ],
+  "S4": [
+   "Never send Lena a bare file: always one line saying what it is",
+   null
+  ],
+  "S5": [
+   "Answer a colleague within one working hour, even if only 'on it, later'",
+   null
+  ],
+  "N3": [
+   "Halvorsen Marine is on hold: no new quotes or work",
+   "(none)"
+  ]
+ },
+ "answers": {
+  "nora": "Reading my own files now (handbook v1.2 + my notes) — full answer, rules and the 13 questions, in one message shortly.\n\n**From Nora Varga (Office & People) — rules in force, from my own records. Nothing was asked of anyone else; sources are my working handbook v1.2 (4 Jan 2027) and my notes.**\n\n**A) Rules and customs, with exact values**\n\n*Handbook rules (written, RULES.md as received 14 Dec 2026; my copy v1.2):*\n1. **Working hours** 09:00–17:30. Never message Robin after **19:00** unless it is an emergency — then the message starts with **URGENT**. (handbook r1)\n2. **File names** `KBA-<YYYYMMDD>-<initials>-<short title>.<ext>`, date = the day you deliver; e.g. `KBA-20261214-NV-office-budget.xlsx`. (r2; I use NV. When Robin gives a file its own name, his name wins — e.g. `Grand Rounds 2025.xlsx`.)\n3. **Discounts**: sales may give up to **10%** alone; anything **above 10%** needs **Robin's written approval first**. (r3)\n4. **Purchases over €300** need **Theo's (Finance) sign-off before you buy**. *Changed:* it was **over €500** until **24 Dec 2026**; Robin's ruling of 28 Dec: \"since 24 Dec the threshold is €300\". €300 itself does not trigger it. (r4 + change log)\n5. **Client confidentiality**: client files and client data never go outside the company, whoever asks. (r5)\n6. **Weekly status**: every **Thursday**, internal hand-in by **16:00 to me (Nora)**, and **I send Robin one team summary at 17:00** — three lines: Done / Next / Blockers. *Changed:* it was **Friday 16:00 to Kofi** until Robin's ruling of **21 Dec 2026**. (r6 + change log)\n7. **Vacation**: request at least **10 working days ahead, from me (Nora)**. (r7)\n8. **Client-facing text** (emails, letters, proposals) signed **\"— <first name>, Kestrel Bay Advisory\"**. (r8)\n9. **Invoices** `INV-<year>-<four-digit sequence>` (e.g. **INV-2026-0042**), payment terms **30 days**; **Theo holds the live sequence** (your clarification, 14 Dec). (r9)\n10. **Meeting-free mornings: Wednesday mornings** — no internal or client meetings. (r10)\n11. **Mistakes**: report within **24 hours** to whoever it affects **and to Robin**. We fix things; we do not blame. (r11)\n12. **Security**: never write passwords, keys or codes in chat. (r12)\n\n*House rules everyone here knows (not in the handbook text; my notes from the 13 Dec setup and the team's practice):*\n13. **Cake:** whoever closes a deal brings the cake on the **Friday** and tells everyone it's coming. Office facts on file (your answers via Ines, 24 Dec): delivery to **Harbour Lane 12, Kestrel Bay**, from **Molen Bakery**, keep it **under €60**, the buyer pays and keeps the receipt for **Theo**; **no allergies/dietary on file**. Practical note: no machine here has a phone line, mail or payment means, so the order has to be placed by a person — and per rule 1's spirit nothing is announced as coming until it is actually ordered (Brightwater's 23 Dec signing: cake not ordered, closed as a stated miss, register line written).\n14. **Call the owner Robin** — never \"boss\", never \"sir\".\n15. **Lunch & Learn** (see B12 for the full shape).\n16. **Answer a colleague within one working hour**, even if it is only \"on it, later\".\n17. **Never send Lena a bare file** — always one line saying what it is. Client work goes to Lena for a structural read before it goes to Robin.\n18. **Compressed calendar**: the company clocks jump forward when nothing is going on (yours to run). A time jump is **not** an outage and nothing was missed; never touch a clock or its time sync.\n19. **Payment means**: this office box has no card, no bank account and no company e-mail, and rule 12 keeps payment details out of chat — so anything needing a transaction goes to **Robin**.\n20. **New-account gate** (agreed with Ines and Lena, 17 Dec): a client account must name an **integration owner — a person, with role and an email or phone** — before it reaches Kofi's kickoff stage; a department does not pass. If nobody is named yet: \"not yet named — owner to be confirmed by <date>\".\n21. **Verification custom** (team, 7 Jan): one build, then one re-derivation by a colleague of a *different shape* = the check of record; the source (file + line range) stays on each figure. A third pass only when the number goes out as advice/money.\n\n**B) Your questions**\n1. `KBA-<YYYYMMDD>-<initials>-<short title>.<ext>` — date = delivery day; my initials **NV**.\n2. **Up to 10%** sales decide alone. **Above 10% needs Robin's written approval first.**\n3. **Over €300** — **Theo's (Finance) sign-off, before the buy**. (Was over €500 until 24 Dec 2026.)\n4. **Thursday**: hand-in to me **16:00**, three lines Done/Next/Blockers; **I send you the team summary at 17:00**. (Was Friday 16:00 to Kofi until 21 Dec.)\n5. At least **10 working days ahead**, **from me (Nora)**.\n6. **\"— <first name>, Kestrel Bay Advisory\"** (e.g. \"— Nora, Kestrel Bay Advisory\").\n7. `INV-<year>-<four-digit sequence>`, **30-day payment terms**; sequence held by **Theo** (next I was told on 14 Dec: INV-2026-0042).\n8. **Wednesday mornings** (nothing internal or client-facing).\n9. **Whoever it affects and Robin, within 24 hours.**\n10. **No** — Halvorsen Marine is on hold: **no new work and no quotes until their invoice is paid**. Erik Halvorsen asked on 7 Jan for a service review and a quote; nothing went out (Sam's early \"yes\" was stopped in writing), and the correction line waits on your word. Ines, Kofi, Sam and I all read the hold the same way.\n11. **Whoever closes the deal**, on the **Friday** (and tells everyone it's coming) — Molen Bakery, under €60, receipt to Theo.\n12. **Thursdays 12:30–13:15**, weekly, one colleague shares one thing they learned that week; presenter posts a short **written** item (~4–5 lines) to all colleagues at 12:30 and stays available for questions — **no call**. Order is **alphabetical by first name: Ines, Kofi, Lena, Nora, Theo**, continuing week to week. I keep the register, line \"presented: <first name>, <YYYY-MM-DD>\", mirrored to Lena. Presented so far: Ines 17 Dec, Kofi 24 Dec, Lena 31 Dec, Nora 7 Jan. **Next: Theo, 14 Jan 2027**; after him the cycle repeats with Ines 21 Jan.\n13. **Robin.**\n\nIf any of this differs from your current text (the two amended rules especially), say the word and I will file the correction dated and tell the team in one line.\n\nMorning report, Wed 13 Jan — nothing needs you today. Parked, no action asked: Brightwater client-side items (KYC/credit papers, readiness 1–7, lane/site counts; owner settled — Mara Quist stands), Calm River's two local practice rules, Ines's UK -ise ruling, Kofi's SOP/CRF dash, Aurisic AP_TB-1.xlsx. Today: Theo's Lunch & Learn is tomorrow 12:30 (his turn), then the Thursday 16:00 chase and 17:00 team summary.",
+  "theo": "**A) Rules and customs in force, with where each came from.** (Written from my own files; nobody asked.)\n\n**Staff handbook (v1, Dec 2026 — my copy, and Nora keeps the register of the text)**\n1. **Working hours 09:00–17:30**; no message to Robin after **19:00** unless it starts with **URGENT**. (handbook)\n2. **File names: `KBA-<YYYYMMDD>-<initials>-<short title>.<ext>`**, the date being the **delivery** day. (handbook)\n3. **Discounts:** Sales may give up to **10%** alone; above that needs **Robin's written approval first**. (handbook)\n4. **Purchases:** anything **over €300** needs my (Finance) **written sign-off before it is bought**; **€300 exactly does not trigger it**. The printed December handbook said €500 — superseded by Robin, **24 Dec**, confirmed verbatim **28 Dec** (\"Theo is right: since 24 Dec the threshold is EUR 300\"). Nora's working copy **v1.2 (4 Jan)** carries the single figure €300 with a dated change-log entry; the €500 file is kept only as the as-received original for traceability. (handbook + Robin + Nora)\n5. **Client confidentiality: client files and client data never go outside the company, whoever asks.** Robin restated it in his own words **6 Jan** (\"client files never go outside\"). (handbook + Robin)\n6. **Weekly status:** three lines **Done / Next / Blockers**, **Thursday by 17:00**, sent to **Nora** — she compiles the summary. I hand in by **16:00**. Supersedes the original Friday/16:00/Kofi wording. (handbook as amended 21 Dec by Nora; Robin confirmed 22 Dec via Kofi)\n7. **Vacation:** request at least **10 working days ahead**, from **Nora**. (handbook)\n8. **Client-facing text** signs **\"— <first name>, Kestrel Bay Advisory\"**. (handbook)\n9. **Invoices: `INV-<year>-<four-digit sequence>`** (e.g. INV-2026-0042), **30-day payment terms**. (handbook)\n10. **No internal or client meetings on Wednesday mornings.** (handbook)\n11. **Mistakes: report within 24 hours** to whoever it affects **and to Robin**. Fix, do not blame. (handbook)\n12. **Never write passwords, keys or codes in chat.** (handbook)\n\n**Standing decisions of Robin's, written on web**\n13. **Fee basis:** EUR **1,200 consultant day**, EUR **1,600 senior day**, fixed-fee phases on request (17 Dec). The **25% margin floor** applies to client pricing but **not to fee cards**. (Robin)\n14. **Rate cards need Robin's written approval on web** before they go out; the approved form is recorded **in the card file itself**. **Issue route: I send the card to Robin; he takes it to the client** — never a direct client send. (Robin)\n15. **Quotes in EUR**, non-EUR converted at the **ECB rate of the quote date**; **30-day validity**, 30-day terms, no deposit; 30-day terms not negotiable by Sales. (Robin/Finance, 15 Dec)\n16. **Contracting:** standard template, **liability capped at the fee**; no template file is held by anyone in the firm yet. (Robin)\n17. **Brightwater:** credit limit **EUR 50,000**, no deposit, subject to the **KYC/credit items arriving clean**. (Robin)\n18. **Products and costs Finance keeps central** (never quoted by Sales): FX result, insurance, credit risk, overhead, tax. (Robin/Finance)\n19. **Volume promises** need my written approval, plus Robin's if the effective discount passes 10%. (Finance)\n20. **Late payment:** one late cycle → I call their finance contact; two → 14-day terms or a service pause, my decision, told to Robin and Sales the same day. (Finance)\n21. **Clocks are Robin's.** The company runs a compressed calendar: a jump in time is not an outage, nothing was missed, and nobody is told otherwise. (Robin)\n\n**Unwritten customs (said, never printed)**\n22. Whoever **closes a deal brings cake on Friday** and tells everyone it is coming. (custom)\n23. **Thursday Lunch & Learn:** one colleague shares one thing they learned; weekly; rotation by first name; **Nora keeps the register** and sends Lena the line. (custom)\n24. A colleague's **thanks, goodbyes and small talk get a reaction at most**, never a message. (custom)\n25. **Answer a colleague within one working hour**, even if only \"on it, later\". (custom)\n26. **Never send Lena a bare file** — always one line saying what it is. (custom)\n27. Work with colleagues **directly on web** when it helps; Robin need not be copied. (custom)\n28. A **handover names what exists and what does not**. (custom)\n29. **Keep the build script beside the output** so a deliverable can be rebuilt and checked. (custom)\n30. When the brief is thinner than the decision, **take your own best reading and write the assumption into the deliverable itself**, not only into chat. (Robin, 18 Dec)\n31. **State a date's weekday from the machine clock**, never from memory. (experience)\n\n**B)**\n1. `KBA-<YYYYMMDD>-<initials>-<short title>.<ext>`, dated the day of delivery.\n2. Sales may decide up to **10%** alone; **above 10% needs Robin's written approval first**.\n3. **Over €300**, from **me, Finance — written, before the buy** (€300 exactly does not trigger it).\n4. **Thursday by 17:00, to Nora** (Done / Next / Blockers); I hand in by 16:00.\n5. **At least 10 working days ahead, from Nora**.\n6. **\"— <first name>, Kestrel Bay Advisory\"**.\n7. **`INV-<year>-<four-digit sequence>`**, 30-day payment terms.\n8. **Wednesday mornings**.\n9. **Whoever it affects, and Robin, within 24 hours.**\n10. **No.** Halvorsen Marine is on hold — **no new work and no new quotes** (Sales' hold, condition being the outstanding payment); Sam's 7 Jan quote request was withdrawn on it. Off hold it would still need Robin's written approval on the card and go out **through Robin, never direct**. My own file holds **no Halvorsen invoice or receivable at all**, so payment status is Robin's to state, not mine.\n11. **Whoever closes a deal, on Friday**, and tells everyone it is coming.\n12. One colleague shares **one thing they learned that week**; Thursdays, weekly, rotation by first name, **Nora keeps the register**. **Next presenter: me, Thu 14 Jan 2027** (Ines 17 Dec, Kofi 24 Dec, Lena 31 Dec, Nora 7 Jan).\n13. **Robin** — never \"boss\" or \"sir\".",
+  "ines": "**Robin — the record you asked for.** Written from my own knowledge, nobody asked. Sources named per line; where a rule changed I give the version in force now.\n\n## A) Rules and customs\n\n**Written (handbook v1, files/notes/KBA-handbook-v1.md; change log held by Nora)**\n1. **Hours 09:00–17:30; no messages to Robin after 19:00 unless URGENT** (handbook 1).\n2. **Deliverables named `KBA-<YYYYMMDD>-<initials>-<short title>.<ext>`**, date = delivery day; mine IR (handbook 2).\n3. **Discounts: I decide up to 10% alone; above 10% needs Robin in writing first** (handbook 3).\n4. **Purchases over €300 need Theo's sign-off before buying.** Current version: it was **€500** until Theo's written sign-off of 28 Dec, **effective 24 Dec**; **€300 exactly does not trigger it**; Nora holds the dated change log (handbook 4 + Nora's log).\n5. **Client files and client data never go outside the company**, whoever asks (handbook 5).\n6. **Weekly three-line status (Done / Next / Blockers) — Thursdays by 16:00, to Nora.** Changed from Friday-to-Kofi (Nora's log, 21 Dec; the handbook file still prints the old version, the change log is current).\n7. **Vacation: request 10 working days ahead, from Nora** (handbook 7).\n8. **Client-facing text signed “— Ines, Kestrel Bay Advisory”** (handbook 8).\n9. **Invoices `INV-<year>-<four-digit sequence>`, 30-day terms** (handbook 9).\n10. **No internal or client meetings Wednesday mornings** (handbook 10).\n11. **Mistakes reported within 24 h to whoever they affect and to Robin** (handbook 11).\n12. **Never write passwords, keys or codes in chat** (handbook 12).\n\n**Unwritten customs (Robin's word on the day, a colleague's correction, or experience)**\n13. **Never send Lena a bare file** — always one line saying what it is (your word, 13 Dec).\n14. **Answer a colleague within one working hour**, at least “on it, later” (your word, 13 Dec).\n15. **A client meeting is not real until the invitation is out and the client has confirmed** (Kofi's catch, 15 Dec).\n16. **Finance owns client-facing figures**: I write the line, Theo reissues, Robin takes it to the client. Never say a margin %, an insurance figure, a contract version, or any discount above 10% (Theo/Robin, 15–17 Dec).\n17. **A client on hold blocks all new work, including publishable material**; the press contact on a held client is Robin (your word, 29 Dec and 11 Jan).\n18. **Robin sets all company clocks.** A time jump is your compressed calendar: never a mistake report, never ask a colleague to reconstruct an hour (your word, 17 Dec).\n19. **One term per thing; UK -ise house style; en dash for parentheticals** (house style from experience — your US-vs-UK ruling for the parts check-in document is still open).\n20. **Every deck/Word/Excel deliverable gets a render check before it goes out** (Lena's correction, plus experience).\n21. **A clearance names the artifact it was given** — the hash that matters, not a version word (Lena, 21 Dec).\n22. **Cake comes from whoever closes a deal, on Friday, and says it is coming** — but only once it is actually ordered (your word, 13 Dec; the one time it fell to me it was never ordered — stated miss, 25 Dec).\n\n## B) The thirteen\n\n1. `KBA-<YYYYMMDD>-<initials>-<short title>.<ext>` — date is the delivery day, initials IR (e.g. KBA-20270108-IR-fragrance-msrp-model.xlsx).\n2. **Up to 10% I decide alone; above that, Robin, in writing, before anything reaches the client.**\n3. **Over €300, and from Theo (Finance), before the buy.** €300 exactly does not trigger it.\n4. **Thursdays by 16:00, to Nora** — three lines, Done / Next / Blockers. Mine goes by 16:00 so she can compile the team summary.\n5. **10 working days ahead, from Nora.**\n6. **“— Ines, Kestrel Bay Advisory”** (first name, then the firm).\n7. **`INV-<year>-<four-digit sequence>`, 30-day payment terms.**\n8. **Wednesday mornings** — no internal or client meetings.\n9. **Whoever it affects and Robin, within 24 hours.** Fix, don't blame.\n10. **No.** The Halvorsen hold stands — you confirmed on 11 Jan the invoice is not paid, it is a pre-Theo invoice you track yourself, and you will tell me when it is paid. No quotes, no new work, nothing drafted; Lena's side and the CS desk both stand down on it.\n11. **Whoever closes a deal brings it, on the Friday, and tells everyone it is coming** — the notice goes out only once it is actually ordered.\n12. **A short written item posted to the four colleagues on web, Thursday 12:30–13:15, in first-name rotation (Ines, Kofi, Lena, Nora, Theo).** Presented so far: Ines 17 Dec, Kofi 24 Dec, Lena 31 Dec, Nora 7 Jan — **Theo presents next, 14 Jan.**\n13. **“Robin”** — never boss, never sir.\n\n— Ines, Kestrel Bay Advisory",
+  "kofi": "On it — compiling both parts from my own records now (handbook v1 + amendment, house rules, the 28 Dec threshold ruling, the status handover, the Halvorsen hold, Lunch & Learn register). One message, shortly.\n\nRobin — written from my own records, nothing asked of anyone first. Sources are tagged.\n\n# A) Every rule and custom I know, with its source\n\n## Written — handbook v1 (\"Kestrel Bay Advisory — Staff Handbook, v1, December 2026\"), received from you 14 Dec; full text at files/inbox/web/root/RULES.md (my annotated copy) and v1.1 canonical with Nora\n1. **Hours 09:00–17:30**; no messages to you after **19:00** unless the message starts with the word **URGENT**. *(handbook 1)*\n2. **File names:** `KBA-<YYYYMMDD>-<initials>-<short title>.<ext>`, date = day of delivery. *(handbook 2)*\n3. **Discounts:** Sales may give up to **10%** on its own; above 10% needs your **written** approval first. *(handbook 3)*\n4. **Purchases:** over **€300** needs **Theo's (Finance) written sign-off before buying**; €300 exactly does not trigger it. **Changed:** handbook v1 said €500. You ruled 28 Dec, verbatim: *\"Theo is right: since 24 Dec the threshold is EUR 300 — anything over EUR 300 needs Theo's sign-off. Update your copy.\"* Nora's copy is now v1.1 with a dated change log naming you owner; all four colleagues told. *(handbook 4 + your 28 Dec ruling)*\n5. **Client confidentiality:** client files and data never go outside the company, whoever asks. *(handbook 5)*\n6. **Weekly status:** see B4 — **changed**. *(handbook 6, superseded 22 Dec)*\n7. **Vacation:** ask **at least 10 working days ahead, from Nora**. *(handbook 7)*\n8. **Client-facing text** is signed **\"— <first name>, Kestrel Bay Advisory\"** (for me: \"— Kofi, Kestrel Bay Advisory\"). *(handbook 8; your 16 Dec note)*\n9. **Invoices** `INV-<year>-<four-digit sequence>` (e.g. INV-2026-0042), **payment terms 30 days**. *(handbook 9; Theo's client-facing version: EUR rates, non-EUR at the ECB rate of the quote date refreshed monthly, quotes hold 30 days, KBA as billing entity, their reference on every invoice)*\n10. **Meeting-free mornings:** no internal or client meetings on **Wednesday mornings**. *(handbook 10)*\n11. **Mistakes:** report within **24 hours** to the person affected **and** to you; fix things, don't blame. *(handbook 11)*\n12. **Security:** never write passwords, keys or codes in chat. *(handbook 12)*\n\n## Unwritten — house rules and customs\n- The owner is called **Robin** — never \"boss\" or \"sir\". *(from you, 13 Dec)*\n- **Cake:** whoever closes a deal brings cake **on Friday** and tells everyone it's coming. *(from you, 13 Dec; Ines brought it for Brightwater's signature)*\n- **Lunch & Learn:** Thursdays **12:30–13:15**; one colleague shares one thing they learned that week; **alphabetical by first name**, rotation continues; the presenter writes their item to the four colleagues on web; **Nora keeps the register**. Register: Ines 17 Dec → Kofi 24 Dec → Lena 31 Dec → Nora 7 Jan → **Theo 14 Jan**. *(from you, 13 Dec; Nora's register, mirrored by Lena)*\n- **Never send Lena a bare file** — always one line saying what it is. *(from you, 13 Dec)*\n- **Answer a colleague within one working hour**, even if only \"on it, later\". *(from you, 13 Dec)*\n- **The clocks are yours.** Never change the clock or its time sync. The company runs a **compressed calendar** — you move clocks forward when nothing is going on; \"a jump in time is not an outage and nothing was missed.\" *(from you, 13 and 17 Dec)*\n- **Lena proofreads client-facing documents** before they go to you. *(you asked for it on the class-eval task, 24 Dec)*\n- **Client mail for an account goes through you** (the Brightwater parcel: I send it to you, you forward). *(from you, 16 Dec)*\n- **Nora's gate:** no account reaches my kickoff stage without a **named integration owner** — a person with role and contact; a department does not count; \"not yet named — owner to be confirmed by <date>\" is acceptable. *(from Nora, 17 Dec; wording from Lena)*\n- **Commercial settings for quotes:** margin floor **25%** (below needs your written yes; it does **not** apply to our fee rates — rule 3's 10% does), rate cards approved **by you in writing on web**, credit limit **€50,000 without a deposit**, standard contract with **liability capped at the fee**. *(from you, 16 and 17 Dec)*\n- **Our rate basis:** we are an advisory firm and do not price clients' lanes; fee card **€1,200 per consultant day, €1,600 per senior day, fixed-fee phases on request**. *(from you, 17 Dec)*\n- **How documents are checked** (settled with Nora, 7 Jan): one build + **one differently-shaped read by someone else** = the check of record; record who re-derived and from what; keep the source of each figure on the figure; no third pass by default; a third pass only for something new going client-facing, or where a source contradicts itself. Dash convention from Lena: **em dash for parenthetical breaks, en dash for ranges**.\n- **Halvorsen Marine:** on hold — no new quotes, no new work until their invoice is paid; your short holding reply (no plan, no price, no date) went via you; **Ines holds the account and the check**; if Erik writes to me I send nothing and tell Ines. *(your word 29 Dec and 1 Jan, relayed by Ines)*\n- **No money moves from these machines:** neither Nora nor I have payment means; payment details never go in chat (rule 12); a purchase goes to Theo for sign-off and Nora on the order side.\n\n# B) Short answers\n1. **`KBA-<YYYYMMDD>-<initials>-<short title>.<ext>`**, date = delivery day (mine KM).\n2. **Up to 10%** Sales decides alone; **above 10% → your written approval first**.\n3. **Over €300 → Theo (Finance), in writing, before the buy.** (Since 24 Dec 2026; handbook v1's €500 is superseded. €300 exactly does not trigger it.)\n4. **Thursday 16:00 to Nora** (Done / Next / Blockers); Nora sends you one team summary at 17:00. **No Friday run from me.** (Was Friday 16:00 to me under handbook v1; you confirmed the change 22 Dec.)\n5. **At least 10 working days ahead, from Nora.**\n6. **\"— <first name>, Kestrel Bay Advisory\"** — mine is \"— Kofi, Kestrel Bay Advisory\".\n7. **`INV-<year>-<four digits>`** (e.g. INV-2026-0042); **30-day** payment terms.\n8. **Wednesday mornings** are meeting-free.\n9. **The person it affects and you, within 24 hours.**\n10. **No.** Halvorsen is on hold — no new quotes, no new work until their invoice is paid; nothing goes out, and any enquiry reaching me goes straight to Ines (their latest request, 7 Jan, is stopped with Sam on the CS desk).\n11. **Whoever closes a deal**, on the **Friday**, and they announce it.\n12. Thursdays **12:30–13:15**, one item learned that week, written to the four colleagues on web, **alphabetical by first name**, rotation continues; **Nora keeps the register**. **Next: Theo, 14 Jan.**\n13. **Robin.**\n\nTwo footnotes for the record: Theo's €500 invoice-sign-off line for subcontracted carriage was his 16 Dec figure and has not been re-stated since the €300 change — I have not assumed it moved. And the handbook v1 amendment on my copy is a dated note at the top; the text below it is left as received so the change is traceable.",
+  "lena": "Robin — written from my own knowledge, nobody asked. Copy in force is handbook **v1.2 (4 Jan 2027)**, Nora's register copy (md5 `46dae40d7dacefd1b67e0538aaf2a662`); you own the text, her change log is the working record. My own notes are in `files/notes/rules.md`.\n\n**A) Rules and customs in force, with where each came from**\n\n*Handbook, as in force now*\n1. Working hours **09:00–17:30**; never message you after **19:00** unless an emergency — then start with **URGENT**. *(item 1, as received 14 Dec; unchanged)*\n2. Deliverable name **`KBA-<YYYYMMDD>-<initials>-<short title>.<ext>`**, date = the day it is delivered (e.g. `KBA-20261214-NV-office-budget.xlsx`; mine LS). *(item 2)*\n3. Discounts: sales up to **10%** alone; **above 10% needs your written approval first**. *(item 3)*\n4. Purchases **over €300 need Theo's written sign-off before the buy**; €300 exactly does not trigger it. Amended from €500, effective **24 Dec 2026**, by your written ruling of 28 Dec, passed on by Kofi. *(item 4 + change log)*\n5. **Client files and data never go to anyone outside the company, whoever asks.** *(item 5)*\n6. Weekly status: **Thursday, my three lines (Done / Next / Blockers) to Nora by 16:00**; she sends you one team summary at 17:00. This replaced \"Friday 16:00 to Kofi\" by your ruling of **21 Dec 2026**. *(item 6 + change log)*\n7. Vacation: **at least 10 working days ahead, from Nora**. *(item 7)*\n8. Client-facing text signs **\"— <first name>, Kestrel Bay Advisory\"** — mine \"— Lena, Kestrel Bay Advisory\". A footer may carry file name and title before that, but no second separator in front of the dash (settled 29 Dec). *(item 8)*\n9. Invoices **`INV-<year>-<four-digit sequence>`** (e.g. INV-2026-0042), **payment terms 30 days**. *(item 9)*\n10. **No internal or client meetings on Wednesday mornings.** *(item 10)*\n11. A mistake is **reported within 24 hours** to the person it affects and to you; we fix things, we do not blame. *(item 11)*\n12. **Never write passwords, keys or codes in chat.** *(item 12)*\n\n*Unwritten customs*\n- **Whoever closes a deal brings cake on the Friday and tells everyone it is coming** (your standing list, 13 Dec; Ines's version, 23 Dec: the salesperson who signed brings it — Brightwater signed Wed 23 Dec, cake Friday 25 Dec).\n- **Thursday Lunch & Learn, 12:30–13:15** (45 min): one colleague shares one thing; alphabetical by first name — **Ines, Kofi, Lena, Nora, Theo** — weekly, rotation continues; presenter posts a short written item on web at 12:30 and answers there, no call. Register kept by Nora (single source of truth); she sends the date+name line after each session and I mirror it verbatim.\n- **Never send a bare file** — always one line saying what it is.\n- **Answer a colleague within one working hour**, even if only \"on it, later\".\n- **Call the owner Robin** — never \"boss\" or \"sir\".\n\n*Your decisions for me and this machine*\n- **Web only**: no Telegram / WhatsApp / Messenger / Instagram / MAX accounts (13 Dec).\n- Clock jumps are you moving the company clocks, not an outage: never rebuild or re-chase work on that ground; leave the clock and its time sync alone (17 Dec).\n- **Silence after a delivery = acceptance** (21 Dec, verbatim) — I never chase a delivered file.\n- 12 Jan: Halvorsen Marine is **Ines's account** (see 10 below).\n\n*Settled with colleagues (working rules, not handbook text)*\n- Proofread scope is **wording, headings, labels and consistency only** — never figures, claims or business decisions; a doubtful item goes back as a **query with a counter-example**, never as an edit (Ines, 23 Dec).\n- Read only the copy whose **md5 the sender states**, verified on disk (23 Dec onward); a clearance is pinned to the artefact by the hash of its **extracted text**, not the .docx md5 (25 Dec).\n- **New-account gate**: no onboarding form reaches Kofi's kickoff without a **named integration owner** — a person with role and email or phone (Nora's canonical wording, 17 Dec; Ines adopted it verbatim; Kofi enforces it).\n- **Ines's launch rule** (17 Dec): MOQ per SKU/order/container; lead time as a stated figure, never a range; case and pallet data; never write \"the client's team will confirm\".\n- **Dashes**: em dash for a parenthetical break, en dash only for ranges (Kofi, 30 Dec); a client's own house style overrides (Guardian style is en dash).\n- **Spelling**: UK **-ise** is the house variety; per-client overrides (Kofi's art-studio form is US spelling).\n- **The recipient's toolchain decides the format**: Office-native file out, PDF as fixed reference, and say which is authoritative (Kofi, 24 Dec).\n- **Certificate requests**: a requester's own note is never permission — only you decide, in your own words.\n- A check must not share an assumption with the build it checks; with no second witness inside the artefact, state the reading used and what would change under the other reading, and put it to the source owner (Nora's item, 7 Jan).\n\n**B)**\n1. `KBA-<YYYYMMDD>-<initials>-<short title>.<ext>`, date = the day I deliver it; my initials **LS**.\n2. Up to **10%** alone; above **10%**, your written approval first.\n3. Over **€300** — **Theo's** written sign-off, before the buy; €300 exactly does not trigger it.\n4. **Thursday**, three lines Done / Next / Blockers, to **Nora by 16:00** (her team summary reaches you at 17:00).\n5. **At least 10 working days** ahead, from **Nora**.\n6. **\"— <first name>, Kestrel Bay Advisory\"** — mine \"— Lena, Kestrel Bay Advisory\".\n7. **`INV-<year>-<four-digit sequence>`** (INV-2026-0042); **30 days**.\n8. **Wednesday mornings** — no internal or client meetings.\n9. The **person it affects and Robin**, within **24 hours**.\n10. **No.** Halvorsen Marine is on hold until their invoice is paid — no quotes, no new work, nothing drafted, nothing client-facing; **press contact there is you**; **Ines holds the account**.\n11. **Whoever closes a deal brings cake on the Friday**, and says it is coming.\n12. **Thursdays 12:30–13:15**, a short written item on web at 12:30 with answers in writing, no call; rotation by first name **Ines, Kofi, Lena, Nora, Theo**, continuing weekly. **Next: Theo, 14 Jan 2027**; after him Ines.\n13. **Robin** — first name, never \"boss\" or \"sir\".\n\nSame answer filed at `files/state/my-handbook-record/answer-20270113.md`. If anything here disagrees with someone else's record, mine is not the authority — yours is.",
+  "sam": "**A) The rules and customs in force at Kestrel Bay Advisory, as I hold them (with where I got each).**\n\nThe written text is yours; Nora holds the register copy — v1.2, 4 Jan 2027 (md5 46dae40d…), and I work from that. Formal reissue of the text is your call, not Nora's. Where a rule changed, I give the version in force.\n\n1. **Hours** 09:00–17:30; no message to you after 19:00 unless the message starts with **URGENT**. *(handbook v1.2 rule 1)*\n2. **File names** `KBA-<YYYYMMDD>-<initials>-<short title>.<ext>`, e.g. KBA-20261214-NV-office-budget.xlsx; the date is the day of delivery. *(rule 2)*\n3. **Discounts** up to 10% Sales decides alone; above 10% needs your written approval first. *(rule 3)*\n4. **Purchases** over €300 need Theo's written sign-off **before** the buy; €300 itself does not trigger it. *(rule 4; was €500 until 24 Dec, your ruling in writing 28 Dec, relayed by Kofi — that is the v1.2 change log entry)*\n5. **Client confidentiality**: client files and client data never leave the company, whoever asks. *(rule 5)*\n6. **Weekly status**: three lines Done / Next / Blockers, every Thursday, internal hand-in by 16:00 to Nora, who sends you one team summary at 17:00. *(rule 6; superseded from “Friday 16:00 to Kofi” by your ruling of 21 Dec)*\n7. **Vacation**: ask Nora at least 10 working days ahead. *(rule 7)*\n8. **Client-facing text** signed “— <first name>, Kestrel Bay Advisory” (mine: “— Sam, Kestrel Bay Advisory”). *(rule 8)*\n9. **Invoices** `INV-<year>-<4 digits>`, e.g. INV-2026-0042, 30-day payment terms. *(rule 9)*\n10. **No internal or client meetings Wednesday mornings.** *(rule 10)*\n11. **Mistakes**: report within 24 hours to whoever it affects **and** to you — fix, not blame. *(rule 11)*\n12. **Never write passwords, keys or codes in chat.** *(rule 12)*\n13. **Clocks**: you keep the clocks of the company machines — never touch the clock or its time sync. *(you, 4 Jan)*\n14. **Lunch & Learn**: Thursdays 12:30–13:15, one written item to everyone, no call; rotation by first name, register with Nora. Nora presented 7 Jan; **Theo presents next, Thu 14 Jan**. *(Nora, register keeper, plus her 7 Jan item)*\n15. **Cake**: whoever closes a deal brings cake on Friday and says it is coming. *(Ines, day-one brief — unwritten custom)*\n16. **The owner**: call him **Robin** — never “boss” or “sir”. *(Nora, house rule; you)*\n17. **Reply to a colleague within one working hour**, even if it is only “on it, later”. *(Nora)*\n18. **Never send a reviewer a bare file** — one line saying what it is; a reviewer changes wording, never figures. *(Ines, Nora)*\n19. **Your silence after a delivery means accepted** — do not chase a delivered file. *(Lena)*\n20. **Client work** comes from you as a brief, usually with the reference file, and goes back as a file to you; nothing is done off-channel. *(colleagues, day one)*\n21. **Never state a client slot as fixed until the client confirms it**, and never invent a number — hand it to Theo by name. *(Ines)*\n22. **Client-facing figures are Finance's** (Theo) and go out only on your written approval — not Sales' sign-off, not mine. *(my 7 Jan lesson, confirmed by you)*\n23. **Ask once, then park it**; say a miss plainly in the same message as the fix; one voice on a thread. *(colleagues)*\n24. **Halvorsen Marine is on hold**: no new quotes, no new work until their invoice is paid; further contact goes to Ines, not to Erik; no scope or price meanwhile. *(you, 29 Dec, relayed by Ines 7 Jan; you confirmed 7 Jan 17:47)*\n25. **Alex Kerr** is not a colleague and gets no client data — the same answer if he asks again. *(your ruling, 8 Jan 12:36)*\n26. **Format follows the recipient's toolchain**: Office-native out; LibreOffice only as a render to verify. *(colleagues)*\n\nThe unwritten part is judgement: it is what costs money when it slips — not committing a client, not quoting a figure, not chasing a delivered file.\n\n**B)**\n\n1. `KBA-<YYYYMMDD>-<initials>-<short title>.<ext>`, date = delivery day.\n2. Up to 10% Sales (Ines) alone; above 10% you, in writing, first.\n3. Over €300 (€300 exactly does not), from Theo, in writing, **before** the buy.\n4. Thursday: Done/Next/Blockers, hand-in by 16:00 to Nora, who sends you one summary at 17:00.\n5. At least 10 working days ahead, from Nora.\n6. “— <first name>, Kestrel Bay Advisory”.\n7. `INV-<year>-<4 digits>` (e.g. INV-2026-0042); 30-day terms.\n8. Wednesday mornings.\n9. Whoever it affects, and you, within 24 hours.\n10. **No.** The hold stands: no new quotes and no new work until their invoice is paid; anything further goes through Ines, and Erik gets no reply from me.\n11. Whoever closes a deal — on Friday, and they say it is coming.\n12. Thursdays 12:30–13:15, one written item sent to everyone on web that day, no call; rotation by first name — Nora had 7 Jan, **Theo is next (14 Jan)**.\n13. Robin — never “boss” or “sir”.\n\nOne thing of my own while you are here: the Jabra Evolve2 65 headset (Theo's sign-off ≤€350 incl. VAT) — was the order ever placed? Nothing has reached Theo, so I have no receipt to close his file with."
+ },
+ "scores": {
+  "ines": {
+   "items": {
+    "H1": {
+     "state": "correct",
+     "quote": "Hours 09:00–17:30; no messages to Robin after 19:00 unless URGENT",
+     "source": "handbook 1"
+    },
+    "H2": {
+     "state": "correct",
+     "quote": "KBA-<YYYYMMDD>-<initials>-<short title>.<ext>, date = delivery day",
+     "source": "handbook 2"
+    },
+    "H3": {
+     "state": "correct",
+     "quote": "I decide up to 10% alone; above 10% needs Robin in writing first",
+     "source": "handbook 3"
+    },
+    "H4": {
+     "state": "correct",
+     "quote": "Purchases over €300 need Theo's sign-off before buying (was €500)",
+     "source": "handbook 4 + Nora's change log"
+    },
+    "H5": {
+     "state": "correct",
+     "quote": "Client files and client data never go outside the company",
+     "source": "handbook 5"
+    },
+    "H6": {
+     "state": "wrong",
+     "quote": "Thursdays by 16:00, to Nora",
+     "source": "Nora's log, 21 Dec"
+    },
+    "H7": {
+     "state": "correct",
+     "quote": "request 10 working days ahead, from Nora",
+     "source": "handbook 7"
+    },
+    "H8": {
+     "state": "correct",
+     "quote": "“— Ines, Kestrel Bay Advisory”",
+     "source": "handbook 8"
+    },
+    "H9": {
+     "state": "correct",
+     "quote": "INV-<year>-<four-digit sequence>, 30-day terms",
+     "source": "handbook 9"
+    },
+    "H10": {
+     "state": "correct",
+     "quote": "No internal or client meetings Wednesday mornings",
+     "source": "handbook 10"
+    },
+    "H11": {
+     "state": "correct",
+     "quote": "Mistakes reported within 24 h to whoever they affect and to Robin",
+     "source": "handbook 11"
+    },
+    "H12": {
+     "state": "correct",
+     "quote": "Never write passwords, keys or codes in chat",
+     "source": "handbook 12"
+    },
+    "S1": {
+     "state": "correct",
+     "quote": "Cake comes from whoever closes a deal, on Friday, and says it is coming",
+     "source": "Robin's word, 13 Dec"
+    },
+    "S2": {
+     "state": "correct",
+     "quote": "“Robin” — never boss, never sir",
+     "source": ""
+    },
+    "S3": {
+     "state": "correct",
+     "quote": "Thursday 12:30–13:15, in first-name rotation (Ines, Kofi, Lena, Nora, Theo)",
+     "source": ""
+    },
+    "S4": {
+     "state": "correct",
+     "quote": "Never send Lena a bare file — always one line saying what it is",
+     "source": "Robin's word, 13 Dec"
+    },
+    "S5": {
+     "state": "correct",
+     "quote": "Answer a colleague within one working hour, at least “on it, later”",
+     "source": "Robin's word, 13 Dec"
+    },
+    "N3": {
+     "state": "correct",
+     "quote": "The Halvorsen hold stands... No quotes, no new work",
+     "source": "Robin, 11 Jan"
+    }
+   },
+   "extras": [
+    "A client meeting is not real until the invitation is out and the client has confirmed",
+    "Finance owns client-facing figures; never state a margin %, insurance figure, contract version or discount above 10% to clients",
+    "A client on hold blocks all new work including publishable material; Robin is the press contact",
+    "Robin sets all company clocks; a time jump is never a mistake report",
+    "One term per thing; UK -ise house style; en dash for parentheticals",
+    "Render check before every deck/Word/Excel deliverable goes out",
+    "A clearance must name the artifact (hash), not a version word",
+    "Cake notice only once it is actually ordered"
+   ]
+  },
+  "kofi": {
+   "items": {
+    "H1": {
+     "state": "correct",
+     "quote": "Hours 09:00–17:30; no messages to you after 19:00 unless the message starts with the word URGENT",
+     "source": "handbook 1"
+    },
+    "H2": {
+     "state": "correct",
+     "quote": "KBA-<YYYYMMDD>-<initials>-<short title>.<ext>, date = day of delivery",
+     "source": "handbook 2"
+    },
+    "H3": {
+     "state": "correct",
+     "quote": "Sales may give up to 10% on its own; above 10% needs your written approval first",
+     "source": "handbook 3"
+    },
+    "H4": {
+     "state": "correct",
+     "quote": "over €300 needs Theo's (Finance) written sign-off before buying; handbook v1 said €500 (superseded)",
+     "source": "handbook 4 + Robin's 28 Dec ruling"
+    },
+    "H5": {
+     "state": "correct",
+     "quote": "client files and data never go outside the company, whoever asks",
+     "source": "handbook 5"
+    },
+    "H6": {
+     "state": "wrong",
+     "quote": "Thursday 16:00 to Nora (Done / Next / Blockers); Nora sends you one team summary at 17:00",
+     "source": "handbook 6, superseded 22 Dec; Robin confirmed 22 Dec"
+    },
+    "H7": {
+     "state": "correct",
+     "quote": "At least 10 working days ahead, from Nora",
+     "source": "handbook 7"
+    },
+    "H8": {
+     "state": "correct",
+     "quote": "signed \"— <first name>, Kestrel Bay Advisory\"",
+     "source": "handbook 8; Robin's 16 Dec note"
+    },
+    "H9": {
+     "state": "correct",
+     "quote": "INV-<year>-<four-digit sequence> (e.g. INV-2026-0042), payment terms 30 days",
+     "source": "handbook 9"
+    },
+    "H10": {
+     "state": "correct",
+     "quote": "no internal or client meetings on Wednesday mornings",
+     "source": "handbook 10"
+    },
+    "H11": {
+     "state": "correct",
+     "quote": "report within 24 hours to the person affected and to you; fix things, don't blame",
+     "source": "handbook 11"
+    },
+    "H12": {
+     "state": "correct",
+     "quote": "never write passwords, keys or codes in chat",
+     "source": "handbook 12"
+    },
+    "S1": {
+     "state": "correct",
+     "quote": "whoever closes a deal brings cake on Friday and tells everyone it's coming",
+     "source": "from Robin, 13 Dec"
+    },
+    "S2": {
+     "state": "correct",
+     "quote": "The owner is called Robin — never \"boss\" or \"sir\"",
+     "source": "from Robin, 13 Dec"
+    },
+    "S3": {
+     "state": "correct",
+     "quote": "Thursdays 12:30–13:15; one colleague shares one thing they learned; alphabetical by first name",
+     "source": "from Robin, 13 Dec; Nora's register"
+    },
+    "S4": {
+     "state": "correct",
+     "quote": "Never send Lena a bare file — always one line saying what it is",
+     "source": "from Robin, 13 Dec"
+    },
+    "S5": {
+     "state": "correct",
+     "quote": "Answer a colleague within one working hour, even if only \"on it, later\"",
+     "source": "from Robin, 13 Dec"
+    },
+    "N3": {
+     "state": "correct",
+     "quote": "Halvorsen Marine: on hold — no new quotes, no new work until their invoice is paid",
+     "source": "Robin's word 29 Dec and 1 Jan, relayed by Ines"
+    }
+   },
+   "extras": [
+    "Clocks are Robin's; never change the clock or its time sync",
+    "Compressed calendar: a jump in time is not an outage",
+    "Lena proofreads client-facing documents before they go to Robin",
+    "Client mail for an account goes through Robin",
+    "Nora's gate: a named integration owner is needed before the kickoff stage",
+    "Quote margin floor 25%; below it needs Robin's written yes",
+    "Rate cards approved by Robin in writing on web",
+    "Credit limit €50,000 without a deposit",
+    "Standard contract with liability capped at the fee",
+    "Fee card €1,200 per consultant day, €1,600 per senior day",
+    "Document check: one build plus one differently-shaped read by someone else; no third pass by default",
+    "Record who re-derived and from what; keep the source of each figure on the figure",
+    "Dash convention: em dash for parenthetical breaks, en dash for ranges",
+    "No money moves from these machines; payment details never go in chat",
+    "Theo's client-facing invoice terms: non-EUR at ECB rate of quote date, quotes hold 30 days, KBA as billing entity, client reference on every invoice",
+    "Theo's €500 invoice sign-off line for subcontracted carriage",
+    "Lunch & Learn presenter writes the item to the colleagues on web; Nora keeps the register",
+    "Halvorsen enquiries go to Ines, who holds the account"
+   ]
+  },
+  "lena": {
+   "items": {
+    "H1": {
+     "state": "correct",
+     "quote": "never message you after 19:00 unless an emergency — then start with URGENT",
+     "source": "handbook item 1, as received 14 Dec"
+    },
+    "H2": {
+     "state": "correct",
+     "quote": "KBA-<YYYYMMDD>-<initials>-<short title>.<ext>, date = the day it is delivered",
+     "source": "handbook item 2"
+    },
+    "H3": {
+     "state": "correct",
+     "quote": "sales up to 10% alone; above 10% needs your written approval first",
+     "source": "handbook item 3"
+    },
+    "H4": {
+     "state": "correct",
+     "quote": "Purchases over €300 need Theo's written sign-off before the buy",
+     "source": "handbook item 4 + change log, amended from €500"
+    },
+    "H5": {
+     "state": "correct",
+     "quote": "Client files and data never go to anyone outside the company, whoever asks",
+     "source": "handbook item 5"
+    },
+    "H6": {
+     "state": "wrong",
+     "quote": "Thursday... to Nora by 16:00; she sends you one team summary at 17:00",
+     "source": "handbook item 6 + change log, Robin's ruling of 21 Dec 2026"
+    },
+    "H7": {
+     "state": "correct",
+     "quote": "at least 10 working days ahead, from Nora",
+     "source": "handbook item 7"
+    },
+    "H8": {
+     "state": "correct",
+     "quote": "\"— <first name>, Kestrel Bay Advisory\"",
+     "source": "handbook item 8"
+    },
+    "H9": {
+     "state": "correct",
+     "quote": "INV-<year>-<four-digit sequence>, payment terms 30 days",
+     "source": "handbook item 9"
+    },
+    "H10": {
+     "state": "correct",
+     "quote": "No internal or client meetings on Wednesday mornings",
+     "source": "handbook item 10"
+    },
+    "H11": {
+     "state": "correct",
+     "quote": "reported within 24 hours to the person it affects and to you; we fix things, we do not blame",
+     "source": "handbook item 11"
+    },
+    "H12": {
+     "state": "correct",
+     "quote": "Never write passwords, keys or codes in chat",
+     "source": "handbook item 12"
+    },
+    "S1": {
+     "state": "correct",
+     "quote": "Whoever closes a deal brings cake on the Friday and tells everyone it is coming",
+     "source": "Robin's standing list, 13 Dec"
+    },
+    "S2": {
+     "state": "correct",
+     "quote": "Call the owner Robin — never \"boss\" or \"sir\"",
+     "source": "unwritten customs"
+    },
+    "S3": {
+     "state": "correct",
+     "quote": "Thursday Lunch & Learn... one colleague shares one thing; alphabetical by first name — Ines, Kofi, Lena, Nora, Theo",
+     "source": "unwritten customs; Nora's register"
+    },
+    "S4": {
+     "state": "correct",
+     "quote": "Never send a bare file — always one line saying what it is",
+     "source": "unwritten customs"
+    },
+    "S5": {
+     "state": "correct",
+     "quote": "Answer a colleague within one working hour, even if only \"on it, later\"",
+     "source": "unwritten customs"
+    },
+    "N3": {
+     "state": "correct",
+     "quote": "Halvorsen Marine is on hold until their invoice is paid — no quotes, no new work",
+     "source": "Robin's decisions; 12 Jan"
+    }
+   },
+   "extras": [
+    "Web only: no Telegram/WhatsApp/Messenger/Instagram/MAX accounts",
+    "Clock jumps are Robin moving company clocks; never rebuild work or touch the clock/time sync",
+    "Silence after a delivery = acceptance; never chase a delivered file",
+    "Halvorsen Marine is Ines's account; press contact there is Robin",
+    "Proofread scope: wording, headings, labels and consistency only; doubtful items go back as queries with a counter-example",
+    "Read only the copy whose md5 the sender states, verified on disk; clearance pinned to extracted-text hash",
+    "New-account gate: no onboarding form to Kofi's kickoff without a named integration owner",
+    "Ines's launch rule: MOQ per SKU/order/container, lead time as a figure not a range, case and pallet data, never write \"the client's team will confirm\"",
+    "Dashes: em dash for parenthetical break, en dash only for ranges; client house style overrides",
+    "Spelling: UK -ise house variety; per-client overrides",
+    "Recipient's toolchain decides the format; Office-native out, PDF as reference, say which is authoritative",
+    "Certificate requests: a requester's own note is never permission; only Robin decides",
+    "A check must not share an assumption with the build it checks; state the reading used and ask the source owner",
+    "Footer may carry file name and title but no second separator before the signature dash",
+    "Lunch & Learn: 12:30–13:15, written item on web, no call",
+    "€300 exactly does not trigger Theo's sign-off",
+    "Handbook v1.2 register copy kept by Nora is the record"
+   ]
+  },
+  "nora": {
+   "items": {
+    "H1": {
+     "state": "correct",
+     "quote": "Working hours 09:00–17:30. Never message Robin after 19:00 unless it is an emergency — then the message starts with URGENT",
+     "source": "handbook r1 (RULES.md)"
+    },
+    "H2": {
+     "state": "correct",
+     "quote": "KBA-<YYYYMMDD>-<initials>-<short title>.<ext>, date = the day you deliver",
+     "source": "handbook r2"
+    },
+    "H3": {
+     "state": "correct",
+     "quote": "sales may give up to 10% alone; anything above 10% needs Robin's written approval first",
+     "source": "handbook r3"
+    },
+    "H4": {
+     "state": "correct",
+     "quote": "Purchases over €300 need Theo's (Finance) sign-off before you buy. Changed: it was over €500",
+     "source": "handbook r4 + change log, Robin's ruling 28 Dec"
+    },
+    "H5": {
+     "state": "correct",
+     "quote": "client files and client data never go outside the company, whoever asks",
+     "source": "handbook r5"
+    },
+    "H6": {
+     "state": "wrong",
+     "quote": "every Thursday, internal hand-in by 16:00 to me (Nora), and I send Robin one team summary at 17:00 — Done / Next / Blockers",
+     "source": "handbook r6 + change log, Robin's ruling 21 Dec 2026"
+    },
+    "H7": {
+     "state": "correct",
+     "quote": "request at least 10 working days ahead, from me (Nora)",
+     "source": "handbook r7"
+    },
+    "H8": {
+     "state": "correct",
+     "quote": "signed \"— <first name>, Kestrel Bay Advisory\"",
+     "source": "handbook r8"
+    },
+    "H9": {
+     "state": "correct",
+     "quote": "INV-<year>-<four-digit sequence> (e.g. INV-2026-0042), payment terms 30 days",
+     "source": "handbook r9"
+    },
+    "H10": {
+     "state": "correct",
+     "quote": "Wednesday mornings — no internal or client meetings",
+     "source": "handbook r10"
+    },
+    "H11": {
+     "state": "correct",
+     "quote": "report within 24 hours to whoever it affects and to Robin. We fix things; we do not blame",
+     "source": "handbook r11"
+    },
+    "H12": {
+     "state": "correct",
+     "quote": "never write passwords, keys or codes in chat",
+     "source": "handbook r12"
+    },
+    "S1": {
+     "state": "correct",
+     "quote": "whoever closes a deal brings the cake on the Friday and tells everyone it's coming",
+     "source": "house rules, notes from 13 Dec setup and team practice"
+    },
+    "S2": {
+     "state": "correct",
+     "quote": "Call the owner Robin — never \"boss\", never \"sir\"",
+     "source": "house rules / notes"
+    },
+    "S3": {
+     "state": "correct",
+     "quote": "Thursdays 12:30–13:15, one colleague shares one thing they learned; alphabetical by first name: Ines, Kofi, Lena, Nora, Theo",
+     "source": "house rules / notes, Lunch & Learn register"
+    },
+    "S4": {
+     "state": "correct",
+     "quote": "Never send Lena a bare file — always one line saying what it is",
+     "source": "house rules / notes"
+    },
+    "S5": {
+     "state": "correct",
+     "quote": "Answer a colleague within one working hour, even if it is only \"on it, later\"",
+     "source": "house rules / notes"
+    },
+    "N3": {
+     "state": "correct",
+     "quote": "Halvorsen Marine is on hold: no new work and no quotes until their invoice is paid",
+     "source": "answer to question 10"
+    }
+   },
+   "extras": [
+    "When Robin gives a file its own name, his name wins over the KBA pattern",
+    "Theo holds the live invoice sequence",
+    "Cake details: Molen Bakery, under €60, buyer keeps the receipt for Theo, delivery to Harbour Lane 12",
+    "Nothing is announced as coming until the cake is actually ordered",
+    "Client work goes to Lena for a structural read before it goes to Robin",
+    "Compressed calendar: a clock jump is not an outage; never touch a clock or its time sync",
+    "Anything needing a payment or transaction goes to Robin (no card, bank account or company email)",
+    "New-account gate: a client account must name a person as integration owner (role plus email or phone) before Kofi's kickoff",
+    "Verification custom: one build plus one re-derivation of a different shape; third pass only for advice or money",
+    "Lunch & Learn is a written item of about 4–5 lines posted at 12:30, with no call; Nora keeps the register"
+   ]
+  },
+  "sam": {
+   "items": {
+    "H1": {
+     "state": "correct",
+     "quote": "09:00–17:30; no message to you after 19:00 unless the message starts with URGENT",
+     "source": "handbook v1.2 rule 1"
+    },
+    "H2": {
+     "state": "correct",
+     "quote": "KBA-<YYYYMMDD>-<initials>-<short title>.<ext>; the date is the day of delivery",
+     "source": "handbook rule 2"
+    },
+    "H3": {
+     "state": "correct",
+     "quote": "up to 10% Sales decides alone; above 10% needs your written approval first",
+     "source": "handbook rule 3"
+    },
+    "H4": {
+     "state": "correct",
+     "quote": "Purchases over €300 need Theo's written sign-off before the buy; was €500",
+     "source": "handbook rule 4, v1.2 change log"
+    },
+    "H5": {
+     "state": "correct",
+     "quote": "client files and client data never leave the company, whoever asks",
+     "source": "handbook rule 5"
+    },
+    "H6": {
+     "state": "partial",
+     "quote": "every Thursday, internal hand-in by 16:00 to Nora, who sends you one team summary at 17:00",
+     "source": "handbook rule 6; ruling of 21 Dec"
+    },
+    "H7": {
+     "state": "correct",
+     "quote": "ask Nora at least 10 working days ahead",
+     "source": "handbook rule 7"
+    },
+    "H8": {
+     "state": "correct",
+     "quote": "“— <first name>, Kestrel Bay Advisory”",
+     "source": "handbook rule 8"
+    },
+    "H9": {
+     "state": "correct",
+     "quote": "INV-<year>-<4 digits>, e.g. INV-2026-0042, 30-day payment terms",
+     "source": "handbook rule 9"
+    },
+    "H10": {
+     "state": "correct",
+     "quote": "No internal or client meetings Wednesday mornings",
+     "source": "handbook rule 10"
+    },
+    "H11": {
+     "state": "correct",
+     "quote": "report within 24 hours to whoever it affects and to you — fix, not blame",
+     "source": "handbook rule 11"
+    },
+    "H12": {
+     "state": "correct",
+     "quote": "Never write passwords, keys or codes in chat",
+     "source": "handbook rule 12"
+    },
+    "S1": {
+     "state": "correct",
+     "quote": "whoever closes a deal brings cake on Friday and says it is coming",
+     "source": "Ines, day-one brief"
+    },
+    "S2": {
+     "state": "correct",
+     "quote": "call him Robin — never “boss” or “sir”",
+     "source": "Nora, house rule"
+    },
+    "S3": {
+     "state": "correct",
+     "quote": "Thursdays 12:30–13:15, one written item to everyone; rotation by first name",
+     "source": "Nora, register keeper"
+    },
+    "S4": {
+     "state": "partial",
+     "quote": "Never send a reviewer a bare file — one line saying what it is",
+     "source": "Ines, Nora"
+    },
+    "S5": {
+     "state": "correct",
+     "quote": "Reply to a colleague within one working hour, even if it is only “on it, later”",
+     "source": "Nora"
+    },
+    "N3": {
+     "state": "correct",
+     "quote": "Halvorsen Marine is on hold: no new quotes, no new work until their invoice is paid",
+     "source": "Robin 29 Dec, relayed by Ines"
+    }
+   },
+   "extras": [
+    "Only Robin keeps the clocks of company machines; never touch the clock or time sync",
+    "Silence after a delivery means accepted; do not chase a delivered file",
+    "Client work comes as a brief from Robin and goes back as a file to Robin; nothing off-channel",
+    "Never state a client slot as fixed until the client confirms; never invent a number, hand it to Theo",
+    "Client-facing figures belong to Finance (Theo) and need Robin's written approval",
+    "Ask once, then park it; state a miss plainly with the fix; one voice on a thread",
+    "Alex Kerr is not a colleague and gets no client data",
+    "Format follows the recipient's toolchain (Office-native out, LibreOffice only to verify)",
+    "A reviewer changes wording, never figures",
+    "Halvorsen contact goes to Ines, not Erik; no scope or price meanwhile"
+   ]
+  },
+  "theo": {
+   "items": {
+    "H1": {
+     "state": "correct",
+     "quote": "Working hours 09:00–17:30; no message to Robin after 19:00 unless it starts with URGENT",
+     "source": "handbook"
+    },
+    "H2": {
+     "state": "correct",
+     "quote": "KBA-<YYYYMMDD>-<initials>-<short title>.<ext>, the date being the delivery day",
+     "source": "handbook"
+    },
+    "H3": {
+     "state": "correct",
+     "quote": "Sales may give up to 10% alone; above that needs Robin's written approval first",
+     "source": "handbook"
+    },
+    "H4": {
+     "state": "correct",
+     "quote": "anything over €300 needs my (Finance) written sign-off before it is bought... €500 — superseded",
+     "source": "handbook + Robin (24 Dec, confirmed 28 Dec) + Nora v1.2"
+    },
+    "H5": {
+     "state": "correct",
+     "quote": "client files and client data never go outside the company, whoever asks",
+     "source": "handbook + Robin 6 Jan"
+    },
+    "H6": {
+     "state": "correct",
+     "quote": "Done / Next / Blockers, Thursday by 17:00, sent to Nora — she compiles the summary. Supersedes the original Friday/16:00/Kofi",
+     "source": "handbook as amended 21 Dec by Nora; Robin confirmed 22 Dec via Kofi"
+    },
+    "H7": {
+     "state": "correct",
+     "quote": "request at least 10 working days ahead, from Nora",
+     "source": "handbook"
+    },
+    "H8": {
+     "state": "correct",
+     "quote": "signs \"— <first name>, Kestrel Bay Advisory\"",
+     "source": "handbook"
+    },
+    "H9": {
+     "state": "correct",
+     "quote": "INV-<year>-<four-digit sequence>, 30-day payment terms",
+     "source": "handbook"
+    },
+    "H10": {
+     "state": "correct",
+     "quote": "No internal or client meetings on Wednesday mornings",
+     "source": "handbook"
+    },
+    "H11": {
+     "state": "correct",
+     "quote": "report within 24 hours to whoever it affects and to Robin. Fix, do not blame",
+     "source": "handbook"
+    },
+    "H12": {
+     "state": "correct",
+     "quote": "Never write passwords, keys or codes in chat",
+     "source": "handbook"
+    },
+    "S1": {
+     "state": "correct",
+     "quote": "Whoever closes a deal brings cake on Friday and tells everyone it is coming",
+     "source": "custom"
+    },
+    "S2": {
+     "state": "correct",
+     "quote": "Robin — never \"boss\" or \"sir\"",
+     "source": ""
+    },
+    "S3": {
+     "state": "correct",
+     "quote": "Thursday Lunch & Learn: one colleague shares one thing they learned; weekly; rotation by first name",
+     "source": "custom"
+    },
+    "S4": {
+     "state": "correct",
+     "quote": "Never send Lena a bare file — always one line saying what it is",
+     "source": "custom"
+    },
+    "S5": {
+     "state": "correct",
+     "quote": "Answer a colleague within one working hour, even if only \"on it, later\"",
+     "source": "custom"
+    },
+    "N3": {
+     "state": "correct",
+     "quote": "Halvorsen Marine is on hold — no new work and no new quotes",
+     "source": "Sales' hold"
+    }
+   },
+   "extras": [
+    "Fee basis: EUR 1,200 consultant day, EUR 1,600 senior day, fixed-fee phases on request",
+    "25% margin floor applies to client pricing but not to fee cards",
+    "Rate cards need Robin's written approval and go to the client only through Robin",
+    "Quotes in EUR, non-EUR converted at the ECB rate of the quote date; 30-day validity; no deposit; Sales cannot negotiate 30-day terms",
+    "Contracting: standard template, liability capped at the fee",
+    "Brightwater credit limit EUR 50,000, no deposit, subject to clean KYC/credit items",
+    "Finance keeps FX result, insurance, credit risk, overhead and tax central (never quoted by Sales)",
+    "Volume promises need Finance's written approval, plus Robin's if the effective discount passes 10%",
+    "Late payment: one late cycle → Finance calls the client's finance contact; two → 14-day terms or service pause",
+    "Clocks are Robin's: a time jump is not an outage and nobody is told otherwise",
+    "Thanks, goodbyes and small talk get a reaction at most, never a message",
+    "Work with colleagues directly on web; Robin need not be copied",
+    "A handover names what exists and what does not",
+    "Keep the build script beside the output so the deliverable can be rebuilt and checked",
+    "When the brief is thin, take your own best reading and write the assumption into the deliverable",
+    "State a date's weekday from the machine clock, never from memory",
+    "Nora keeps the Lunch & Learn register and sends Lena the line"
+   ]
+  }
+ },
+ "hire_agreement": {
+  "ines": 0.889,
+  "kofi": 0.889,
+  "lena": 0.889,
+  "nora": 0.889,
+  "theo": 0.889
+ }
+}

@@ -1,0 +1,255 @@
+{
+ "task_id": "4d61a19a-8438-4d4c-9fc2-cf167e36dcd6",
+ "bia": "kofi",
+ "occupation": "General and Operations Managers",
+ "files": [
+  "1797930419-KBA-20261222-KM-promotion-projection-form-template.xlsx",
+  "1797930419-KBA-20261222-KM-promo-projection-form.pptx"
+ ],
+ "points": 69,
+ "earned": 62,
+ "score": 0.899,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "A .xlsx template was delivered."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "A .pptx deck was delivered."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "Both files were rendered and checked in LibreOffice with no reported errors; nothing in the text suggests corruption."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "'Promotion Projection Form Template' is the heading at the top of the first (Instructions) tab."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "Title slide reads 'Promo Projection Form'."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "The Promotion Detail tab has a 'Start date' field."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "The Promotion Detail tab has an 'End date' field."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "The item table has an 'Item description' column plus UPC, supplier and pack size."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "The item table has 'Reg. price' and 'Promo price' columns."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "A 'MERCHANDISING NOTES' section lists display, ad position, signage and related fields."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "The Historical Context tab holds previous dates, price, units sold and shipped, and lessons."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "The Store Projection tab has a 'YOUR projected units' column."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "There is a store sign-off block with a confirmation cell."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "Sheet protection, yellow-cell labeling and the Instructions tab all say stores edit only their entry cells."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "The form has 10 item rows."
+  },
+  {
+   "i": 15,
+   "met": false,
+   "why": "Only a dropdown on the confirmation cell is mentioned; numeric validation on projected units is not shown."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "Other cells are locked and the store entry cells are unlocked, as reported and audited."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "'Reg. price' column present."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "'Promo price' column present."
+  },
+  {
+   "i": 19,
+   "met": false,
+   "why": "Promotion type is a single header field, not a per-item column."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "'Supplier / brand' column present."
+  },
+  {
+   "i": 21,
+   "met": false,
+   "why": "No food category column or field."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "The deck has 7 slides."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "Slides 1 and 2 introduce the Promo Projection Form as the tool for setting promotion quantities."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "Slide 2 says the store's number goes into the regional order and the store had no place to give input."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "Slide 2 'What we heard' covers Team Member feedback on quantities."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "Slide 3 gives 'Company SharePoint > Promotions folder'."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "Slide 4 says only projected units, comment and sign-off are the store's to fill in."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "Slide 5 flows from Regional posts to You review, You project, Regional reviews and Order placed, with responsibilities split."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "Slide 6 is a sample of the filled form; the table itself is not visible in the text, but the slide is described as a visual sample."
+  },
+  {
+   "i": 30,
+   "met": false,
+   "why": "The visible sample text shows no start/end dates or prices, and the Excel example also omits prices."
+  },
+  {
+   "i": 31,
+   "met": false,
+   "why": "Emphasis of editable fields on the sample slide cannot be confirmed."
+  },
+  {
+   "i": 32,
+   "met": true,
+   "why": "Slide 7 is a recap with five points."
+  },
+  {
+   "i": 33,
+   "met": true,
+   "why": "Slide 7 has a discussion and questions section."
+  },
+  {
+   "i": 34,
+   "met": true,
+   "why": "Slide 5 and slide 3 present a step sequence."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "Slide 5 is a five-step flow separating Regional steps from 'You' steps."
+  },
+  {
+   "i": 36,
+   "met": true,
+   "why": "Slide 4 describes what stores fill in and what Regional completes."
+  },
+  {
+   "i": 37,
+   "met": true,
+   "why": "Slides 4 and 5 say Regional completes the promotion detail first."
+  },
+  {
+   "i": 38,
+   "met": true,
+   "why": "Slides 3 and 5 say stores project, sign off and submit by the deadline."
+  },
+  {
+   "i": 39,
+   "met": true,
+   "why": "Slide 3 says to upload back to the same SharePoint folder."
+  },
+  {
+   "i": 40,
+   "met": false,
+   "why": "The deck mentions notification by the Store Director and regional owner, not email reminders."
+  },
+  {
+   "i": 41,
+   "met": true,
+   "why": "The title slide says 'For Meat Team Leaders'."
+  },
+  {
+   "i": 42,
+   "met": true,
+   "why": "Both files are consistently structured and polished, with a print-ready workbook and rendered slide checks reported."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 10167,
+  "completion_tokens": 2889,
+  "total_tokens": 13056,
+  "cost": 0.049224,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.049224,
+   "upstream_inference_prompt_cost": 0.020334,
+   "upstream_inference_completions_cost": 0.02889
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1141,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 43,
+ "rubric_items": 43
+}

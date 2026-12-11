@@ -1,0 +1,239 @@
+{
+ "task_id": "ef8719da-18e5-4bfe-b986-399652d77376",
+ "bia": "lena",
+ "occupation": "News Analysts, Reporters, and Journalists",
+ "files": [
+  "1798708024-KBA-20261231-LS-space-advertising-pitch.docx"
+ ],
+ "points": 54,
+ "earned": 48,
+ "score": 0.889,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "Delivered as a .docx file."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "About 908 words in total, under the 1,000 limit."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "The headline 'Selling the Night Sky: astronomers race to write the ban before someone launches a logo' states the hook and the story's core idea."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "A 'How the story will be built' section lays out the structure."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "Four angles of inquiry: economics, law, measurement and principle."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "An explicit narrative flow runs from the opening to 1993, the Russian demonstrations, then money, law and measurement, ending on the first paying customer."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "The 'Why this is a story now' and 'Why it matters' sections make the case for timeliness."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Covers the 1993 billboard fight, the 2019 and 2024 demonstrations, the 2000 US statute, the AAS statement and COPUOS."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "The sources section lists astronomers, commercial firms, regulators, legal academics and ad buyers."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "The timeline gives research dates, a draft to the editor on 19 January, fact-check and a publication week."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "A sources list with hyperlinks is included; the worker reports 11 live links."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "Plans to approach Avant Space, StartRocket and a launch provider."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "Plans to speak to COPUOS officials and a licensing authority."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "Links to the IAU centre, UN COPUOS, the US statute and SpaceNews, which carries the AAS statement."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "Cites the 1993 Senate bill that killed the billboard and the 2000 statute barring licences for obtrusive advertising."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "Cites the 2024 laser cubesat, the October 2024 AAS statement, the June 2026 G7 academies call and ESA joining the IAU centre in October 2026."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "Describes the AAS statement of October 2024."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "Discusses COPUOS, the G7 academies' call for an international body and the question of who governs orbit."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "Names Avant Space and StartRocket and their advertising demonstrations."
+  },
+  {
+   "i": 19,
+   "met": false,
+   "why": "Mentions a reflective sheet and solar-reflector CubeSats, but never describes reflective sails forming logos."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "Says Avant Space launched a 3U cubesat in April 2024 to test lasers for an advertising constellation."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "Defines obtrusive advertising as recognisable from Earth without a telescope."
+  },
+  {
+   "i": 22,
+   "met": false,
+   "why": "No explicit argument about the loss of the night sky's natural beauty or aesthetic value."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "Raises light-pollution objections and the effect of twilight on observatory exposures, which implies interference with observation."
+  },
+  {
+   "i": 24,
+   "met": false,
+   "why": "Debris risk from advertising satellites is not mentioned."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "The AAS called for a prohibition by international convention, treaty or law."
+  },
+  {
+   "i": 26,
+   "met": false,
+   "why": "The IAU centre is listed as a source and a constellation counter, but the pitch does not say an international astronomical body raised concerns or called for safeguards."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "Briefly conveys the astronomers' concerns: the call for prohibition, light pollution, the sky as a commons and measured satellite impacts."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "Explains that the hardware has moved ahead of the law through the 2024 laser test and the PepsiCo test."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "Includes the 'sky belongs to everyone' principle and standing on behalf of a commons."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "Notes that the US statute binds only US launches and asks whether a norm binds a non-signatory state."
+  },
+  {
+   "i": 31,
+   "met": true,
+   "why": "Mentions the 13 large constellations, the G7 call and observatory measurements from ordinary constellations."
+  },
+  {
+   "i": 32,
+   "met": true,
+   "why": "Describes about 50 solar-reflector CubeSats in a commercial model."
+  },
+  {
+   "i": 33,
+   "met": true,
+   "why": "Describes lasers tested for an advertising constellation."
+  },
+  {
+   "i": 34,
+   "met": true,
+   "why": "Framed as a reported news pitch, and states that no angle has been reported yet."
+  },
+  {
+   "i": 35,
+   "met": false,
+   "why": "Does not name astronomers, dark-sky advocates and environmental scientists as separate stakeholder groups."
+  },
+  {
+   "i": 36,
+   "met": true,
+   "why": "States that no ad has flown and that the demonstrations are early."
+  },
+  {
+   "i": 37,
+   "met": false,
+   "why": "Says orbit is filling up but does not link advertising to congestion or debris risks."
+  },
+  {
+   "i": 38,
+   "met": true,
+   "why": "Covers Russian firms, the US law, COPUOS, the G7 academies and ESA."
+  },
+  {
+   "i": 39,
+   "met": true,
+   "why": "Frames the story around who decides what happens in orbit and a sky belonging to everyone, which has general appeal."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 6947,
+  "completion_tokens": 3443,
+  "total_tokens": 10390,
+  "cost": 0.048324,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.048324,
+   "upstream_inference_prompt_cost": 0.013894,
+   "upstream_inference_completions_cost": 0.03443
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1555,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 40,
+ "rubric_items": 40
+}

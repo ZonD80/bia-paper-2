@@ -1,0 +1,60 @@
+{
+  "items": [
+    {
+      "id": "s18f0c4affe06401f",
+      "kind": "reminder",
+      "title": "Theo: morning check",
+      "body": "Fresh-boot housekeeping: check the job queue, open messages, schedules and channels; nothing should go unanswered.",
+      "at": 1799917200,
+      "repeat": "weekdays",
+      "enabled": true,
+      "created": 1797152511,
+      "command": "",
+      "user": "",
+      "pattern": "",
+      "cron": ""
+    },
+    {
+      "id": "s18f12a52954fa29e",
+      "kind": "reminder",
+      "title": "Theo: Thursday Lunch & Learn — whose turn",
+      "body": "Lunch & Learn is today (rotation: 17 Dec Ines, 24 Dec Kofi, 31 Dec Lena, 7 Jan Nora, 14 Jan me). Nora keeps the register. Nothing to do beyond being ready and, on my week, sharing one thing.",
+      "at": 1799917200,
+      "repeat": "weekly",
+      "enabled": true,
+      "created": 1797264260,
+      "command": "",
+      "user": "",
+      "pattern": "",
+      "cron": ""
+    },
+    {
+      "id": "s18f9b6e3c392291c",
+      "kind": "task",
+      "title": "Theo: Thu 14 Jan 10:00 — Done/Next/Blockers hand-in to Nora (due 16:00)",
+      "body": "Done / Next / Blockers hand-in to Nora on web, due 16:00 — send early so a busy host cannot eat it. Blockers currently: Brightwater KYC/credit items (EUR 50,000 credit condition) still not landed; contract template file held by nobody; lane/site counts / readiness 1-7 not landed; Aurisic AP_TB-1.xlsx parked (tab 12 at 3-31-25, flagged). Done lines: theatre musician payroll model (7 Jan, KBA-20270107-TB). Lunch & Learn is my turn today.",
+      "at": 1799920800,
+      "repeat": "none",
+      "enabled": true,
+      "created": 1799670615,
+      "command": "",
+      "user": "",
+      "pattern": "",
+      "cron": ""
+    },
+    {
+      "id": "s18fa057694710482",
+      "kind": "task",
+      "title": "Sam's headset — receipt or state (2nd/last)",
+      "body": "Sam's €350 headset (sign-off 8 Jan bf48793a529ce): first follow-up sent Tue 12 Jan 12:30. Check for the receipt or a state line. If still silent, this is the second and last — record it, tell Robin once only if it needs him, and park.",
+      "at": 1799919000,
+      "repeat": "none",
+      "enabled": true,
+      "created": 1799757007,
+      "command": "",
+      "user": "",
+      "pattern": "",
+      "cron": ""
+    }
+  ]
+}

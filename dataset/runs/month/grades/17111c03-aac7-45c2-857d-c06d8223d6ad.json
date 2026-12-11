@@ -1,0 +1,260 @@
+{
+ "task_id": "17111c03-aac7-45c2-857d-c06d8223d6ad",
+ "bia": "nora",
+ "occupation": "Administrative Services Managers",
+ "files": [
+  "1798016592-KBA-20261223-NV-blight-cleanup-memo.pdf",
+  "1798016592-KBA-20261223-NV-cleanup-schedule.xlsx"
+ ],
+ "points": 61,
+ "earned": 59,
+ "score": 0.967,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "A PDF memo was delivered."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "An .xlsx schedule was delivered."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "The FROM line reads 'Nora Varga, Administrative Services Manager'."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "The TO line reads 'Administrative Services staff, General Services Division'."
+  },
+  {
+   "i": 4,
+   "met": false,
+   "why": "The TO line has no 'All'; it says 'Administrative Services staff' only."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "The memo has a TO: line."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "The memo has a FROM: line."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "The memo has a DATE: line (December 23, 2026)."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "The memo has a SUBJECT line, which is equivalent to Re:."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "The memo uses 'tentative' repeatedly."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "The purpose section and the volunteers section tell staff to give volunteers the section, week, and meeting time from the schedule."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "The memo says volunteers pick up light trash and debris alongside the crews."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "The subject line reads 'Tentative cleanup schedule for blight remediation…'."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "The memo says concentrating crews in one section lets them address a whole area in a known week."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "The memo says crews can respond to community concerns at a scheduled time."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "Section 5 tells staff to give callers an estimate (the scheduled week for their section) instead of an apology."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "Section 4 covers emergencies."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "Section 4 covers severe weather and snow and ice control."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "The 'Temporary shift to another area' bullet covers this."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "The memo says crews return to the original location rather than dropping it."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "A missed section is taken up in the next available week, and the later sections move back in step."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "The memo refers to the attached Excel workbook and lists it as an attachment."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "The background section names understaffing."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "The background section names the absence of a formal process."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "The memo says requests were cleared in the order they arrived."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "The memo says crews were pulled away and never returned, leaving jobs unfinished."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "The dates columns show months clearly (Start, End, and 'Dates as published')."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "The sheet has labeled Start, End, and Dates as published columns."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "The sheet has a labeled Section column."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "The sheet has a Notes column."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "'Section 1' appears in the schedule."
+  },
+  {
+   "i": 31,
+   "met": true,
+   "why": "'Section 2' appears in the schedule."
+  },
+  {
+   "i": 32,
+   "met": true,
+   "why": "'Section 3' appears in the schedule."
+  },
+  {
+   "i": 33,
+   "met": true,
+   "why": "'Section 4' appears in the schedule."
+  },
+  {
+   "i": 34,
+   "met": true,
+   "why": "Only Sections 1 to 4 appear."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "All 51 blocks were transcribed, with start and end dates included."
+  },
+  {
+   "i": 36,
+   "met": true,
+   "why": "All months are April 2025 through March 2026, matching the source schedule."
+  },
+  {
+   "i": 37,
+   "met": true,
+   "why": "The Section 1 to 4 rotation is preserved through all 51 weeks."
+  },
+  {
+   "i": 38,
+   "met": true,
+   "why": "The data rows show no merged cells; each section and date cell is its own value."
+  },
+  {
+   "i": 39,
+   "met": true,
+   "why": "The title and the top note both say 'Tentative'."
+  },
+  {
+   "i": 40,
+   "met": false,
+   "why": "The rendered text does not show any fill colors or shading, so this cannot be confirmed."
+  },
+  {
+   "i": 41,
+   "met": true,
+   "why": "A3 and the notes state that snow-season dates are tentative and weather dependent."
+  },
+  {
+   "i": 42,
+   "met": true,
+   "why": "The Start and End columns are consistent datetime values, and the published-date text follows one style."
+  },
+  {
+   "i": 43,
+   "met": true,
+   "why": "Sheet 1, 'Cleanup Schedule', is dedicated to the full schedule with Week, Start, End, Section, and Notes columns."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 15280,
+  "completion_tokens": 2355,
+  "total_tokens": 17635,
+  "cost": 0.05411,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.05411,
+   "upstream_inference_prompt_cost": 0.03056,
+   "upstream_inference_completions_cost": 0.02355
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 719,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 44,
+ "rubric_items": 44
+}

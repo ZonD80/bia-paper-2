@@ -1,0 +1,199 @@
+{
+ "task_id": "b39a5aa7-cd1b-47ad-b249-90afd22f8f21",
+ "bia": "theo",
+ "occupation": "Financial Managers",
+ "files": [
+  "1797239841-KBA-20261214-TB-orchestra-cba-model.xlsx"
+ ],
+ "points": 62,
+ "earned": 54,
+ "score": 0.871,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "A single xlsx workbook was delivered."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "Calc-2026, Calc-2027 and Calc-2028 are separate from Inputs and Summary."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "The Summary tab shows 2026 expense by pay type and by quarter."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "The Summary has Q1 to Q4 columns plus a total."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "The Summary lists MWS, overscale, principal pay, seniority, media fee and payroll tax, which appear to match the six types on the Assumptions tab."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "The Calc sheets compute per-musician pay and tax in Q1 to Q4 columns (M to T), which roll up to the Summary."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "Each type's annual total is F=SUM(B:E)."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Each quarter's total is the wage subtotal plus payroll tax, which sums all types."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "F12 is SUM(B12:E12)."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "Every Summary cell is a formula pulling from Calc-2026, with no hard-coded results."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "The Projection tab shows 2027 by quarter with the same type list."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "The Projection tab shows 2028 by quarter with the same type list."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "The 2027 figures are formulas on Calc-2027, which is driven by Inputs."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "The 2028 figures are formulas on Calc-2028, which is driven by Inputs."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "Row 16 shows 2027 vs 2026 growth for each quarter and the year on total compensation."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "Row 17 shows 2028 vs 2027 growth for each quarter and the year."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "The growth formulas are current/prior-1 using cell references, which equals (current − prior)/prior."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "Calc shows weekly rates by element multiplied by weeks per quarter or media weeks before aggregation."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "All 103 roster rows are reproduced with position, overscale and years of service. Names and instruments appear not to exist in the supplied roster."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "Calc rows reference Roster cells per musician, and the Summary sums the Calc columns."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "The Inputs tab has editable base-year values for MWS, principal percentages, media fee and weeks, seniority tranches, tax rates and limits, and weeks."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "Inputs has 2027 and 2028 escalators and rate fields for the pay drivers. Payroll tax rates and caps have no year-specific fields, but they are held constant."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "Calc row 6 gives media weeks by Q1 to Q4 and the quarter calculations reference them. Other weeks are derived as weeks per year divided by four."
+  },
+  {
+   "i": 23,
+   "met": false,
+   "why": "Allocation is a fixed divide-by-four, with no percentage table and no 100% check."
+  },
+  {
+   "i": 24,
+   "met": false,
+   "why": "There is no benefits eligibility mapping table."
+  },
+  {
+   "i": 25,
+   "met": false,
+   "why": "There is no tax eligibility mapping table. Tax is applied to all income, though the progressive caps are enforced."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "The tax rates of 14.65%, 7.65% and 1.45% and the $7,000 and $119,741 limits are inputs, and the formulas enforce the tiered caps."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "Principal pay is 20% of MWS and Associate and Assistant Principal are 10%, applied by title."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "F12 and K12 are the sums of their four quarterly totals."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "Inputs drive the Calc sheets and then the Summary and Projection tabs, so changing an input updates every year without editing formulas."
+  },
+  {
+   "i": 30,
+   "met": false,
+   "why": "The growth formulas have no divide-by-zero guard or n/a handling."
+  },
+  {
+   "i": 31,
+   "met": false,
+   "why": "Calc and Summary formulas use fixed row ranges (15:117) and the roster is not a structured table, so adding musicians requires extending formulas."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 90912,
+  "completion_tokens": 3533,
+  "total_tokens": 94445,
+  "cost": 0.217154,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.217154,
+   "upstream_inference_prompt_cost": 0.181824,
+   "upstream_inference_completions_cost": 0.03533
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1951,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 32,
+ "rubric_items": 32
+}

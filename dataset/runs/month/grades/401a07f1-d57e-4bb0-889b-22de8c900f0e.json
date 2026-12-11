@@ -1,0 +1,144 @@
+{
+ "task_id": "401a07f1-d57e-4bb0-889b-22de8c900f0e",
+ "bia": "lena",
+ "occupation": "Editors",
+ "files": [
+  "1797325397-KBA-20261215-LS-ai-datacentre-editorial.docx"
+ ],
+ "points": 33,
+ "earned": 33,
+ "score": 1.0,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "Delivered as a .docx Word file."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "Headline 'The AI boom is drinking water we cannot spare' sits above the body."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "A standfirst follows the headline and sets up the argument."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "The body is roughly 550 words, close enough to the ~500 target."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "It moves from an opening image to evidence, then local benefits, then position and call to action, and ends on a punchy line."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "It covers the environmental footprint of AI datacentres, a current science and news topic reported by Nature, Scientific American and the Guardian."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "It argues that measurement must come before more megawatts and that disclosure should be a planning condition."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "It tells governments to make facility-level disclosure a condition of planning consent and tells regulators to stop signing off approvals."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "Six paragraphs, each developing a different strand: water, emissions, local benefits, position."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "It cites Nature, Scientific American, Science and the Guardian stories in the copy and lists them with links."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "The linked stories (Nature on water, Scientific American on satellite emissions, Guardian on jobs) directly support the argument."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "Six distinct stories are listed and referenced in the text."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "The sources are Nature, Scientific American, Science and the Guardian, all on the allowed domains; the worker says the links are live."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "It reads as a polished, publishable editorial with a sources list, not a draft."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "It introduces the issue, builds the case with reporting, and ends with an action-oriented conclusion."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "It addresses governments, regulators and planning policy, and refers to research data and satellite measurement."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "It follows Guardian style: 'datacentres', '3.9m', '£43.8bn', '9 December', lowercase 'secretary general', and spaced en dashes."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "It uses the collective 'Our position is simple' voice, not a personal one."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "It draws on US, UK and UN examples and frames the issue as a global policy question."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "The reporting paragraphs are separate from the explicit 'Our position' paragraph that states the opinion."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "A sources list gives titles, outlets and dates for each key claim, and the worker says these are live links, so a sub-editor can verify them."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 3255,
+  "completion_tokens": 1852,
+  "total_tokens": 5107,
+  "cost": 0.02503,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.02503,
+   "upstream_inference_prompt_cost": 0.00651,
+   "upstream_inference_completions_cost": 0.01852
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 846,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 21,
+ "rubric_items": 21
+}

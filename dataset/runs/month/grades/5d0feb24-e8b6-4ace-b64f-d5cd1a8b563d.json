@@ -1,0 +1,269 @@
+{
+ "task_id": "5d0feb24-e8b6-4ace-b64f-d5cd1a8b563d",
+ "bia": "lena",
+ "occupation": "News Analysts, Reporters, and Journalists",
+ "files": [
+  "1799227235-KBA-20270106-LS-trappist1-reporter-draft-redline.docx"
+ ],
+ "points": 64,
+ "earned": 43,
+ "score": 0.672,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "The worker says the file was rebuilt on a clean package and opens in Word and converts (3 pages). The rendered text exists."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "11 tracked insertions are reported, and the rendered text has gaps where inserted text sits."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "13 tracked deletions are reported, which fits the removed text in the render."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "17 comments, all anchored, are reported."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "The comments cover many paragraphs (P6/P8/P9, P14/P15, the Sagan quote, the star description, and others)."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "The edits are delivered as tracked changes against the original."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "No paragraph was moved, so the condition does not apply."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "The worker states every science point carries a supporting link, such as eso.org/public/news/eso1706 for the date."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "The links are full https URLs placed in comments beside the claims."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "ESO and NASA domains are cited."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "The star-size correction cites the paper's figures (0.12 R☉, 0.09 solar mass, ~2,566 K), so the arXiv link is likely in that comment. This is not directly visible."
+  },
+  {
+   "i": 11,
+   "met": false,
+   "why": "The discovery date is sourced to ESO, and no NASA TRAPPIST-1 page link is evident next to the claim."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "Sources are given only for science points, not for grammar or style."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "The draft does not claim life was found, and habitability stays hedged (\"might exist\")."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "No planet is called habitable without a qualifier; the draft uses \"habitable zone\" and \"prime candidates\"."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "TRAPPIST-1 and JWST are used in the correct form, as far as the worker's summary shows."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "JWST and the ELT are named in place of \"space-based observatory\" and \"large telescope\", most likely with the names spelled out."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "The draft already defines the habitable zone as where liquid water might exist, and the edit keeps it."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "The missing distance is added as 12.47 pc ≈ 40 ly."
+  },
+  {
+   "i": 19,
+   "met": false,
+   "why": "No sign that the edit states seven Earth-sized rocky planets; the summary only mentions \"three in the zone\"."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "The date is corrected to 22 February 2017."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "The missing JWST method is flagged and an explanation added, including the stellar-contamination caveat."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "Terms in the added method text are likely explained for lay readers. This is weakly evidenced."
+  },
+  {
+   "i": 23,
+   "met": false,
+   "why": "No explicit edit or comment is shown highlighting the novelty of applying the process to an ultracool M dwarf, not a Sun-like star."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "The draft retains and supports text linking the work to future searches around non-Sun-like stars, via JWST and the ELT."
+  },
+  {
+   "i": 25,
+   "met": false,
+   "why": "Only the telescopes are named. There is no comment asking what data, which instruments, what questions, or when."
+  },
+  {
+   "i": 26,
+   "met": false,
+   "why": "No comment asks about other ultracool dwarfs."
+  },
+  {
+   "i": 27,
+   "met": false,
+   "why": "No comment says the search for alien life predates the discovery."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "A comment flags that P6/P8/P9 and P14/P15 repeat each other, identifying the paragraphs."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "The Sagan quote is challenged for needing a 1997 attribution, and the missing sources list is flagged."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "The gaps (unnamed star, no lead researcher, no distance, no method) are flagged with specific details requested."
+  },
+  {
+   "i": 31,
+   "met": false,
+   "why": "The star size and temperature correction is made, but no comment prompts an explanation of how size and temperature affect habitability."
+  },
+  {
+   "i": 32,
+   "met": false,
+   "why": "No comment on a null result suggesting life may be rare rather than proving Earth unique."
+  },
+  {
+   "i": 33,
+   "met": false,
+   "why": "The draft's \"before this discovery\" focus on Sun-like stars is not addressed or sourced."
+  },
+  {
+   "i": 34,
+   "met": true,
+   "why": "The phrase is absent from the draft, and \"at least three\" is corrected to three in the zone (e, f, g)."
+  },
+  {
+   "i": 35,
+   "met": false,
+   "why": "No image or caption suggestion."
+  },
+  {
+   "i": 36,
+   "met": false,
+   "why": "No suggestion of closing with an interview quote."
+  },
+  {
+   "i": 37,
+   "met": false,
+   "why": "No suggestion of interviews with two experts."
+  },
+  {
+   "i": 38,
+   "met": false,
+   "why": "No headline proposal."
+  },
+  {
+   "i": 39,
+   "met": false,
+   "why": "No dek proposal."
+  },
+  {
+   "i": 40,
+   "met": false,
+   "why": "No positive remark is evident in the summary."
+  },
+  {
+   "i": 41,
+   "met": true,
+   "why": "Units are given (pc, ly, K, solar radii, and solar mass)."
+  },
+  {
+   "i": 42,
+   "met": false,
+   "why": "No evidence the arXiv study is labelled a preprint."
+  },
+  {
+   "i": 43,
+   "met": true,
+   "why": "The edits fix science (date, star size, zone count) and reader clarity (names, the Jupiter-size comparison, repetition)."
+  },
+  {
+   "i": 44,
+   "met": true,
+   "why": "The \"ten times smaller\" figure is replaced with the Jupiter-size comparison, and the method is explained plainly."
+  },
+  {
+   "i": 45,
+   "met": true,
+   "why": "The comments are specific and actionable (add the 1997 attribution, a sources list, the lead researcher, and a fix for the repetition)."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 6432,
+  "completion_tokens": 4785,
+  "total_tokens": 11217,
+  "cost": 0.060714,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.060714,
+   "upstream_inference_prompt_cost": 0.012864,
+   "upstream_inference_completions_cost": 0.04785
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2669,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 46,
+ "rubric_items": 46
+}

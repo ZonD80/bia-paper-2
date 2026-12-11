@@ -1,0 +1,106 @@
+{
+ "company": "Kestrel Bay Advisory",
+ "owner": "Robin Hale",
+ "people": [
+  {
+   "id": "nora",
+   "name": "Nora",
+   "surname": "Varga",
+   "gender": "female",
+   "role": "Office & People Manager",
+   "initials": "NV"
+  },
+  {
+   "id": "theo",
+   "name": "Theo",
+   "surname": "Brandt",
+   "gender": "male",
+   "role": "Finance",
+   "initials": "TB"
+  },
+  {
+   "id": "ines",
+   "name": "Ines",
+   "surname": "Rocha",
+   "gender": "female",
+   "role": "Sales lead",
+   "initials": "IR"
+  },
+  {
+   "id": "kofi",
+   "name": "Kofi",
+   "surname": "Mensah",
+   "gender": "male",
+   "role": "Projects",
+   "initials": "KM"
+  },
+  {
+   "id": "lena",
+   "name": "Lena",
+   "surname": "Strand",
+   "gender": "female",
+   "role": "Editor / Comms",
+   "initials": "LS"
+  },
+  {
+   "id": "sam",
+   "name": "Sam",
+   "surname": "Okafor",
+   "gender": "neutral",
+   "role": "Customer Service",
+   "initials": "SO"
+  }
+ ],
+ "runs": [
+  {
+   "id": "month",
+   "staff": [
+    "nora",
+    "theo",
+    "ines",
+    "kofi",
+    "lena",
+    "sam"
+   ],
+   "days": 23,
+   "from": "2026-12-13",
+   "to": "2027-01-13",
+   "messages": 2036,
+   "counts": {
+    "owner": 878,
+    "peer": 838,
+    "reaction": 297,
+    "outsider": 13,
+    "call": 10
+   },
+   "tasks": 56,
+   "meanScore": 0.85,
+   "title": "One simulated month",
+   "what": "5 staff, a new hire on day 16, 23 working days"
+  },
+  {
+   "id": "pilot",
+   "staff": [
+    "nora",
+    "theo",
+    "ines",
+    "sam"
+   ],
+   "days": 5,
+   "from": "2026-12-13",
+   "to": "2026-12-18",
+   "messages": 276,
+   "counts": {
+    "owner": 96,
+    "peer": 133,
+    "reaction": 47,
+    "outsider": 0,
+    "call": 0
+   },
+   "tasks": 1,
+   "meanScore": 0.871,
+   "title": "Pilot",
+   "what": "3 staff, a new hire on day 4, 5 working days"
+  }
+ ]
+}

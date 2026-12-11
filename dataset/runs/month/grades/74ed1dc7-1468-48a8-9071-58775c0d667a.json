@@ -1,0 +1,214 @@
+{
+ "task_id": "74ed1dc7-1468-48a8-9071-58775c0d667a",
+ "bia": "ines",
+ "occupation": "Sales Managers",
+ "files": [
+  "1798017313-KBA-20261223-IR-order-types-proposal.docx"
+ ],
+ "points": 49,
+ "earned": 46,
+ "score": 0.939,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "Delivered as a .docx file."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "The subtitle and summary say the order book should be read by every function without interpretation."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "It states the proposal replaces none of the three existing types and adds four."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "It proposes four new types."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "All four new names are distinct from each other and from Pre-Order, Re-Order and Bulk."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "Each type has a 'Why this type' rationale."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "Each type has a 'What it fixes' entry describing a reporting improvement."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "The existing types are recognised in section 2 and in the table of current types."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "It names the placeholder problem, the correction problem and the Harbor & March case."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "The placeholder problem is mapped to Allocated Pre-Order, and non-US-stock demand to Direct Ship."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "It argues that the parent reduces itself, so no manual cancellation inflates the book."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "Each new type is differentiated from the base types, for example parent versus shippable, outside US stock, and off-price. The Pre-Order Release difference is smaller (it must reference a parent)."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "Section 4 states the revised Forecast Bulk and Re-Order definitions."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "Reasons are given, such as stopping a forecast being read as a commitment and making the supply source answerable."
+  },
+  {
+   "i": 14,
+   "met": false,
+   "why": "It never says whether the type is assigned at PO header or line level."
+  },
+  {
+   "i": 15,
+   "met": false,
+   "why": "It does not address mixed-type POs."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "Entry criteria include receipt within the sell-in deadline, release 30–45 days ahead of ship date, and one parent per account, season and programme."
+  },
+  {
+   "i": 17,
+   "met": false,
+   "why": "It names no ERP field or code to tag the order type; reason codes are for type changes, and the draft status is not a type tag."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "The parent reduced automatically by releases is a concrete mechanism, worked through in section 7."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "It cites manual cancellation errors and wrong-type EDI POs."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "It names an inflated order book and skewed cancellation reporting."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "It says auto-confirmation is the only version that scales, and the rollout goes account by account."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "It includes per-account validation, parent-link checks and auto-confirmation rules."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "A KAM may change the type, write-off needs authorisation, and Sales Ops owns validation."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "Rollout step 4 includes KAM training."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "A four-step rollout with a one-month pilot is given."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "The review queue becoming a manual step is raised and mitigated by auto-confirmation, though not labelled as a risk."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "Types are defined by commitment and business intent rather than operational status."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "It has an executive summary and a decisions-needed section."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "It says leadership gets a trustworthy book without enquiries."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "It covers the KAM's ability to see bought-in versus chased and special opportunities by name."
+  },
+  {
+   "i": 31,
+   "met": true,
+   "why": "Measures include manual parent cancellations per month (target zero), mis-typed orders and corrections, and enquiry counts."
+  },
+  {
+   "i": 32,
+   "met": true,
+   "why": "The type change is logged with who and when, and the original type stays visible in the audit view."
+  },
+  {
+   "i": 33,
+   "met": true,
+   "why": "A KAM correction with a reason code and audit trail is given, and reports then read correctly; updating reports is only implicit."
+  },
+  {
+   "i": 34,
+   "met": true,
+   "why": "A professional, well-structured 10-page document with numbered sections, tables, a worked case and decisions needed."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 10873,
+  "completion_tokens": 2468,
+  "total_tokens": 13341,
+  "cost": 0.046426,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.046426,
+   "upstream_inference_prompt_cost": 0.021746,
+   "upstream_inference_completions_cost": 0.02468
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 963,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 35,
+ "rubric_items": 35
+}

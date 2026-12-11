@@ -1,0 +1,261 @@
+{
+ "task_id": "c44e9b62-7cd8-4f72-8ad9-f8fbddb94083",
+ "bia": "nora",
+ "occupation": "Administrative Services Managers",
+ "files": [
+  "1798190453-KBA-20261225-NV-revised-org-chart.pdf",
+  "1798190453-KBA-20261225-NV-fte-report.xlsx",
+  "1798190453-KBA-20261225-NV-fte-reduction-briefing-note.docx"
+ ],
+ "points": 122,
+ "earned": 110,
+ "score": 0.902,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "why": "The briefing note names the Administrative Support Services Branch and is addressed to the Central Services Division.",
+   "met": true
+  },
+  {
+   "i": 1,
+   "why": "The FTE report subtitle names the Administrative Support Services Branch, Central Services Division.",
+   "met": true
+  },
+  {
+   "i": 2,
+   "why": "The chart subtitle names the Central Services Division and the title names the Branch.",
+   "met": true
+  },
+  {
+   "i": 3,
+   "why": "The note runs about 1,260 words plus two tables, so it cannot fit on one page.",
+   "met": false
+  },
+  {
+   "i": 4,
+   "why": "Principle 7 is named explicitly and treated first in the note.",
+   "met": true
+  },
+  {
+   "i": 5,
+   "why": "The chart shows both reduced boxes (current → revised) and unchanged boxes.",
+   "met": true
+  },
+  {
+   "i": 6,
+   "why": "Regional Support Service Leads go from 10 to 9.",
+   "met": true
+  },
+  {
+   "i": 7,
+   "why": "Regional Executive Assistants go from 10 to 9.",
+   "met": true
+  },
+  {
+   "i": 8,
+   "why": "Administrative Assistants go from 20 to 18.",
+   "met": true
+  },
+  {
+   "i": 9,
+   "why": "Regional Clerk II goes from 10 to 9.",
+   "met": true
+  },
+  {
+   "i": 10,
+   "why": "Regional Clerk I goes from 10 to 9.",
+   "met": true
+  },
+  {
+   "i": 11,
+   "why": "A revised org chart is delivered as a PDF.",
+   "met": true
+  },
+  {
+   "i": 12,
+   "why": "The FTE report is delivered as an .xlsx file.",
+   "met": true
+  },
+  {
+   "i": 13,
+   "why": "The briefing note is delivered as a .docx file.",
+   "met": true
+  },
+  {
+   "i": 14,
+   "why": "The report lists 14 position titles totalling 237, which appears to match the HR report's titles.",
+   "met": true
+  },
+  {
+   "i": 15,
+   "why": "Planned reductions are shown by position title for the next fiscal year. The year label differs from the rubric's 2025-26 wording, but the intent is met.",
+   "met": true
+  },
+  {
+   "i": 16,
+   "why": "There is no percentage-change column and no formula in the report. All figures are hard-coded values.",
+   "met": false
+  },
+  {
+   "i": 17,
+   "why": "The plan cuts 13 FTE, which exceeds the 9.48 FTE (4%) minimum.",
+   "met": true
+  },
+  {
+   "i": 18,
+   "why": "The briefing note is delivered as a .docx file.",
+   "met": true
+  },
+  {
+   "i": 19,
+   "why": "Central Services Data Clerk goes from 10 to 7.",
+   "met": true
+  },
+  {
+   "i": 20,
+   "why": "The note attributes the three Central Services Data Clerk cuts to planned retirements and leaves.",
+   "met": true
+  },
+  {
+   "i": 21,
+   "why": "IT loses 1 Clerk II (5→4) and 2 Data Clerks (3→1).",
+   "met": true
+  },
+  {
+   "i": 22,
+   "why": "The note explains the IT cuts as two positions on leave and one vacant post that will not be filled.",
+   "met": true
+  },
+  {
+   "i": 23,
+   "why": "Policy Facilitator goes from 2 to 1.",
+   "met": true
+  },
+  {
+   "i": 24,
+   "why": "The note attributes the Facilitator reduction to a resignation.",
+   "met": true
+  },
+  {
+   "i": 25,
+   "why": "The note says the departures occur before the end of the current fiscal year and are not replaced.",
+   "met": true
+  },
+  {
+   "i": 26,
+   "why": "The note ties the 10% regional reduction to the office count falling from 10 to 9.",
+   "met": true
+  },
+  {
+   "i": 27,
+   "why": "10% of each regional group gives whole numbers (1, 1, 2, 1, 1) totalling 6, so the handling is consistent with no rounding issue.",
+   "met": true
+  },
+  {
+   "i": 28,
+   "why": "The revised chart follows the reference chart's structure of boxes and supervisor lines, as far as the text shows.",
+   "met": true
+  },
+  {
+   "i": 29,
+   "why": "Reduced boxes are red with (−n) markers, and a legend explains them.",
+   "met": true
+  },
+  {
+   "i": 30,
+   "why": "The parentheses convention was replaced by an explicit 'n FTE' statement in every box, and a legend explains the notation.",
+   "met": true
+  },
+  {
+   "i": 31,
+   "why": "The chart, the FTE report and the briefing note use the same positions and reduction numbers.",
+   "met": true
+  },
+  {
+   "i": 32,
+   "why": "All three deliverables show 237 → 224 at Branch level.",
+   "met": true
+  },
+  {
+   "i": 33,
+   "why": "The note covers background, proposed reductions and alignment with the principles.",
+   "met": true
+  },
+  {
+   "i": 34,
+   "why": "Section 4 explains alignment with all nine principles.",
+   "met": true
+  },
+  {
+   "i": 35,
+   "why": "Sections 2 and 3 give the background and the proposed reductions.",
+   "met": true
+  },
+  {
+   "i": 36,
+   "why": "The note draws on the content of the Budget Planning Principles, for example the Principle 7 wording on hiring and vacancies.",
+   "met": true
+  },
+  {
+   "i": 37,
+   "why": "Principles 1–6, 8 and 9 are each cited by number with an explanation.",
+   "met": true
+  },
+  {
+   "i": 38,
+   "why": "The note compares the current 237 FTE with the planned 224 FTE.",
+   "met": true
+  },
+  {
+   "i": 39,
+   "why": "The note groups reductions by service area with counts: Regional 6, Central 3, IT 3, Policy 1.",
+   "met": true
+  },
+  {
+   "i": 40,
+   "why": "The three deliverables show the same figures with no contradictions.",
+   "met": true
+  },
+  {
+   "i": 41,
+   "why": "The chart keeps the reference layout: manager at top, supervisors, then position boxes.",
+   "met": true
+  },
+  {
+   "i": 42,
+   "why": "The chart's (−n) markers and current → revised figures match the FTE report.",
+   "met": true
+  },
+  {
+   "i": 43,
+   "why": "The note is mostly prose paragraphs, with bullets only in a few places.",
+   "met": false
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 12088,
+  "completion_tokens": 3105,
+  "total_tokens": 15193,
+  "cost": 0.055226,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.055226,
+   "upstream_inference_prompt_cost": 0.024176,
+   "upstream_inference_completions_cost": 0.03105
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1296,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 44,
+ "rubric_items": 44
+}

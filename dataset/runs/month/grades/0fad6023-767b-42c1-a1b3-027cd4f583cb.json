@@ -1,0 +1,263 @@
+{
+ "task_id": "0fad6023-767b-42c1-a1b3-027cd4f583cb",
+ "bia": "kofi",
+ "occupation": "General and Operations Managers",
+ "files": [
+  "1797412667-KBA-20261216-KM-meat-seafood-fsc-pog-template.xlsx",
+  "1797412667-KBA-20261216-KM-brightwater-kickoff-agenda.md",
+  "1797412667-KBA-20261216-IR-brightwater-readiness-questions.pdf",
+  "1797412700-KBA-20261216-KM-brightwater-kickoff-agenda.md",
+  "1797412711-KBA-20261216-KM-brightwater-kickoff-agenda.md"
+ ],
+ "points": 66,
+ "earned": 53,
+ "score": 0.803,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "A single .xlsx workbook was delivered."
+  },
+  {
+   "i": 1,
+   "met": false,
+   "why": "The file is meat-seafood-fsc-pog-template.xlsx once the prefix is stripped. It uses hyphens and lowercase, not the title with spaces, and the worker said so."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "A POG sheet exists and is separate from the Instructions sheet."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "There is a separate Instructions tab."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "There are 48 numbered pan rows in sequence, and the Case picture draws each pan on its own line."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "Each pan row has editable Department, Category, Item, Description and Notes cells."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "Each pan row has an editable width cell in column B."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "'Space planned' (B7) and the TOTAL row show the used space."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "B7 is =SUM(B14:B61), so it is a formula."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "The case length is shown as 24 and the space available as 288 inches."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "Widths, used, available and left are all in inches."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "Space available, planned and left are shown together at the top of the POG tab."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "Everything is driven by live formulas with no macros."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "The worker and the instructions state landscape orientation, one page wide, and a repeated header row."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "The instructions tell users to change column B for a pan and to pick 6 or 8 from the drop-down."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "The instructions explain that columns E to J take the department, item, description and notes text."
+  },
+  {
+   "i": 16,
+   "met": false,
+   "why": "The Instructions tab never clearly defines Used as the sum of widths or Available as 288 inches. Those definitions appear only on the POG tab."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "A 24-foot case and 288 inches are stated in the Instructions and on the POG tab."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "'Space left' is available minus planned."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "The column header reads 'Width (in)'."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "Pan widths and the totals all use inches."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "Pans are discrete bordered table rows, though the borders cannot be verified from the text."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "A drop-down list of 6 or 8 restricts entries to valid positive numbers."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "The Check line turns red and says OVER when the case is overfilled."
+  },
+  {
+   "i": 24,
+   "met": false,
+   "why": "No bordered totals box is evidenced; the totals are a plain block of labelled rows."
+  },
+  {
+   "i": 25,
+   "met": false,
+   "why": "Nothing shows gridlines being turned off for printing."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "The POG tab is set to print landscape."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "The POG tab is set to fit one page wide."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "The totals and all 48 pan rows are on the one POG sheet, so a print of the sheet includes both."
+  },
+  {
+   "i": 29,
+   "met": false,
+   "why": "No blank space is reserved for handwritten notes."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "There are 5 numbered steps for filling in the POG."
+  },
+  {
+   "i": 31,
+   "met": false,
+   "why": "The Instructions tab has no screenshots, shapes or arrows, only text."
+  },
+  {
+   "i": 32,
+   "met": false,
+   "why": "The instructions say only 'Just press Print' and do not explain File > Print or scaling."
+  },
+  {
+   "i": 33,
+   "met": true,
+   "why": "The instructions say the case holds pans 6 or 8 inches wide."
+  },
+  {
+   "i": 34,
+   "met": false,
+   "why": "Only a repeated print header is mentioned; no freeze panes are evidenced."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "'Pans planned' (B9) counts the pans."
+  },
+  {
+   "i": 36,
+   "met": true,
+   "why": "The Case picture has a ruler marking every foot."
+  },
+  {
+   "i": 37,
+   "met": true,
+   "why": "The Case picture draws at 2 inches per character, to scale."
+  },
+  {
+   "i": 38,
+   "met": true,
+   "why": "The Instructions subtitle reads 'full-service case (FSC)'."
+  },
+  {
+   "i": 39,
+   "met": true,
+   "why": "The labels are Space available, Space planned and Space left."
+  },
+  {
+   "i": 40,
+   "met": false,
+   "why": "No sheet protection is evidenced; the instructions only say to type in the yellow cells."
+  },
+  {
+   "i": 41,
+   "met": false,
+   "why": "No print header or footer with the title is evidenced."
+  },
+  {
+   "i": 42,
+   "met": false,
+   "why": "No print header or footer with the date is evidenced."
+  },
+  {
+   "i": 43,
+   "met": true,
+   "why": "The layout is clear, with colour-coded yellow input and grey calculated cells, example rows and a check line. The character-based picture is a weaker spot."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 91737,
+  "completion_tokens": 3314,
+  "total_tokens": 95051,
+  "cost": 0.216614,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.216614,
+   "upstream_inference_prompt_cost": 0.183474,
+   "upstream_inference_completions_cost": 0.03314
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1528,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 44,
+ "rubric_items": 44
+}

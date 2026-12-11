@@ -1,0 +1,234 @@
+{
+ "task_id": "ab81b076-e5d8-473a-9bdb-7ea7c38f6ebc",
+ "bia": "ines",
+ "occupation": "Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",
+ "files": [
+  "1798536168-KBA-20261229-IR-parts-check-in-procedure.pdf"
+ ],
+ "points": 52,
+ "earned": 45,
+ "score": 0.865,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "Delivered as a PDF."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "The PDF is 3 pages."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "The stock vs critical table has a stock column, and the steps give stock-specific counting."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "Critical orders have their own column and handling."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "There are ten numbered steps from before the truck to closing the loop, plus five checkpoints."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "Step 2 is truck arrival and unloading, after pre-arrival staging in step 1."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "Step 3 says to match the bill of lading to the order, and step 6 uses the packing list."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Step 6 counts by line against the packing list, and the wrong-part row checks the label part number against the packing list."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "Step 7 inspects the parts and the cartons."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "Exceptions are photographed, logged and noted on the bill of lading at the dock."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "The damage row says to have the driver sign the note if possible, and the bill of lading row says to have the driver sign both copies."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "Step 8, the visual figure and the discrepancy log fields cover how to document damage."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "Shortages are logged on the discrepancy log and the bill of lading."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "The document says to post only the quantity that arrived and not to close the order short. This is implicit rather than an explicit 'do not receive absent items'."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "Wrong parts are logged and held pending a request to the PDC. Overages are not specifically addressed."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "The PDC section says to send photographs with the claim."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "The PDC list includes order, invoice and bill of lading references, part number, quantity, the problem and photos."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "Critical orders are checked in first, counted twice, and the customer-facing owner is notified."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "Damaged cartons are held in the discrepancy area and marked DO NOT STOCK."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "The document says to keep the packaging."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "The dealer copy and the corrected copy are filed with the log."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "Step 4 says to sign only for the quantity verified, and never to sign a clean receipt for an unchecked load."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "The five-checkpoint strip and the step table work as a concise checklist."
+  },
+  {
+   "i": 23,
+   "met": false,
+   "why": "There is no advice to mark verified cartons to prevent double-handling."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "Critical orders require a second person to verify the count."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "Step 1 says to stage the receiving area and clear a lane, and step 5 says to unload to the receiving area."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "The title 'Parts Order Check-In Procedure' is a close equivalent."
+  },
+  {
+   "i": 27,
+   "met": false,
+   "why": "There is no instruction to monitor each box as it is unloaded."
+  },
+  {
+   "i": 28,
+   "met": false,
+   "why": "Condition checking happens in a later inspection step, not per box during unloading."
+  },
+  {
+   "i": 29,
+   "met": false,
+   "why": "There is no advice to open boxes with packing slips first."
+  },
+  {
+   "i": 30,
+   "met": false,
+   "why": "Glass boxes are not mentioned."
+  },
+  {
+   "i": 31,
+   "met": false,
+   "why": "Sheet metal is not mentioned."
+  },
+  {
+   "i": 32,
+   "met": true,
+   "why": "The figure shows a yellow tag and tape on the damaged corner."
+  },
+  {
+   "i": 33,
+   "met": true,
+   "why": "The document covers marking the carton 'DAMAGED — DO NOT STOCK', with tag and tape."
+  },
+  {
+   "i": 34,
+   "met": true,
+   "why": "The document covers a carton count mismatch and says to sign only for the quantity verified."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "Step 9 says to confirm in the system."
+  },
+  {
+   "i": 36,
+   "met": false,
+   "why": "The target is 'same working day', not about two hours."
+  },
+  {
+   "i": 37,
+   "met": true,
+   "why": "The target for critical orders is 'immediately on arrival', with the owner told the same day."
+  },
+  {
+   "i": 38,
+   "met": true,
+   "why": "The layout is professional, with tables, a figure, photos and credits, and fits in 3 pages."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 8370,
+  "completion_tokens": 2629,
+  "total_tokens": 10999,
+  "cost": 0.04303,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.04303,
+   "upstream_inference_prompt_cost": 0.01674,
+   "upstream_inference_completions_cost": 0.02629
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1043,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 39,
+ "rubric_items": 39
+}

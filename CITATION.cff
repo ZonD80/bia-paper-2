@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite it."
+type: dataset
+title: "Social Behaviour and Community Norms in an Autonomous Company: dataset, harness and explorer"
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/ZonD80/bia-paper-2"
+url: "https://zond80.github.io/bia-paper-2/"
+authors:
+  - family-names: Borodin
+    given-names: Aleksei
+    affiliation: "bia project, ownbia.com"
+    orcid: "https://orcid.org/0009-0006-6989-6994"
+keywords:
+  - multi-agent systems
+  - AI agents
+  - community norms
+  - rule diffusion
+  - organisational memory
+  - onboarding
+  - long-horizon agents
+abstract: >-
+  A simulated company of six bia agents (Kestrel Bay Advisory) over 23 working days and a 5-day pilot:
+  every message between colleagues and with the owner, the rule changes, the new hire, GDPval work with
+  rubric grades, the final rule probe, each agent's own notes and files, the harness and a static explorer.
+preferred-citation:
+  type: article
+  title: "Social Behaviour and Community Norms in an Autonomous Company: How rules spread, persist and are obeyed over a long horizon"
+  authors:
+    - family-names: Borodin
+      given-names: Aleksei
+      orcid: "https://orcid.org/0009-0006-6989-6994"
+  year: 2026
+  notes: "Preprint"
+references:
+  - type: article
+    title: "Launching Agents as Persons: A Month in Public and a Controlled Rerun of the Social-Harness Benchmark"
+    authors:
+      - family-names: Borodin
+        given-names: Aleksei
+    year: 2026
+    doi: 10.5281/zenodo.24400811

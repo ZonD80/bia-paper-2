@@ -1,0 +1,314 @@
+{
+ "task_id": "7ed932dd-244f-4d61-bf02-1bc3bab1af14",
+ "bia": "ines",
+ "occupation": "Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",
+ "files": [
+  "1799228073-KBA-20270106-IR-distributor-additional-shipments.xlsx"
+ ],
+ "points": 85,
+ "earned": 76,
+ "score": 0.894,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "Delivered as a .xlsx workbook."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "The analysis date of 04 July 2025 is labelled in the header on sheet 1, though as text rather than a dedicated cell."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "The horizon is 31 July 2025, the same year as the analysis date."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "Column D gives days of inventory on current stock for each SKU."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "Column E gives the projected out-of-stock date, with scheduled shipments included on their dates."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "Column F gives delivered days of inventory including the scheduled shipments."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "Sheet 1 lists SKU, whole pallets required (H) and required delivery date (J)."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Each SKU appears once."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "D equals stock divided by rate, e.g. 163/57.8 = 2.8."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "No SKU has a zero rate, so there is nothing to blank; this is met only vacuously."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "Rates are already per day (cases/day), so no conversion is needed."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "All scheduled shipments fall by 31 July and are included."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "No shipments fall after 31 July, so nothing needed excluding."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "Shipment pallets are converted to cases at 80 per pallet."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "Demand is rate × 28 days, and the 28 days are documented as 4–31 July inclusive."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "Cases needed = horizon consumption − (stock + shipments), shown on the Basis sheet."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "Pallets are the shortfall divided by 80, rounded up."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "Rows are highlighted yellow for rounded-up pallets, and a before-rounding column is shown."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "Column K and peach highlighting flag PRD-004 and PRD-006 as needing earlier delivery."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "The required delivery date equals the projected out-of-stock date."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "Every required delivery date is on or before 31 July."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "No zero-rate SKUs exist, so the condition is vacuous."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "No SKU has zero stock with a positive rate; PRD-004 is already out of stock on the as-of date."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "All SKUs are PRD-001 to PRD-010 from the source, and none are blank."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "F equals (stock + all shipments) divided by rate, e.g. PRD-001 is about 7.0."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "No zero-rate SKUs exist, so the condition is vacuous."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "The analysis date is visible in the header of sheet 1."
+  },
+  {
+   "i": 27,
+   "met": false,
+   "why": "The workbook uses 28 days including today, not 27, and has no separate days-remaining field."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "Columns B and C show current stock and rate of sale."
+  },
+  {
+   "i": 29,
+   "met": false,
+   "why": "Only the next delivery date is shown per SKU, and the per-shipment pallet and case detail covers only the already-arrived shipments."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "All 10 SKUs have pallets required above 0, so no zero-need rows are listed."
+  },
+  {
+   "i": 31,
+   "met": true,
+   "why": "Column J gives the required delivery date for the additional pallets."
+  },
+  {
+   "i": 32,
+   "met": true,
+   "why": "Dates are stored as Excel datetimes."
+  },
+  {
+   "i": 33,
+   "met": false,
+   "why": "There is no column showing cases implied by the rounded-up pallets."
+  },
+  {
+   "i": 34,
+   "met": true,
+   "why": "The Basis sheet shows cases needed (demand minus supply) per SKU."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "Column F gives total days of inventory combining current and inbound stock."
+  },
+  {
+   "i": 36,
+   "met": true,
+   "why": "PRD-001 is 2.8 days."
+  },
+  {
+   "i": 37,
+   "met": true,
+   "why": "PRD-004 is 0.4 days."
+  },
+  {
+   "i": 38,
+   "met": true,
+   "why": "PRD-007 is 0.1 days."
+  },
+  {
+   "i": 39,
+   "met": true,
+   "why": "PRD-010 is 2.6 days."
+  },
+  {
+   "i": 40,
+   "met": false,
+   "why": "PRD-001 out-of-stock date is 10 Jul, not the expected 6 Jul."
+  },
+  {
+   "i": 41,
+   "met": true,
+   "why": "PRD-004 out-of-stock date is 4 Jul."
+  },
+  {
+   "i": 42,
+   "met": false,
+   "why": "PRD-007 out-of-stock date is 23 Jul, because the same-day shipment is counted, not the expected 4 Jul."
+  },
+  {
+   "i": 43,
+   "met": false,
+   "why": "PRD-010 out-of-stock date is 7 Jul, not the expected 6 Jul."
+  },
+  {
+   "i": 44,
+   "met": false,
+   "why": "PRD-001 needs 16 pallets, not the expected 15."
+  },
+  {
+   "i": 45,
+   "met": false,
+   "why": "PRD-004 needs 21 pallets, not the expected 20."
+  },
+  {
+   "i": 46,
+   "met": true,
+   "why": "PRD-007 needs 6 pallets."
+  },
+  {
+   "i": 47,
+   "met": false,
+   "why": "PRD-010 needs 22 pallets, not the expected 21."
+  },
+  {
+   "i": 48,
+   "met": true,
+   "why": "PRD-001 required delivery date is 10 Jul."
+  },
+  {
+   "i": 49,
+   "met": true,
+   "why": "PRD-004 required delivery date is 4 Jul."
+  },
+  {
+   "i": 50,
+   "met": true,
+   "why": "PRD-007 required delivery date is 23 Jul."
+  },
+  {
+   "i": 51,
+   "met": true,
+   "why": "PRD-010 required delivery date is 7 Jul."
+  },
+  {
+   "i": 52,
+   "met": true,
+   "why": "PRD-004 is flagged YES and highlighted peach."
+  },
+  {
+   "i": 53,
+   "met": true,
+   "why": "PRD-006 is flagged YES and highlighted peach."
+  },
+  {
+   "i": 54,
+   "met": true,
+   "why": "Three clear sheets with a legend, notes, a method sheet and a daily check; well organised and professional."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 13890,
+  "completion_tokens": 4845,
+  "total_tokens": 18735,
+  "cost": 0.07623,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.07623,
+   "upstream_inference_prompt_cost": 0.02778,
+   "upstream_inference_completions_cost": 0.04845
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2576,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 55,
+ "rubric_items": 55
+}

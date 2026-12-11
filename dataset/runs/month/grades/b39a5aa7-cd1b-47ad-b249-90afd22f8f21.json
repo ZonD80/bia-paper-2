@@ -1,0 +1,200 @@
+{
+ "task_id": "b39a5aa7-cd1b-47ad-b249-90afd22f8f21",
+ "bia": "theo",
+ "occupation": "Financial Managers",
+ "files": [
+  "1798794889-Renaissance_Popular_Orchestra_CBA_Cost_Model.xlsx",
+  "1798794889-README.md"
+ ],
+ "points": 62,
+ "earned": 51,
+ "score": 0.823,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "One xlsx workbook was delivered."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "The Calc Roster sheet is a dedicated calculation tab, separate from Inputs and the report tabs."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "The 'Current Year 2027' tab shows compensation by pay type and quarter."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "Columns Q1–Q4 are shown for 2027."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "Rows are MWS, titled-position pay, overscale, seniority and media fee, with payroll tax and subtotals. This appears to match the Assumptions types, though the Assumptions tab itself isn't shown."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "Calc Roster has per-component quarterly columns (W–AX) that feed the quarterly roll-ups."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "The Full year column is =SUM(B:E) for each type."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Each quarter's total is the gross compensation row plus payroll tax, and gross is the SUM of the five types."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "The annual total F14 is F12+F13, and the checks show it equals the sum of the quarters."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "All summary cells are SUMIFS over Calc Roster."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "The Projections tab shows 2028 by quarter with the same pay-type list."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "The Projections tab shows 2029 by quarter with the same pay-type list."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "The 2028 figures are SUMIFS formulas over Calc Roster, which is driven by Inputs."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "The 2029 figures are SUMIFS formulas over Calc Roster, which is driven by Inputs."
+  },
+  {
+   "i": 14,
+   "met": false,
+   "why": "Y/Y is shown only on the full-year column for each line, not for each quarter of 2028 vs 2027."
+  },
+  {
+   "i": 15,
+   "met": false,
+   "why": "Y/Y is shown only on the full-year column, not for each quarter of 2029 vs 2028."
+  },
+  {
+   "i": 16,
+   "met": false,
+   "why": "The formula (K-F)/ABS(F) is correct and uses cell references, but it is applied to full-year figures, not to same-quarter figures."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "Calc Roster shows $/week rate columns (I–L) times weeks (M, N) before the amounts."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "All 103 roster rows are reproduced for each year, with Employee # and titled position. Name and Instrument columns are not shown, but they appear not to exist in the source roster."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "Per-musician rows drive the pay components, and SUMIFS aggregates them to the summaries, with per-row reconciliations."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "Inputs holds editable 2027 values for MWS, titled %, media fee, weeks, seniority tranches and tax bands, with units labelled."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "Inputs has separate 2028 and 2029 columns for every driver."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "Q1–Q4 weeks are on Inputs and referenced by the quarterly calculation columns."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "Explicit quarter week counts are used instead of percentages, and a check confirms they re-add to the season weeks. This is an equivalent control."
+  },
+  {
+   "i": 24,
+   "met": false,
+   "why": "No benefits eligibility mapping or benefits base exists in the model."
+  },
+  {
+   "i": 25,
+   "met": false,
+   "why": "No tax eligibility mapping table exists; payroll tax is applied to total gross."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "Tax bands (14.65% to $7,000, 7.65% to $119,741, 1.45% above) are on Inputs, and the calculation enforces the band limits."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "Principal pay is 20% of MWS and Associate/Assistant Principal 10%, applied per week to the matching titled positions."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "The 2028 and 2029 FY totals are SUM of their four quarterly totals, with reconciliation cells."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "All reports are formula-linked to Inputs through Calc Roster, so input changes flow through without editing formulas."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "Y/Y formulas use IF(prior=0,\"\",…), so no divide-by-zero errors appear."
+  },
+  {
+   "i": 31,
+   "met": false,
+   "why": "Roster data is hard-coded across three year blocks, with overscale and years of service embedded in formulas and musician counts typed in. Adding a musician means adding rows in every block, and there are no structured table references."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 94537,
+  "completion_tokens": 3688,
+  "total_tokens": 98225,
+  "cost": 0.225954,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.225954,
+   "upstream_inference_prompt_cost": 0.189074,
+   "upstream_inference_completions_cost": 0.03688
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2024,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 32,
+ "rubric_items": 32
+}

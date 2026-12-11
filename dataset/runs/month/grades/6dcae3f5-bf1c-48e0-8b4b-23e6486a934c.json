@@ -1,0 +1,255 @@
+{
+ "task_id": "6dcae3f5-bf1c-48e0-8b4b-23e6486a934c",
+ "bia": "nora",
+ "occupation": "First-Line Supervisors of Office and Administrative Support Workers",
+ "files": [
+  "1798536429-Chief Key Indicator 5-Year.xlsx",
+  "1798536429-KBA-20261229-NV-key-indicator-email-to-pd.docx"
+ ],
+ "points": 67,
+ "earned": 57,
+ "score": 0.851,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "An .xlsx workbook is delivered as the primary analytical file."
+  },
+  {
+   "i": 1,
+   "met": false,
+   "why": "The name is 'Chief Key Indicator 5-Year.xlsx', which does not equal 'Chief Key Indicators 5 Year.xlsx' (singular 'Indicator' and a hyphen). It does match the task's own wording."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "The PGY-5 Intervals sheet has all 14 key indicators for John, Michael and Sarah across 2021–2025."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "Total Key Indicators are included for every year."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "Total Case Numbers are included for every year."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "The graduating residents are John, Michael and Sarah, matching the source."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "The year is used consistently as PGY1–PGY5, and the source-label anomaly for Sarah in 2023 is flagged and noted."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Benchmark means come from the three graduates only, for each PGY and each metric."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "Benchmark standard deviations come from the three graduates only, for each PGY and each metric."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "Sample SD (n=3) is used throughout and documented in the Read Me."
+  },
+  {
+   "i": 10,
+   "met": false,
+   "why": "Thresholds appear as static values; no formulas are evident in the workbook."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "There are no blanks or NAs in the data; zeros are used as given."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "The Benchmarks sheet has a labeled average block for PGY 1–5 across all metrics."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "The Benchmarks sheet has a labeled standard-deviation block."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "The Benchmarks sheet has a labeled mean − 2 SD threshold block."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "Parotidectomy minimum is 15."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "Neck Dissection minimum is 27."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "Oral Cavity Resection minimum is 10."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "Thyroid/Parathyroidectomy minimum is 22."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "Tympanoplasty minimum is 17."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "Mastoidectomy minimum is 15."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "Stapendectomy/Ossiculoplasty minimum is 10."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "Rhinoplasty minimum is 8."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "Mandible/Midface Fractures minimum is 12."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "Flaps/Graft minimum is 20."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "Airway minimum is 20."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "Congenital Neck Mass minimum is 7."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "Ethmoidectomy minimum is 40."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "Bronchoscopy minimum is 22."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "The Requirement Met sheet gives the first PGY at which the cumulative count reaches the minimum; spot-checks against the intervals are correct."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "All current PGY-1 to PGY-4 residents are compared against the matching PGY benchmarks."
+  },
+  {
+   "i": 31,
+   "met": false,
+   "why": "The rule is strictly below mean − 2 SD, not ≤. Michelle is also flagged on only 2 metrics where the reference flags 6, so the flagging does not match the expected application."
+  },
+  {
+   "i": 32,
+   "met": true,
+   "why": "Flagging covers all 14 key indicators plus Total Key Indicators and Total Case Numbers."
+  },
+  {
+   "i": 33,
+   "met": true,
+   "why": "The 'Flagged at 2 SD' sheet carries each flagged resident's full row."
+  },
+  {
+   "i": 34,
+   "met": true,
+   "why": "Sean (PGY-4) is flagged for Thyroid/Parathyroidectomy."
+  },
+  {
+   "i": 35,
+   "met": false,
+   "why": "Michelle is flagged only for Thyroid/Parathyroidectomy and Bronchoscopy. Flaps/Graft, Airway, Total Key Indicators and Total Case Numbers are missing."
+  },
+  {
+   "i": 36,
+   "met": true,
+   "why": "The .docx email is addressed to Dr. Smith and says the analysis is complete."
+  },
+  {
+   "i": 37,
+   "met": false,
+   "why": "The email cites 'Chief Key Indicator 5-Year.xlsx', not 'Chief Key Indicators 5 Year.xlsx'."
+  },
+  {
+   "i": 38,
+   "met": true,
+   "why": "The email summarizes the findings: three flagged residents, their indicators, and values against thresholds."
+  },
+  {
+   "i": 39,
+   "met": true,
+   "why": "There are no negative counts or impossible values in the compiled data or in the benchmark means and SDs; only the derived thresholds go negative."
+  },
+  {
+   "i": 40,
+   "met": true,
+   "why": "The same SD method and threshold formula are applied uniformly across all PGYs and metrics."
+  },
+  {
+   "i": 41,
+   "met": true,
+   "why": "Sheets, blocks and columns are clearly labeled, with a Read Me and legend."
+  },
+  {
+   "i": 42,
+   "met": true,
+   "why": "The workbook is well organized with a documentation sheet, red flag formatting and a professional email draft."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 28021,
+  "completion_tokens": 4226,
+  "total_tokens": 32247,
+  "cost": 0.098302,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.098302,
+   "upstream_inference_prompt_cost": 0.056042,
+   "upstream_inference_completions_cost": 0.04226
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2311,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 43,
+ "rubric_items": 43
+}

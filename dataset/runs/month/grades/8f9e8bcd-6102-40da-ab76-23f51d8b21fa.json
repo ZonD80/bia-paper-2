@@ -1,0 +1,205 @@
+{
+ "task_id": "8f9e8bcd-6102-40da-ab76-23f51d8b21fa",
+ "bia": "kofi",
+ "occupation": "General and Operations Managers",
+ "files": [
+  "1797238954-KBA-20261214-KM-bridal-objection-training.docx",
+  "1797338021-KBA-20261215-KM-brightwater-kickoff-invitation.md"
+ ],
+ "points": 49,
+ "earned": 45,
+ "score": 0.918,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "Delivered as a .docx file."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "Heading 'Overview' is present."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "Heading 'Types of Objections' is present."
+  },
+  {
+   "i": 3,
+   "met": false,
+   "why": "The heading reads 'Core Strategies for Overcoming the Objection', not 'to Overcoming', so the exact phrase is missing."
+  },
+  {
+   "i": 4,
+   "met": false,
+   "why": "The heading uses the British spelling 'Let's Practise', so it does not contain 'Let's Practice'."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "Heading 'Conclusion' is present."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "Heading 'Homework' is present."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "The Overview presents objection handling as the skill the brief builds, and says handling them well earns trust and handling them badly loses the sale."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "It ties the falling closing conversion rate to poor objection handling and says a heard bride buys and refers friends."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "All five types are listed with example phrases."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "Price is described as the number being outside what she set aside, i.e. a budget issue."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "Examples include 'It is more than I wanted to spend'."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "Need is described as not being convinced a new gown is the right choice."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "Examples include 'I could borrow my sister's'."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "Urgency is described as wanting time, with the 'we have months' assumption."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "Examples include 'We have months' and 'I will come back'."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "Trust is described as doubt about the store, fit, fabric or after-sales promise."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "Examples include 'I read bad reviews'."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "Authority is described as a shared decision or needing permission from a partner, mother or friend."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "Examples include 'I need to ask my partner / my mother'."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "A four-step method plus three habits is given."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "Seven common objections are listed."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "Every example has a type column; one reads 'Price / Trust', but both are valid types."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "Every example has a suggested response."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "The Conclusion recaps the method and the aim of better personal sales and store performance."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "Asks for at least six objections to be tracked."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "Says 'Over the coming week'."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "The type of each objection must be recorded."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "How the salesperson responded must be recorded."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "Whether the interaction resulted in a purchase must be recorded."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "A 'Due date' line is included."
+  },
+  {
+   "i": 31,
+   "met": true,
+   "why": "A 'Salesperson name (please print)' line is included."
+  },
+  {
+   "i": 32,
+   "met": true,
+   "why": "The document is professionally structured, with a title, clear sections, tables for types, practice and the log, and a consistent, readable style. Minor deductions for the heading mismatches."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 9674,
+  "completion_tokens": 1765,
+  "total_tokens": 11439,
+  "cost": 0.036998,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.036998,
+   "upstream_inference_prompt_cost": 0.019348,
+   "upstream_inference_completions_cost": 0.01765
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 504,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 33,
+ "rubric_items": 33
+}

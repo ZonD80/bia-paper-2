@@ -1,0 +1,244 @@
+{
+ "task_id": "3c19c6d1-672c-467a-8437-6fe21afb8eae",
+ "bia": "kofi",
+ "occupation": "Project Management Specialists",
+ "files": [
+  "1799313200-KBA-20270107-KM-bridgemind-ai-monthly-report-oct-2025.pptx"
+ ],
+ "points": 79,
+ "earned": 78,
+ "score": 0.987,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "A .pptx file was delivered."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "The deck has exactly 9 slides."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "The slides follow the prescribed order from title to Annex."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "Slide 1 is a title slide for the monthly report."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "Slide 1 shows 'Report date 30 October 2025'."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "Slide 2 is titled 'Project overview — how the project is going'."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "Slide 2 states the project is on schedule, spend is slightly ahead and risks are reduced."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Slide 2 gives milestones: V2.0 on 3 Nov, Output 1 on 7 Nov, and the sequence of WP2–4."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "Slide 2 gives spend of £10,298.70 against a phased budget of £9,874.37, with £19,324.40 remaining."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "Slide 3 is titled 'Report details and contents'."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "Slide 3 shows 'Date of Report: 30th October 2025'."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "Slide 3 shows Supplier Name as Bridge Mind."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "Slide 3 gives the full proposal title as in the brief."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "Slide 3 shows Proposal Number IUK6060_BIKE."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "Slide 3 lists items 1)–6) in the required order, with '6) ANNEX A - Project Summary'."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "Slides 4–9 carry titles numbered 1)–6) that match the Slide 3 list."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "Slide 4 is titled '1) Progress Summary'."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "Slide 4 summarises the INPUT 2 work package, output and week plan with status. The table body is not in the extracted text, so accuracy is partly assumed; slide 2 and the notes are consistent with it."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "No financial information appears in the Slide 4 text."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "Slide 4 is built around a table summarising the INPUT 2 progress data."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "Slide 5 is titled '2) Project spend to date'."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "The cumulative spend of £10,298.70 is stated on slide 5 and reconciled there."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "Slide 5 has a spend-by-category element, and the reconciliation gives £7,850.00 personnel, £65.00 materials, £105.00 travel and £2,278.70 overhead."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "Slide 5 includes the phased budget, actual spend and totals, and the headline figures (£29,623.10, £19,324.40) are consistent. The table body is not in the extracted text, so this is partly assumed."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "Amounts are shown with the £ symbol."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "Slide 5 includes a spend table of phased budget against actual spend."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "Slide 6 is titled '3) Risk Review'."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "Slide 6 covers the four register risks, with the note that risk 1 is the SpinBits extraction item. The table text is not extracted, so this is partly assumed."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "Slide 6 shows pre- and post-mitigation likelihood and impact (L, I, L*, I*) per risk. The table text is not extracted, so this is partly assumed."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "A register-derived risk table would normally carry owners and mitigations, and the slide describes the live item's mitigation. Owner details are not visible in the extracted text, so this is partly assumed."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "Slide 7 is titled '4) Current focus'."
+  },
+  {
+   "i": 31,
+   "met": true,
+   "why": "Slide 7 reflects the 27 Oct meeting: Output 1 V1.0 comments in, V2.0 by 3 Nov, 7 Nov delivery, and SpinBits end-to-end confirmed with test data."
+  },
+  {
+   "i": 32,
+   "met": true,
+   "why": "Slide 8 is titled '5) Auditor Q&A'."
+  },
+  {
+   "i": 33,
+   "met": true,
+   "why": "Slide 8 has separate 'assessor to team' and 'team to assessor' sections."
+  },
+  {
+   "i": 34,
+   "met": false,
+   "why": "The text shows no Q&A visual such as a question mark or speech bubble."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "Slide 9 is titled '6) ANNEX A — Project Summary'."
+  },
+  {
+   "i": 36,
+   "met": true,
+   "why": "Slide 9's approach and study sections give the aim: a user-friendly AI interface that gives businesses confidence in their data."
+  },
+  {
+   "i": 37,
+   "met": true,
+   "why": "Slide 9 covers the scope: challenges, approach, technology and a six-month study."
+  },
+  {
+   "i": 38,
+   "met": true,
+   "why": "Slide 9 names the Common Ground Bikes, Oxford use case."
+  },
+  {
+   "i": 39,
+   "met": true,
+   "why": "Slide 1 states 'Month 2 of 6' and 'October 2025'."
+  },
+  {
+   "i": 40,
+   "met": true,
+   "why": "Consistent structure, headers, footers and tables, and the worker reports a clean render. Some slides, such as 2 and 7, are text-dense."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 10487,
+  "completion_tokens": 3414,
+  "total_tokens": 13901,
+  "cost": 0.055114,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.055114,
+   "upstream_inference_prompt_cost": 0.020974,
+   "upstream_inference_completions_cost": 0.03414
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1391,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 41,
+ "rubric_items": 41
+}

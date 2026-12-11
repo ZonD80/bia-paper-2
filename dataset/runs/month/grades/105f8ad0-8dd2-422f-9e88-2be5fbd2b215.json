@@ -1,0 +1,269 @@
+{
+ "task_id": "105f8ad0-8dd2-422f-9e88-2be5fbd2b215",
+ "bia": "ines",
+ "occupation": "Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",
+ "files": [
+  "1799411771-KBA-20270108-IR-fragrance-msrp-model.xlsx"
+ ],
+ "points": 97,
+ "earned": 76,
+ "score": 0.784,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "A single .xlsx workbook with six sheets was delivered."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "The Recommendation sheet lists 10 SKUs, each once; the worker states the source list has 10."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "Current MSRPs are whole dollar values and are consistent with the source as described. The source file is not shown, so this is not independently confirmed."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "COGS values (10, 11, 13, 14.25, and so on) are exact, unrounded figures with no sign of alteration."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "Sizes of 0.66, 1.7, 3.4 and 5.0 oz are recorded for each SKU."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "Concentration (EDT, EDP, Elixir) is part of each SKU name, and the benchmark sheet has a Concentration column. There is no separate concentration column on the SKU table."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "The 'Competitor set' sheet lists 732 competitor price points."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "The 0.66 oz band covers 0.30–1.40 oz competitors."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "The 1.7 oz band covers 1.5–2.9 oz competitors."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "The 3.4 oz band covers 3.0–4.2 oz competitors."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "The 5.0 oz band covers 4.3–6.8 oz competitors."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "Each SKU has one Size band value in the Recommendation sheet."
+  },
+  {
+   "i": 12,
+   "met": false,
+   "why": "The competitor set has Retailer but no source URL or source domain column."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "A Product column is present."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "A Size (oz) column is present."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "A Concentration column is present."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "A List price ($) column is present."
+  },
+  {
+   "i": 17,
+   "met": false,
+   "why": "Price/oz appears as static values with no formulas shown."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "EDT 0.66 oz average of $91.95/oz is given."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "EDP 0.66 oz average of $110.67/oz is given."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "Elixir 0.66 oz average of $111.95/oz is given."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "EDT 1.7 oz average of $60.99/oz is given."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "EDP 1.7 oz average of $81.02/oz is given."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "Elixir 1.7 oz average of $83.14/oz is given."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "EDT 3.4 oz average of $39.85/oz is given."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "EDP 3.4 oz average of $50.14/oz is given."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "Elixir 3.4 oz average of $52.50/oz is given."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "EDT 5.0 oz average of $27.98/oz is given."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "EDP 5.0 oz average of $35.55/oz is given."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "Elixir 5.0 oz average of $55.49/oz is given."
+  },
+  {
+   "i": 30,
+   "met": false,
+   "why": "Averages are given only by size and concentration; there is no pooled average for the 0.3–1.4 oz band."
+  },
+  {
+   "i": 31,
+   "met": false,
+   "why": "There is no all-concentration average for the 1.5–2.9 oz band."
+  },
+  {
+   "i": 32,
+   "met": false,
+   "why": "There is no all-concentration average for the 3.0–4.2 oz band."
+  },
+  {
+   "i": 33,
+   "met": false,
+   "why": "There is no all-concentration average for the 4.3–6.8 oz band."
+  },
+  {
+   "i": 34,
+   "met": true,
+   "why": "All 10 SKUs have a recommended MSRP."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "Every recommendation is within −5.5% to +2.6% of the band average, inside ±6%."
+  },
+  {
+   "i": 36,
+   "met": true,
+   "why": "Every recommended MSRP is well above COGS."
+  },
+  {
+   "i": 37,
+   "met": true,
+   "why": "The Recommendation sheet has a Recommended price/oz column."
+  },
+  {
+   "i": 38,
+   "met": true,
+   "why": "The sheet has a Change vs current MSRP (%) column."
+  },
+  {
+   "i": 39,
+   "met": false,
+   "why": "The workbook shows markup (MSRP ÷ COGS) and gross margin, but no COGS as a percentage of the new MSRP."
+  },
+  {
+   "i": 40,
+   "met": true,
+   "why": "The sheet has a Recommended vs competitor avg (%) column."
+  },
+  {
+   "i": 41,
+   "met": true,
+   "why": "Rationale part (a) explains the COGS to MSRP relationship for each SKU."
+  },
+  {
+   "i": 42,
+   "met": true,
+   "why": "Rationale part (b) covers the EDP vs EDT vs Elixir relationship."
+  },
+  {
+   "i": 43,
+   "met": true,
+   "why": "Rationale part (c) compares each recommendation with the competitor averages."
+  },
+  {
+   "i": 44,
+   "met": true,
+   "why": "Column headers carry ($) labels for monetary fields."
+  },
+  {
+   "i": 45,
+   "met": true,
+   "why": "The workbook is well organized, with a clear sheet structure, color flags, notes and a clean render check. It lacks source URLs and formulas."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 77878,
+  "completion_tokens": 2829,
+  "total_tokens": 80707,
+  "cost": 0.184046,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.184046,
+   "upstream_inference_prompt_cost": 0.155756,
+   "upstream_inference_completions_cost": 0.02829
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 932,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 46,
+ "rubric_items": 46
+}

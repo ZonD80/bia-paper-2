@@ -1,0 +1,280 @@
+{
+ "task_id": "788d2bc6-82df-4dc7-8467-a0f31405dc14",
+ "bia": "ines",
+ "occupation": "Sales Managers",
+ "files": [
+  "1797844347-KBA-20261221-IR-agence-marquetia-amazon-tiktok-deck.pdf",
+  "1797846157-KBA-20261221-IR-agence-marquetia-amazon-tiktok-deck.pdf"
+ ],
+ "points": 85,
+ "earned": 81,
+ "score": 0.953,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "The deliverable is a PDF file."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "The deck has 18 slides."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "The cover calls the agency a full-service growth partner for brands scaling on Amazon and TikTok, naming both platforms."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "The cover says Agence Marquetia."
+  },
+  {
+   "i": 4,
+   "met": false,
+   "why": "Slide 2 is a 'Who we are' slide. There is no overview or agenda slide outlining the deck."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "Slide 3 is Amazon Division Management."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "Slide 4 is PPC Management."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Slide 5 is Startup Management for New Brands."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "Slide 7 is Analytics & Performance Dashboard."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "Slide 6 is DSP Management."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "Slide 9 is A+ Content Design."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "Slide 10 is Main Image Revamp."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "Slide 11 is Brand Story Design."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "Slide 12 covers Full Page Optimisation."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "Listing Audit + Optimisation Scope is covered on slide 12 and listed on slide 8."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "Slide 13 is Product Launch Services."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "Slide 14 is Social Proof & Review Strategy."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "Consultation Services appears as a named section on slide 17, which is titled 'Packages, pricing and consultation'. It is not a fully dedicated slide."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "Slide 15 is TikTok Shop Setup."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "Slide 16 is Influencer Outreach."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "Slide 17 covers launch packages and pricing."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "Pricing is split into new clients, active clients on retainer and inactive accounts."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "Slide 3 lists the six workstreams, up to 5 ASINs, and that creatives are not included."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "Slide 4 lists all six PPC capabilities."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "Slide 5 lists aggressive PPC, keyword refinement, listing optimisations and brand protection."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "Slide 7 lists the metrics and trends by date, SKU or ASIN."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "Slide 6 lists all the DSP capabilities."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "Slide 9 lists copywriting, design, layout, keyword optimisation and upload."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "Slide 10 lists listing analysis, retouching, A/B testing, and compliant imagery optimised for click-through and conversion."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "Slide 11 lists discovery, storytelling, copy, multimedia, touchpoint integration and compliance."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "Slide 12 lists main and lifestyle imagery, A+ content, brand story and SEO keywords."
+  },
+  {
+   "i": 31,
+   "met": true,
+   "why": "Slide 12 lists the audit scope items and ends with 'Built to strengthen organic rankings and visibility'."
+  },
+  {
+   "i": 32,
+   "met": true,
+   "why": "Slide 13 lists all seven launch capabilities."
+  },
+  {
+   "i": 33,
+   "met": true,
+   "why": "Slide 14 lists targeting, cold outreach, budget setup and review follow-ups."
+  },
+  {
+   "i": 34,
+   "met": false,
+   "why": "The consultation section is one descriptive sentence with no list of capabilities."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "Slide 15 lists product setup, integration, payments, testing and training."
+  },
+  {
+   "i": 36,
+   "met": true,
+   "why": "Slide 16 lists creator identification, outreach, briefing, execution and UGC."
+  },
+  {
+   "i": 37,
+   "met": true,
+   "why": "Slide 17 states the 30-minute consultation, seller account setup and 30 days of SOP and Slack support. The final version drops the ASIN, shipping plan and inventory detail."
+  },
+  {
+   "i": 38,
+   "met": true,
+   "why": "No placeholder text appears."
+  },
+  {
+   "i": 39,
+   "met": true,
+   "why": "Slide 18 has 'Book a consultation' as a clear call to action, though no contact details are given."
+  },
+  {
+   "i": 40,
+   "met": true,
+   "why": "The worker fixed the overlaps it found, and the extracted text shows no truncation."
+  },
+  {
+   "i": 41,
+   "met": true,
+   "why": "No incentivised or positive-only review promises appear."
+  },
+  {
+   "i": 42,
+   "met": false,
+   "why": "The deck names no specific Amazon-compliant review method such as Request a Review or Vine."
+  },
+  {
+   "i": 43,
+   "met": true,
+   "why": "Every slide has a title."
+  },
+  {
+   "i": 44,
+   "met": true,
+   "why": "Nearly all bullets are 12 words or fewer."
+  },
+  {
+   "i": 45,
+   "met": true,
+   "why": "No slang or profanity appears."
+  },
+  {
+   "i": 46,
+   "met": true,
+   "why": "Nothing in the text suggests more than two font families."
+  },
+  {
+   "i": 47,
+   "met": true,
+   "why": "The deck is consistent and structured, with a summary, bullets and a diagram on each slide, and the wording was polished in the final version."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 15325,
+  "completion_tokens": 3714,
+  "total_tokens": 19039,
+  "cost": 0.06779,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.06779,
+   "upstream_inference_prompt_cost": 0.03065,
+   "upstream_inference_completions_cost": 0.03714
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1730,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 48,
+ "rubric_items": 48
+}

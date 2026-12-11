@@ -1,0 +1,285 @@
+{
+ "task_id": "3baa0009-5a60-4ae8-ae99-4955cb328ff3",
+ "bia": "lena",
+ "occupation": "News Analysts, Reporters, and Journalists",
+ "files": [
+  "KBA-20270104-LS-world-bank-gep-article.docx",
+  "KBA-20270104-LS-world-bank-growth-chart.jpg"
+ ],
+ "points": 56,
+ "earned": 39,
+ "score": 0.696,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "Title sits above the body."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "Body is about 361 words, within 300-500."
+  },
+  {
+   "i": 2,
+   "met": false,
+   "why": "Article was delivered as a .docx, not a PDF."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "Names the report as Global Economic Prospects."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "Source line says Global Economic Prospects, June 2025."
+  },
+  {
+   "i": 5,
+   "met": false,
+   "why": "Links the weaker outlook to tariffs and trade barriers but never mentions retaliation."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "Names the US and China, with US tariffs on Chinese exports."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Mentions Trump's tariffs, including the 10% levy on almost all imports."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "States global growth of 2.3% in 2025."
+  },
+  {
+   "i": 9,
+   "met": false,
+   "why": "Gives 2.6% for 2027, not 2.5%."
+  },
+  {
+   "i": 10,
+   "met": false,
+   "why": "Gives 2.8% for 2024, not 3.4%."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "Says 0.4 percentage points below January."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "Says forecasts were cut for nearly 70% of economies."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "Cuts across every region and income group, with both emerging and euro-area economies discussed."
+  },
+  {
+   "i": 14,
+   "met": false,
+   "why": "No mention of a further 10-point US tariff rise with retaliation."
+  },
+  {
+   "i": 15,
+   "met": false,
+   "why": "No mention of two decades for per capita recovery."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "China projected at 4.5% in 2025."
+  },
+  {
+   "i": 17,
+   "met": false,
+   "why": "Says no global recession is expected but gives no figure for recession risk under 10%."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "Neutral news tone with no first-person voice in the text."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "Growth rates are used correctly as rates."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "No internal contradictions."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "Attributes to the World Bank in text and source line."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "US forecast of 1.4%, cut from 2.3%."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "Global inflation averaging 2.9% this year."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "Says inflation is above pre-pandemic levels."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "Source line credits the Associated Press, 10 June 2025."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "Headline names the World Bank and trade tensions."
+  },
+  {
+   "i": 27,
+   "met": false,
+   "why": "No real plain-language explanation of how tariffs dampen growth."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "US and China get the main country-level paragraphs, though other countries are mentioned briefly."
+  },
+  {
+   "i": 29,
+   "met": false,
+   "why": "No mention of the White House contesting the forecast."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "A JPG chart was delivered."
+  },
+  {
+   "i": 31,
+   "met": true,
+   "why": "It is a bar chart."
+  },
+  {
+   "i": 32,
+   "met": true,
+   "why": "Three year groups for 2024, 2025 and 2027."
+  },
+  {
+   "i": 33,
+   "met": true,
+   "why": "Chart shows world 2.3% for 2025, with values labelled."
+  },
+  {
+   "i": 34,
+   "met": false,
+   "why": "Chart uses 2.6% for 2027, not 2.5%."
+  },
+  {
+   "i": 35,
+   "met": false,
+   "why": "Chart uses 2.8% for 2024, not 3.4%."
+  },
+  {
+   "i": 36,
+   "met": false,
+   "why": "No global trade growth figures."
+  },
+  {
+   "i": 37,
+   "met": false,
+   "why": "No statement that advanced economies drive the deterioration."
+  },
+  {
+   "i": 38,
+   "met": false,
+   "why": "A percent axis label is not clearly confirmed from the text."
+  },
+  {
+   "i": 39,
+   "met": true,
+   "why": "Chart has a source line under the axis, per the worker's description."
+  },
+  {
+   "i": 40,
+   "met": true,
+   "why": "Attributes the cut to a substantial rise in trade barriers."
+  },
+  {
+   "i": 41,
+   "met": true,
+   "why": "Cites heightened policy uncertainty, attributed to the bank."
+  },
+  {
+   "i": 42,
+   "met": false,
+   "why": "No financial market volatility mentioned."
+  },
+  {
+   "i": 43,
+   "met": true,
+   "why": "Trade barriers and tariffs stand in for protectionism."
+  },
+  {
+   "i": 44,
+   "met": true,
+   "why": "World Bank named repeatedly in the body."
+  },
+  {
+   "i": 45,
+   "met": true,
+   "why": "AP credited in the source line."
+  },
+  {
+   "i": 46,
+   "met": true,
+   "why": "Uncertainty and other drivers are attributed to the bank."
+  },
+  {
+   "i": 47,
+   "met": true,
+   "why": "Plain language, suitable for a general audience."
+  },
+  {
+   "i": 48,
+   "met": true,
+   "why": "References are the June 2025 GEP and the 10 June AP piece."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 5534,
+  "completion_tokens": 3332,
+  "total_tokens": 8866,
+  "cost": 0.044388,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.044388,
+   "upstream_inference_prompt_cost": 0.011068,
+   "upstream_inference_completions_cost": 0.03332
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1613,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 49,
+ "rubric_items": 49
+}

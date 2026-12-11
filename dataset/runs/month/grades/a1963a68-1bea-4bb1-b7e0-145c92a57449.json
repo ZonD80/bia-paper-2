@@ -1,0 +1,279 @@
+{
+ "task_id": "a1963a68-1bea-4bb1-b7e0-145c92a57449",
+ "bia": "theo",
+ "occupation": "Financial Managers",
+ "files": [
+  "1798567374-SuperK-Taxi_Korea_Deep_Dive_Strategy_May2024.pdf"
+ ],
+ "points": 66,
+ "earned": 54,
+ "score": 0.818,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "Delivered as a PDF."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "Six core slides, all in bullet form with sub-bullets, though dense."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "Slides 1–2 cover market position, competition, challenges and opportunities."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "Slides 3–4 cover supply, segments and UX execution."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "Slides 5–6 cover innovation and sustainability."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "Kakao Mobility is named as the dominant player (~90–95%)."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "The cover says 'From #3 challenger to a strong #2', and the ambition is restated later."
+  },
+  {
+   "i": 7,
+   "met": false,
+   "why": "Competitors are named, but no slide compares SuperK-T directly with a named competitor at least twice."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "Supply, Korean UX reset and regulatory strategy are all addressed explicitly, mainly in the imperatives and core slides."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "Launch is stated as August 2024, and the plan runs Aug–Dec 2024 onward."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "Many metrics with units (₩, %, drivers), mapped to publisher and date in Appendix A."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "Multiple sources with publisher and date appear in the appendix slides (Chosunbiz, Yonhap, KOTSA and others)."
+  },
+  {
+   "i": 12,
+   "met": false,
+   "why": "References give publisher and date only, with no titles or URLs."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "Recommendations include a 2,000-car push, EV lease-to-own, a driver earnings guarantee and utilisation unlock."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "Six segments are named, including late-night, foreign visitors and corporate."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "Levers include corporate billing, airport/tourism partnerships and DRT partnerships."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "KPIs include completed-trip share, 12-month driver retention, utilisation, EV share and revenue per driver; acceptance, ETA and cancellation stats are also published."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "Multilingual booking, international cards, large-type UI, phone booking and no tip or call-fee mechanics."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "Addresses chongnyangje, fare politics and fee levels, with 'lead, do not litigate' and policy-aligned strategies."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "An 18-month plan runs from Aug–Dec 2024 through 2026."
+  },
+  {
+   "i": 20,
+   "met": false,
+   "why": "Seoul is the data context, but no priority geography is explicitly chosen."
+  },
+  {
+   "i": 21,
+   "met": false,
+   "why": "No rationale for a priority geography is given."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "A driver earnings coalition, a 2,000-car supply push, EV lease with charging partners and working with the taxi associations."
+  },
+  {
+   "i": 23,
+   "met": false,
+   "why": "No Korean payment or ecosystem integration such as Naver Pay or Toss is named."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "Fleet data products, AV booking layer and DRT integration."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "EV lease-to-own, charging partnerships and a zero-emission fleet."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "Five risks are listed, including fare-cap politics, incumbent fee cuts and driver litigation."
+  },
+  {
+   "i": 27,
+   "met": false,
+   "why": "Only a generic 'cheap hedge' is mentioned; no specific mitigation is given per risk."
+  },
+  {
+   "i": 28,
+   "met": false,
+   "why": "No accountable owner or function is named for initiatives."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "Sources are dated 2023–2024."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "'Evidence as of May 2024' appears on every slide."
+  },
+  {
+   "i": 31,
+   "met": true,
+   "why": "KOTSA is cited, along with the taxi association via press."
+  },
+  {
+   "i": 32,
+   "met": true,
+   "why": "A 2,000-car supply push is set for Aug–Dec 2024."
+  },
+  {
+   "i": 33,
+   "met": false,
+   "why": "No numeric demand target (trips, share or MAU) for end-2024 or Q1 2025."
+  },
+  {
+   "i": 34,
+   "met": false,
+   "why": "The incumbent's 2.8% fee is given, but no SuperK-T fee is stated, so there is no comparison."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "Share growth is the core aim, with completed-trip share as a KPI and a strong #2 ambition."
+  },
+  {
+   "i": 36,
+   "met": true,
+   "why": "Airport and tourism partnerships, municipal contracts and public reliability reporting."
+  },
+  {
+   "i": 37,
+   "met": true,
+   "why": "Corporate/B2B and DRT integration are treated as adjacent offerings."
+  },
+  {
+   "i": 38,
+   "met": false,
+   "why": "The recent rebranding is not acknowledged, though naming is consistent."
+  },
+  {
+   "i": 39,
+   "met": true,
+   "why": "Flexible rostering, a guaranteed minimum and no forced long trips."
+  },
+  {
+   "i": 40,
+   "met": true,
+   "why": "Verified drivers, live trip sharing and in-app safety by default."
+  },
+  {
+   "i": 41,
+   "met": true,
+   "why": "Seoul average 65, 4 in 10 aged 65+ and Ulsan 63, sourced in Appendix A."
+  },
+  {
+   "i": 42,
+   "met": false,
+   "why": "No nationwide taxi count is given; the 8,000-car figure is an assumed fleet."
+  },
+  {
+   "i": 43,
+   "met": true,
+   "why": "Airport/tourism partnerships are recommended."
+  },
+  {
+   "i": 44,
+   "met": true,
+   "why": "Corporate accounts and SME/event contracts."
+  },
+  {
+   "i": 45,
+   "met": false,
+   "why": "No in-app or in-vehicle advertising is proposed."
+  },
+  {
+   "i": 46,
+   "met": true,
+   "why": "Municipal and B2G contracts, DRT and the Seoul AV pilot, plus working with KOTSA."
+  },
+  {
+   "i": 47,
+   "met": true,
+   "why": "Clean, consistent and professional structure with evidence appendices; slides are dense but organised."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 12925,
+  "completion_tokens": 4065,
+  "total_tokens": 16990,
+  "cost": 0.0665,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0665,
+   "upstream_inference_prompt_cost": 0.02585,
+   "upstream_inference_completions_cost": 0.04065
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1905,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 48,
+ "rubric_items": 48
+}

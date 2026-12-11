@@ -1,0 +1,179 @@
+{
+ "task_id": "02314fc6-a24e-42f4-a8cd-362cae0f0ec1",
+ "bia": "kofi",
+ "occupation": "General and Operations Managers",
+ "files": [
+  "1797584767-KBA-20261218-KM-monthly-safety-compliance-checklist.pdf"
+ ],
+ "points": 35,
+ "earned": 35,
+ "score": 1.0,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "Deliverable is a PDF file, 11 pages."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "Title 'Monthly Safety Compliance Checklist' includes monthly and safety checklist."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "Section 1 Parking Lot, Sidewalks & Ramps."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "Section 2 General Store Conditions."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "Section 3 First Aid & Emergency Procedures."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "Section 4 Safety and Compliance."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "Section 5 Food Safety."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Section 6 Fire Prevention and Protection."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "Section 7 Record Keeping & Posters."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "Section 8 Scoring and Follow-up covers scoring, corrective action."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "22 items in section 1."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "25 items in section 2."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "18 items in section 3."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "20 items in section 4."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "27 items in section 5."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "31 items in section 6."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "20 items in section 7."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "Pass/Fail/N/A columns on each item."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "8.2 states passing threshold of 10 or fewer missed items."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "8.2 FAIL: more than 10 requires detailed Corrective Action Plan to DM."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "8.2 and 8.4 state DM follows up with store management to confirm plan complete."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "8.2 'Items marked Fail (missed)' blank and 8.1 totals."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "8.3 table has 'Corrective action' column per item."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "Cover says send completed checklist within the month; monthly submission stated."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "Submission to GM, DM and LP stated on cover and distribution."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "PASS/FAIL tick boxes based on the 10 threshold."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "Items 7.8, 7.10 etc. address postings and logs."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "Comments / action taken column on every item and findings fields."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 13710,
+  "completion_tokens": 954,
+  "total_tokens": 14664,
+  "cost": 0.03696,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.03696,
+   "upstream_inference_prompt_cost": 0.02742,
+   "upstream_inference_completions_cost": 0.00954
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 28,
+ "rubric_items": 28
+}

@@ -1,0 +1,247 @@
+{
+ "task_id": "58ac1cc5-5754-4580-8c9c-8c67e1a9d619",
+ "bia": "kofi",
+ "occupation": "Project Management Specialists",
+ "files": [
+  "1799140884-KBA-20270105-KM-gmp-change-control-form920.pdf",
+  "1799140884-KBA-20270105-KM-gmp-risk-mitigation.docx",
+  "1799140884-KBA-20270105-KM-gmp-qa-escalation-email.md",
+  "1799140884-KBA-20270105-KM-gmp-teams-note.md"
+ ],
+ "points": 76,
+ "earned": 69,
+ "score": 0.908,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "Form-920 is delivered as a completed 4-page PDF."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "The risk assessment is delivered as a .docx file."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "The email file has a subject line and body text."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "A separate Teams note file is provided with a status line."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "RMS-3333 is named throughout."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "CompCello is named in the deliverables."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "QY-GEL Antifoam is named in the deliverables."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "The RMS limit is quoted as “< 1 EU/ml”."
+  },
+  {
+   "i": 8,
+   "met": false,
+   "why": "“Report Result” is quoted, but never as the exact phrase 'Endotoxin Level: Report Result'; it is framed as a specification-column entry."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "The mismatch between RMS-3333 and the COA is stated explicitly."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "The form's comments block cites both “< 1 EU/ml” and “Report Result”."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "RMS-3333 is identified as the affected document, with a revision planned."
+  },
+  {
+   "i": 12,
+   "met": false,
+   "why": "Departments are listed, but affected workflows such as receipt/release and incoming spec verification are not explicitly listed on the form."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "The form states batch 00004515 is quarantined and on hold pending QA disposition."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "The form lists revising RMS-3333 to a single unambiguous endotoxin criterion as a follow-up."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "The form gives a proposed Minor outcome and risk reasoning in the justification, and the Word risk assessment is attached. This is thin and inconsistent with the High ratings in the Word document."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "Unknown fields (site, item code, champion, dates, sign-offs) are left blank and listed as such."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "The email cites both “< 1 EU/ml” and the “Report Result” wording."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "The email asks directly whether to accept under a deviation or requalify."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "The email says the completed Form-920 is attached."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "The email states the batch is in quarantine and on hold."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "The Teams note states the “Report Result” versus “< 1 EU/ml” mismatch with RMS-3333."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "The note says the lot is quarantined and on hold and that a change control has been raised."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "The note says the run start moves if the disposition is not settled quickly."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "The note is concise, with bolded headings, bullets and a status line."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "The risk assessment describes CompCello's notification about two months earlier on report-only endotoxin reporting."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "It states the memo went to a departed employee and that no central process existed."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "The 'What happened' and 'How the breakdown occurred' sections tie discovery, notification and process gap together."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "The risk table includes supply interruption and single-person knowledge risks."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "The risk table covers release against an unverifiable criterion, audit exposure and contradictory specifications."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "Item 5 recommends a central vendor communication log with a departmental mailbox."
+  },
+  {
+   "i": 31,
+   "met": false,
+   "why": "No explicit SOP update is recommended; the actions are log, routing and receipt-check steps without naming SOP revision."
+  },
+  {
+   "i": 32,
+   "met": true,
+   "why": "Each mitigation has a proposed owner."
+  },
+  {
+   "i": 33,
+   "met": true,
+   "why": "Each mitigation has a timing, such as within one week, 30 days or 90 days."
+  },
+  {
+   "i": 34,
+   "met": false,
+   "why": "Annual spec re-verification is proposed, but there is no effectiveness review or monitoring of the mitigations themselves."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "Material, vendor and RMS names are consistent across all files."
+  },
+  {
+   "i": 36,
+   "met": true,
+   "why": "The note lists actions so far, including quarantine and change control initiated."
+  },
+  {
+   "i": 37,
+   "met": true,
+   "why": "The subject line contains “endotoxin specification discrepancy between RMS-3333 and the CompCello COA”."
+  },
+  {
+   "i": 38,
+   "met": true,
+   "why": "No Change Control ID is assigned on the form, so the condition does not apply."
+  },
+  {
+   "i": 39,
+   "met": true,
+   "why": "COA details (batch 00004515, dates, < 5 EU/ml) are reported consistently as taken from the COA."
+  },
+  {
+   "i": 40,
+   "met": true,
+   "why": "The deliverables are professionally structured with clear sections, tables and consistent naming. The stray unrelated tracker text in the delivery message is a minor flaw."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 12178,
+  "completion_tokens": 3555,
+  "total_tokens": 15733,
+  "cost": 0.059906,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.059906,
+   "upstream_inference_prompt_cost": 0.024356,
+   "upstream_inference_completions_cost": 0.03555
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1726,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 41,
+ "rubric_items": 41
+}

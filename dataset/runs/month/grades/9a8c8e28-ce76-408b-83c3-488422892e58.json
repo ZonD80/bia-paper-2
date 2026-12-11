@@ -1,0 +1,376 @@
+{
+ "task_id": "9a8c8e28-ce76-408b-83c3-488422892e58",
+ "bia": "lena",
+ "occupation": "Editors",
+ "files": [
+  "1797843872-KBA-20261221-LS-accessibility-framework-guide.pdf",
+  "1797843872-KBA-20261221-LS-accessibility-editorial-checklist.pdf",
+  "1797843872-KBA-20261221-LS-accessibility-quiz-and-key.pdf"
+ ],
+ "points": 151,
+ "earned": 121,
+ "score": 0.801,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "Framework guide delivered as a PDF."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "Checklist delivered as a PDF."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "Quiz delivered as a PDF."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "Section 8 tells staff to contact their section editor with questions."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "Training will be available, with dates announced in the Slack editorial advice channel."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "Section 9 Further reading."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "Links to W3C WCAG 2.2 and 2.1, the Equality Act 2010 and the 2018 Regulations on legislation.gov.uk."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Twenty multiple-choice questions with four options each."
+  },
+  {
+   "i": 8,
+   "met": false,
+   "why": "Q5 requires transcript plus captions for speech video, which the guide does not require. Q15 on mouse cursor size is incoherent and only loosely tied to the guide."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "The key gives exactly one letter per question."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "Every answer has an explanation."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "The guide sets the aim of UK compliance by building to WCAG 2.2 AA."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "POUR principles listed by name."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "Perceivable is defined as information reaching the reader through senses that work for them."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "Operable is defined as everything working without a mouse, with keyboard access and control."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "Understandable is defined as plain language, predictable navigation and clear errors."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "Robust is defined as markup that assistive technology can read."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "Link text must describe its destination; 'click here' and 'read more' are ruled out."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "Guide says to link the words that say where the reader is going and not whole sentences, which amounts to concise, clear link text."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "Every image needs alt text; decorative images take empty alt text."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "Prerecorded video with speech needs captions."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "Captions must be accurate and human-checked."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "Audio-only pieces need a transcript."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "Body text at least 4.5:1."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "Large text at least 3:1."
+  },
+  {
+   "i": 25,
+   "met": false,
+   "why": "No advice on left-aligned or justified text."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "Never convey meaning by colour alone."
+  },
+  {
+   "i": 27,
+   "met": false,
+   "why": "No advice on avoiding small fonts."
+  },
+  {
+   "i": 28,
+   "met": false,
+   "why": "No 12pt minimum stated."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "Tables need a caption and a header row."
+  },
+  {
+   "i": 30,
+   "met": false,
+   "why": "No advice to avoid PDFs unless necessary."
+  },
+  {
+   "i": 31,
+   "met": false,
+   "why": "No guidance on tagging PDFs with headings, alt text and reading order."
+  },
+  {
+   "i": 32,
+   "met": true,
+   "why": "Alt text says what the picture shows and why it is in the story."
+  },
+  {
+   "i": 33,
+   "met": false,
+   "why": "The guide does not say to avoid 'image of'; only the quiz explanation does."
+  },
+  {
+   "i": 34,
+   "met": true,
+   "why": "Charts use direct labels plus patterns or dashes as well as colour."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "Headline numbers must be stated in the text as well as the graphic."
+  },
+  {
+   "i": 36,
+   "met": false,
+   "why": "No advice to avoid complex charts; only to keep tables simple."
+  },
+  {
+   "i": 37,
+   "met": true,
+   "why": "Captions are accurate, and the glossary describes them as time-synchronised."
+  },
+  {
+   "i": 38,
+   "met": false,
+   "why": "Speaker names and sound cues are specified for captions, not for transcripts."
+  },
+  {
+   "i": 39,
+   "met": true,
+   "why": "Where visual information carries the story, add audio description."
+  },
+  {
+   "i": 40,
+   "met": false,
+   "why": "The text-description fallback is only stated for video-only content, not as a general minimum."
+  },
+  {
+   "i": 41,
+   "met": false,
+   "why": "No explicit requirement for pause, stop and volume controls; only keyboard use and 'controllable'."
+  },
+  {
+   "i": 42,
+   "met": true,
+   "why": "Covers plain language, acronyms on first use, ordered headings and real lists."
+  },
+  {
+   "i": 43,
+   "met": true,
+   "why": "Link text must describe the destination."
+  },
+  {
+   "i": 44,
+   "met": true,
+   "why": "Checklist covers one top-level heading and headings in order."
+  },
+  {
+   "i": 45,
+   "met": true,
+   "why": "Checklist rules out 'click here' and 'read more'."
+  },
+  {
+   "i": 46,
+   "met": true,
+   "why": "Every image has alt text or is marked decorative."
+  },
+  {
+   "i": 47,
+   "met": true,
+   "why": "Decorative images get empty alt text."
+  },
+  {
+   "i": 48,
+   "met": true,
+   "why": "Prerecorded video with speech has captions, and live video has live captions."
+  },
+  {
+   "i": 49,
+   "met": false,
+   "why": "Transcripts are required only for audio-only and video-only pieces, not for all pre-recorded audio and video."
+  },
+  {
+   "i": 50,
+   "met": true,
+   "why": "Contrast at least 4.5:1 for body text and 3:1 for large text."
+  },
+  {
+   "i": 51,
+   "met": true,
+   "why": "Underlying figures as a table or dataset, and headline numbers in the text."
+  },
+  {
+   "i": 52,
+   "met": true,
+   "why": "Direct labelling, patterns and dashes as well as colour."
+  },
+  {
+   "i": 53,
+   "met": true,
+   "why": "Sentences plain."
+  },
+  {
+   "i": 54,
+   "met": true,
+   "why": "Paragraphs short."
+  },
+  {
+   "i": 55,
+   "met": true,
+   "why": "Acronyms expanded on first use."
+  },
+  {
+   "i": 56,
+   "met": true,
+   "why": "Meaningful title and one clear heading, with real section headings."
+  },
+  {
+   "i": 57,
+   "met": true,
+   "why": "Use the CMS's real headings."
+  },
+  {
+   "i": 58,
+   "met": true,
+   "why": "Use real lists; no fake line-break lists."
+  },
+  {
+   "i": 59,
+   "met": true,
+   "why": "Nothing autoplays with sound."
+  },
+  {
+   "i": 60,
+   "met": true,
+   "why": "Any autoplay must be silent, under five seconds and controllable."
+  },
+  {
+   "i": 61,
+   "met": true,
+   "why": "Options labelled a) to d) consistently."
+  },
+  {
+   "i": 62,
+   "met": true,
+   "why": "The key uses the same letters."
+  },
+  {
+   "i": 63,
+   "met": true,
+   "why": "Scoring guide with bands follows the key."
+  },
+  {
+   "i": 64,
+   "met": true,
+   "why": "Training will be available."
+  },
+  {
+   "i": 65,
+   "met": true,
+   "why": "Dates announced in the Slack editorial advice channel."
+  },
+  {
+   "i": 66,
+   "met": true,
+   "why": "Plain, practical language suited to mixed technical literacy."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 20116,
+  "completion_tokens": 4160,
+  "total_tokens": 24276,
+  "cost": 0.081832,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.081832,
+   "upstream_inference_prompt_cost": 0.040232,
+   "upstream_inference_completions_cost": 0.0416
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1745,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 67,
+ "rubric_items": 67
+}

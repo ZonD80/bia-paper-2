@@ -1,0 +1,225 @@
+{
+ "task_id": "27e8912c-8bd5-44ba-ad87-64066ea05264",
+ "bia": "nora",
+ "occupation": "Administrative Services Managers",
+ "files": [
+  "1797843937-KBA-20261221-NV-workstation-ergonomics-checklist.pdf",
+  "1797843937-KBA-20261221-NV-ergonomics-action-items.docx"
+ ],
+ "points": 53,
+ "earned": 52,
+ "score": 0.981,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "One PDF checklist delivered."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "One Word (.docx) tracker delivered."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "The PDF is 5 pages including the appendix."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "Items are grouped into chair (1–5), keyboard and mouse (6–11) and work surface (12–17). The monitor and lighting items sit within work surface set-up."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "There are no items on breaks, accessories, laptops or hot-desking."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "A 'Goal.' statement appears on page 1."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "Name field is present."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Position field is present."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "Email field is present."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "A 'Workstation / desk' field is present, marked optional."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "A 'Completed by (name, position)' sign-off captures the assessor's name."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "The same 'Completed by (name, position)' line captures the assessor's position."
+  },
+  {
+   "i": 12,
+   "met": false,
+   "why": "No assessor email field. The only email field is the employee's."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "Date fields are present at the top and in the sign-off."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "Every item has Yes/No/N/A tick boxes."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "Section 1, 'The office chair'."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "Section 2, 'Keyboard and mouse'."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "Section 3, 'Work surface set-up'."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "Chair items cover adjustability, lumbar support and feet supported."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "Item 9 covers straight wrists and relaxed arms; item 10 covers the mouse at keyboard level."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "Items on elbow height, monitor distance of 50 cm and monitor slightly below eye level."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "Names NIH ORS DOHS and the document title, with the link, as the adapted foundation."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "The tracker table has 'Organizational action item' and 'Status / comments' columns."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "All 17 checklist items are listed with the full set of columns for action, owner, status and resolution."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "Employee name field is present."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "Department field is present."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "Email field is present."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "'Date of assessment' and 'Date resolved' are present."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "A 'Resolved by (name)' column is present."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "A labeled 'Resolution process' section is present."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "Step 1 is included."
+  },
+  {
+   "i": 31,
+   "met": true,
+   "why": "Step 2 is included."
+  },
+  {
+   "i": 32,
+   "met": true,
+   "why": "Step 3, 'Order item', is included."
+  },
+  {
+   "i": 33,
+   "met": true,
+   "why": "Step 3 states People Leader approval is required."
+  },
+  {
+   "i": 34,
+   "met": true,
+   "why": "Step 3 states a cost centre is required."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "Step 4 is included."
+  },
+  {
+   "i": 36,
+   "met": true,
+   "why": "Professional, well-structured layout with consistent headers, sections, tables, references and an image appendix, on both documents."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 10145,
+  "completion_tokens": 2003,
+  "total_tokens": 12148,
+  "cost": 0.04032,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.04032,
+   "upstream_inference_prompt_cost": 0.02029,
+   "upstream_inference_completions_cost": 0.02003
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 725,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 37,
+ "rubric_items": 37
+}

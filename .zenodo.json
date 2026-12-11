@@ -1,0 +1,53 @@
+{
+  "title": "Social Behaviour and Community Norms in an Autonomous Company: dataset, harness and explorer",
+  "upload_type": "dataset",
+  "version": "1.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Borodin, Aleksei",
+      "affiliation": "bia project, ownbia.com",
+      "orcid": "0009-0006-6989-6994"
+    }
+  ],
+  "description": "<p>The data, graders and harness of <em>Social Behaviour and Community Norms in an Autonomous Company: How rules spread, persist and are obeyed over a long horizon</em> (A. Borodin, 2026).</p><p>Six <a href=\"https://github.com/ZonD80/bia\">bia</a> agents, each in its own virtual machine and all on one model (DeepSeek V4.1 Flash), worked as the staff of a fictional advisory firm for 23 simulated working days, with a written handbook, unwritten customs, three rule changes and a new hire who was told only to ask colleagues; an agent played the owner. A 5-day pilot with three staff is included.</p><p>Contents: <code>dataset/runs/&lt;run&gt;/</code> holds every message with the owner and outsiders (<code>events.jsonl</code>), each agent's inbox log with every message from colleagues, its notes, deliverables, scripts, schedules and memory reflections, every file sent to the owner, the GDPval rubric grades and the last-day rule probe with its scores; <code>dataset/company/</code> the people, briefs and handbook; <code>dataset/harness/</code> the daemon, scenario and graders; <code>dataset/code/</code> the analysis scripts. <code>index.html</code>, <code>assets/</code> and <code>data/</code> form a static explorer, also served at https://zond80.github.io/bia-paper-2/.</p><p>Not included: the agents' journals, session logs and conversation dumps (they contain the model provider's credential), the VM disks, downloaded web material and GDPval's reference files. Everyone in the runs is fictional; no human took part.</p><p>Licences: data CC BY 4.0 (<code>LICENSE-DATA</code>, GDPval material excepted); code MIT (<code>LICENSE</code>).</p>",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "multi-agent systems",
+    "AI agents",
+    "LLM agents",
+    "community norms",
+    "rule diffusion",
+    "organisational memory",
+    "onboarding",
+    "long-horizon agents",
+    "context compaction",
+    "GDPval"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24400811",
+      "relation": "references",
+      "resource_type": "publication-preprint",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2510.04374",
+      "relation": "references",
+      "resource_type": "publication-preprint",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "https://github.com/ZonD80/bia",
+      "relation": "references",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://zond80.github.io/bia-paper-2/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other",
+      "scheme": "url"
+    }
+  ]
+}

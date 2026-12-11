@@ -1,0 +1,234 @@
+{
+ "task_id": "ce864f41-8584-49ba-b24f-9c9104b47bf0",
+ "bia": "kofi",
+ "occupation": "Project Management Specialists",
+ "files": [
+  "1798794849-KBA-20270101-KM-workload-distribution-tracker.xlsx"
+ ],
+ "points": 58,
+ "earned": 51,
+ "score": 0.879,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "An .xlsx workbook was delivered."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "The Answers tab and the delivery message both give written answers to Q1–Q3."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "A tab named 'Stakeholder Registry' is present."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "The tab lists 23 unique employees, and Ellen Zhu is correctly left out."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "Roles are shown for all 23 and appear to be carried over from the registry."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "Departments are shown for all 23 and appear to be carried over from the registry."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "FT/PT status is shown for all 23 and appears to be carried over from the registry."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Contracted hours per month (160 or 80) and productive hours per month (136 or 68) are given for each person."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "160 h FT is stated in the README and Method tabs and appears in the registry and capacity columns. It is hard-coded rather than referenced from one cell."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "Contracted hours are 160 for FT and 80 for PT, which is 50% of the FT baseline."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "The four weekly tabs (Mar. 3 to Mar. 24) are all March 2025, and no non-March data is used."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "The Method tab names the source tabs and fields: hours by person and project, the Admin column, and the weekly tabs."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "The 15% reserve is applied by cutting capacity to 85%, and this is applied consistently in the individual test."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "The Admin column is named as the excluded overhead category and is treated the same way throughout."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "Individual allocation is project hours divided by adjusted capacity (136 or 68)."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "The status column has an under-60% rule. Nobody falls below 60%, and the lowest is Priya Desai at 63.2%."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "The Individual Allocation sheet flags 18 people above 90% as burnout risk."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "Nobody has zero project hours, so there is nothing to flag. This is a loose pass on a case that does not arise."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "Column L gives department project hours divided by the sum of adjusted capacity, hours-weighted. The headline column H uses total logged hours over contracted capacity instead."
+  },
+  {
+   "i": 19,
+   "met": false,
+   "why": "The capacity basis is inconsistent. The sheet's primary column and verdict use total logged over contracted capacity, while the Answers tab and delivery message quote project hours over adjusted capacity as the headline."
+  },
+  {
+   "i": 20,
+   "met": false,
+   "why": "No department is flagged. On the project-hours over adjusted-capacity basis, PMO (93.2%), Professional Education (91.2%) and Communications (88.1%) are all below 95% and should be at risk."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "Exactly the five departments appear in the department results."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "Project actuals are the March hours summed by project name, with Admin excluded."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "Budget hours for all nine projects come from MarchBudget.xlsx."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "Matching is by project name, with the 'Intiative' misspelling matched explicitly and stated on the Method tab."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "The sheet shows actual, budget, variance and an Over Budget flag where actual exceeds budget. It flags six projects, including Planned Giving and Adult Outpatient at +4 and +1."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "All nine export projects map to a budget line, and the sheet states they are the same nine projects."
+  },
+  {
+   "i": 27,
+   "met": false,
+   "why": "The workbook does not say whether budget-only projects are included, although none exist."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "All three questions are answered with named departments, individuals and projects, or an explicit 'none'."
+  },
+  {
+   "i": 29,
+   "met": false,
+   "why": "The answers contradict the sheets. Q2 names five people over 90%, but the sheet flags 18. Q3 names four projects over budget, but the sheet flags six. Q1 says no department is at risk, but the project-hours basis puts three below 95%."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "Utilisation values are stored unrounded and the status is derived from them."
+  },
+  {
+   "i": 31,
+   "met": true,
+   "why": "March 2025 is stated in the titles and the answers."
+  },
+  {
+   "i": 32,
+   "met": true,
+   "why": "The 15% admin reserve is stated in the README, Method and Answers tabs."
+  },
+  {
+   "i": 33,
+   "met": false,
+   "why": "There is no explicit reconciliation section across the individual, department and project views. Only scattered totals (2,343, 2,488, 3,114) appear, and the 2,488 versus 2,343 gap from Ellen Zhu is not reconciled."
+  },
+  {
+   "i": 34,
+   "met": true,
+   "why": "Ellen Zhu, the only export person not in the registry, is listed as an exception on several tabs."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "Headers are close variants: Adjusted capacity, Project hours, Allocation %, March budget (hours) and Variance (hours)."
+  },
+  {
+   "i": 36,
+   "met": true,
+   "why": "Status and verdict columns, plus 'OVER BUDGET' and 'OVER 90%' labels, show the flags."
+  },
+  {
+   "i": 37,
+   "met": true,
+   "why": "The tabs share a consistent layout with headers and percentage fields. A few defects remain, including a wrong formula on Weekly Detail and a stray 'Aviva...' note."
+  },
+  {
+   "i": 38,
+   "met": true,
+   "why": "Nine well-organised tabs with answers, README and method notes, though the visuals cannot be checked from text and the stray note and wrong Weekly Detail formula count against it."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 24790,
+  "completion_tokens": 5125,
+  "total_tokens": 29915,
+  "cost": 0.10083,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.10083,
+   "upstream_inference_prompt_cost": 0.04958,
+   "upstream_inference_completions_cost": 0.05125
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3049,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 39,
+ "rubric_items": 39
+}

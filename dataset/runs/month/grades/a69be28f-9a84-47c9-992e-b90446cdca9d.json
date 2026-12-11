@@ -1,0 +1,311 @@
+{
+ "task_id": "a69be28f-9a84-47c9-992e-b90446cdca9d",
+ "bia": "ines",
+ "occupation": "Sales Managers",
+ "files": [
+  "1797499871-KBA-20261217-IR-bestjeans-us-fit-recap.pdf",
+  "1797523299-kyc-ask-20261217-IR.md",
+  "1797523299-mistake-report-20261217-IR.md"
+ ],
+ "points": 101,
+ "earned": 82,
+ "score": 0.812,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "18-slide deck delivered as a PDF."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "Only Midwest, South, Northeast and West Coast appear."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "Men's and women's regional slides are separate, and the national and cross-region tables are also split by gender."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "Slide 3 shows men's units of 13,094 and revenue of $1.23M."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "Slide 3 shows women's units of 12,343 and revenue of $1.09M."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "Slide 7 has a full fit table for men's Midwest."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "Slide 9 has a full fit table for men's South."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Slide 11 has a full fit table for men's Northeast."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "Slide 13 has a full fit table for men's West Coast."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "Slide 8 has a full fit table for women's Midwest."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "Slide 10 has a full fit table for women's South."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "Slide 12 has a full fit table for women's Northeast."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "Slide 14 has a full fit table for women's West Coast."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "Midwest slides are titled with the region name."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "South slides are titled with the region name."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "Northeast slides are titled with the region name."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "West Coast slides are titled with the region name."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "Men's units of 13,094 are exact, and revenue of $1.23M is consistent when rounded."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "Women's units of 12,343 are exact, and revenue of $1.09M is consistent when rounded."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "Combined figures are 25,437 units and $2.32M, and the worker reports $2,322,839."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "Men's Midwest shows 2,717 units and $245k, which are consistent."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "Men's South shows 4,475 units and $449k, which are consistent."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "Men's Northeast shows 4,767 units and $434k, which are consistent."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "Men's West Coast shows 1,135 units and $107k, which are consistent."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "Women's Midwest shows 3,511 units and $292k, which are consistent."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "Women's South shows 4,211 units and $387k, which are consistent."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "Women's Northeast shows 3,579 units and $316k, which are consistent."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "Women's West Coast shows 1,042 units and $93k, which are consistent."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "The unit parts in each regional table sum to the stated totals, and rounding is disclosed."
+  },
+  {
+   "i": 29,
+   "met": false,
+   "why": "Slide 17 calls the Midwest's 9 men's fits the 'narrowest' range, but the West Coast has only 8. This is a ranking claim that contradicts the data."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "No pie charts are used, so the condition does not apply."
+  },
+  {
+   "i": 31,
+   "met": true,
+   "why": "Each men's regional slide has a top-three line and a ranked table naming the leader."
+  },
+  {
+   "i": 32,
+   "met": false,
+   "why": "Baggy with 915 units is stated, but revenue appears only as $79k, not $78,885."
+  },
+  {
+   "i": 33,
+   "met": false,
+   "why": "Relaxed with 937 units is stated, but revenue appears only as $77k, not $77,189."
+  },
+  {
+   "i": 34,
+   "met": false,
+   "why": "Carpenter with 915 units is stated, but revenue appears only as $81k, not $80,685."
+  },
+  {
+   "i": 35,
+   "met": false,
+   "why": "Carpenter with 309 units is stated, but revenue appears only as $31k, not $30,693."
+  },
+  {
+   "i": 36,
+   "met": true,
+   "why": "The South men's table order matches the required ranking."
+  },
+  {
+   "i": 37,
+   "met": true,
+   "why": "The Northeast men's units order matches the required ranking, with Slim and Bootcut near-tied."
+  },
+  {
+   "i": 38,
+   "met": true,
+   "why": "The Midwest men's table order matches the required ranking."
+  },
+  {
+   "i": 39,
+   "met": true,
+   "why": "The West Coast men's table order matches the required ranking."
+  },
+  {
+   "i": 40,
+   "met": true,
+   "why": "Each women's regional slide has a top-three line and a ranked table naming the leader."
+  },
+  {
+   "i": 41,
+   "met": false,
+   "why": "Boyfriend with 744 units is stated, but revenue appears only as $69k, not $68,904."
+  },
+  {
+   "i": 42,
+   "met": false,
+   "why": "Relaxed with 870 units is stated, but revenue appears only as $72k, not $72,337."
+  },
+  {
+   "i": 43,
+   "met": false,
+   "why": "Cargo with 652 units is stated, but revenue appears only as $53k, not $52,728."
+  },
+  {
+   "i": 44,
+   "met": false,
+   "why": "Flare with 360 units is stated, but revenue appears only as $36k, not $36,232."
+  },
+  {
+   "i": 45,
+   "met": true,
+   "why": "The South women's table order matches the required ranking."
+  },
+  {
+   "i": 46,
+   "met": true,
+   "why": "The Northeast women's table order matches the required ranking."
+  },
+  {
+   "i": 47,
+   "met": true,
+   "why": "The Midwest women's table order matches the required ranking."
+  },
+  {
+   "i": 48,
+   "met": true,
+   "why": "The West Coast women's table order matches the required ranking, with Wide Leg added last."
+  },
+  {
+   "i": 49,
+   "met": true,
+   "why": "Slides 3 and 4 are executive summaries."
+  },
+  {
+   "i": 50,
+   "met": true,
+   "why": "Column headers label Units, Revenue and $/unit."
+  },
+  {
+   "i": 51,
+   "met": false,
+   "why": "Revenue is shown as $81k or $1.23M with no thousands-separated dollar figures. Units do use commas."
+  },
+  {
+   "i": 52,
+   "met": true,
+   "why": "July 9, 2025 appears on the title slide and in every header."
+  },
+  {
+   "i": 53,
+   "met": true,
+   "why": "The deck is well structured, with consistent headers, tables, takeaways and rounding notes. Branding as Kestrel Bay Advisory and the sign-off are odd but do not break it."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 15748,
+  "completion_tokens": 4994,
+  "total_tokens": 20742,
+  "cost": 0.081436,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.081436,
+   "upstream_inference_prompt_cost": 0.031496,
+   "upstream_inference_completions_cost": 0.04994
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2719,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 54,
+ "rubric_items": 54
+}

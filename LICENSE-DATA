@@ -1,0 +1,15 @@
+Data license
+
+The data in this repository (data/ and dataset/, except dataset/harness/ and dataset/code/) is
+licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Copyright (c) 2026 Aleksei Borodin.
+Attribution: A. Borodin, "Social Behaviour and Community Norms in an Autonomous Company: How rules
+spread, persist and are obeyed over a long horizon", 2026.
+
+Third-party material. The daily client work comes from GDPval (T. Patwardhan et al., "GDPval:
+Evaluating AI model performance on real-world economically valuable tasks", arXiv:2510.04374,
+dataset openai/gdpval on Hugging Face). GDPval's prompts and rubric criteria, where they appear
+in the Owner's messages and in the grades, remain OpenAI's and are not covered by this license.
+GDPval's reference files are not included; tasks are referenced by task_id.

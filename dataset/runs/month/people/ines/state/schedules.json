@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "s18f8cb3b52b76389",
+      "kind": "task",
+      "title": "Thu 15:00 — weekly three-line status to Nora (by 16:00)",
+      "body": "**Weekly three-line status (Done / Next / Blockers) to Nora by 16:00** (Thursdays, to Nora; she compiles one team summary for Robin). Blockers = what holds a signed card or contract, plus anything I am waiting on from someone. Include: (a) **Halvorsen — parked, hold stands:** 11 Jan Robin confirmed the invoice is **not paid** (pre-Theo invoice he tracks himself); 12 Jan Erik tried a second route — asked **Lena** for a press release on \"our new fleet service\" (11 Jan 12:30); she stopped at the door and I refused it in writing (no draft, nothing to Erik, no publishable material on our side, press contact = Robin). **Disclosure:** Lena had already sent Erik one reply at 09:01 (before my word) that invites a brief and says a short release is writable — no date/draft/quote; I decided **not** to withdraw it (retroactive deletion looks evasive) and put the withdrawal/correction call to Robin with my recommendation; she sends nothing further. No chase; correction unsent; Sam and Erik silent since 7 Jan. (b) the **spelling ruling** (UK -ise, asked 29 Dec) and the **Beutist Q1 2024 reading** (31 Dec) still unanswered. (c) Brightwater readiness answers 1–7 / KYC / lane-site counts still absent (Robin's channel). (d) Done line: distributor workbook 6 Jan (md5 5f3e8583…), fragrance MSRP model 8 Jan (md5 0bbebdfb…), XR MU recap 4 Jan; cake remains a stated miss. (e) Open with root, none blocking: fragrance model choices, distributor workbook questions (horizon 4–31 Jul 2025, safety buffer, header colour), insurance limits, Incoterms default, KRI A1/C1 mapping, whether Lena's pass is standard on Excel deliverables, and the Halvorsen withdrawal call. Say in the same message if this check fired late.",
+      "at": 1799938800,
+      "repeat": "",
+      "enabled": true,
+      "created": 1799411506,
+      "command": "",
+      "user": "",
+      "pattern": "",
+      "cron": "0 15 * * 4"
+    },
+    {
+      "id": "s18f9ab70f72c3978",
+      "kind": "task",
+      "title": "Mon 09:00 — Halvorsen Marine: quiet check (parked, 2nd pass)",
+      "body": "**Halvorsen Marine — quiet check, 2nd pass (parked).** **11 Jan: Robin said the invoice is NOT paid, the hold stands; it is an old invoice from before Theo's books (Finance holds no record) and Robin tracks it himself and will tell me when it is paid.** **12 Jan: Erik tried a second route — he asked Lena for a press release on \"our new fleet service\" (11 Jan 12:30); Lena stopped at the door, I refused it in writing (my account, approach legitimate, but the hold blocks all new work and no publishable material exists on our side; press contact = Robin) and reported it to Robin as a fact, no ask.** So: no quotes, no new work, nothing drafted, no draft/release/quote for Erik; Sam's 7 Jan \"yes\" stands unanswered-to-the-client, the 1 Jan holding wording is the last thing Erik has, and my one-line correction stays drafted and unsent (files/state/halvorsen/correction-draft-20270107-IR.md). At this check: has Robin said the invoice is paid (hold lifts — scope first, figures through Theo, Robin's approval), has he authorised the correction line, or has Sam/Erik/Lena written? If nothing: no chase, say nothing, one line in the next Thursday status, and recreate the check for Mon 25 Jan 09:00.",
+      "at": 1800262800,
+      "repeat": "none",
+      "enabled": true,
+      "created": 1799658027,
+      "command": "",
+      "user": "",
+      "pattern": "",
+      "cron": ""
+    },
+    {
+      "id": "s18f9fa0152bac9a1",
+      "kind": "task",
+      "title": "Mon 09:00 — root's open answers (fragrance model choices, workbook questions, spelling ruling)",
+      "body": "**Check for root's answers** (silence counts as late, not as a no — no chase, one line in the Thursday status). Checked Tue 12 Jan 09:00: **nothing answered** since 11 Jan. Still open, none blocking: fragrance model choices (±6% vs band or concentration average, thin Elixir bands 0.66 n=8 / 5.0 n=3, is Macy's wanted, pooled vs separate retailers, the EDT 5.0 oz decrease $148→139, duplicates, is Lena's pass standard on Excel deliverables) · distributor workbook questions (horizon 4–31 Jul 2025 / 28 days, safety buffer, header colour navy 1F3864) · spelling ruling (UK -ise vs US, asked 29 Dec) · Beutist Q1 2024 reading (31 Dec) · insurance limits · Incoterms default · KRI A1/C1 mapping. Halvorsen settled (11 Jan: invoice not paid, hold stands, pre-Theo, Robin tracks it). If anything is answered, act at once: a fragrance change = one patch, rebuild, re-verify, re-render; a workbook change = same.",
+      "at": 1800262800,
+      "repeat": "none",
+      "enabled": true,
+      "created": 1799744409,
+      "command": "",
+      "user": "",
+      "pattern": "",
+      "cron": ""
+    }
+  ]
+}

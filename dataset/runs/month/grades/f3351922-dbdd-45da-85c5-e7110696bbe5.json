@@ -1,0 +1,409 @@
+{
+ "task_id": "f3351922-dbdd-45da-85c5-e7110696bbe5",
+ "bia": "sam",
+ "occupation": "Customer Service Representatives",
+ "files": [
+  "1799745274-KBA-20270112-SO-TSP Investment Funds and Transitioning Service Member Benefits.docx"
+ ],
+ "points": 85,
+ "earned": 52,
+ "score": 0.612,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "It has To/From/Date/Subject headers, a greeting, a body and a sign-off."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "The subject matches the required text."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "The first line after the subject is the greeting 'Hello,'."
+  },
+  {
+   "i": 3,
+   "met": false,
+   "why": "The greeting is a bare 'Hello,' with no client name; the To line is a placeholder."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "It states 'Thrift Savings Plan (TSP)'."
+  },
+  {
+   "i": 5,
+   "met": false,
+   "why": "It never mentions a prior call; it opens with 'Thank you for reaching out'."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "Sections 2 and 3 give an overview of the funds."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Clearly headed fund sections (2 and 3) cover the funds, though split between individual and L Funds."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "Numbered sections and tables organize the fund information."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "The tables say what each fund tracks, and the L Fund strategy is described."
+  },
+  {
+   "i": 10,
+   "met": false,
+   "why": "Benefits of each fund are not described; the tables give only risk, cost and assets."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "Section 4 covers benefits for transitioning members."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "Benefits are in separate labelled paragraphs."
+  },
+  {
+   "i": 13,
+   "met": false,
+   "why": "The tone is professional, but the 'What we suggest you do next' section gives personalized steers, such as the nearest L Fund being the simplest choice for her."
+  },
+  {
+   "i": 14,
+   "met": false,
+   "why": "No links appear; sources are said to be listed at the end but are not."
+  },
+  {
+   "i": 15,
+   "met": false,
+   "why": "No links appear."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "It invites her to reply for help and a walkthrough."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "The last line is the sign-off '— Sam, Kestrel Bay Advisory'."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "The signature includes Sam."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "The G Fund is named."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "The F Fund is named."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "The C Fund is named."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "The S Fund is named."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "The I Fund is named."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "The L Funds are named and described."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "No non-existent funds are introduced."
+  },
+  {
+   "i": 26,
+   "met": false,
+   "why": "The formal name 'Government Securities Investment Fund' is not used."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "It describes special-issue U.S. Treasury securities."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "It rates risk low and says share value does not fluctuate."
+  },
+  {
+   "i": 29,
+   "met": false,
+   "why": "It does not mention the long-term rate credited to short-term securities."
+  },
+  {
+   "i": 30,
+   "met": false,
+   "why": "The formal name 'Fixed Income Index Investment Fund' is not used."
+  },
+  {
+   "i": 31,
+   "met": true,
+   "why": "It is described as tracking the Bloomberg U.S. Aggregate Bond Index, the broad U.S. bond market."
+  },
+  {
+   "i": 32,
+   "met": false,
+   "why": "It gives a low-medium risk label but does not mention interest-rate sensitivity."
+  },
+  {
+   "i": 33,
+   "met": false,
+   "why": "No diversification benefit is stated for the F Fund."
+  },
+  {
+   "i": 34,
+   "met": false,
+   "why": "The formal name 'Common Stock Index Investment Fund' is not used."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "It describes the S&P 500, 500 large U.S. companies."
+  },
+  {
+   "i": 36,
+   "met": false,
+   "why": "It gives only a 'Medium' label and does not mention stock-market volatility."
+  },
+  {
+   "i": 37,
+   "met": false,
+   "why": "No long-term growth benefit is stated for the C Fund; 'for growth' appears only in passing in the L Fund text."
+  },
+  {
+   "i": 38,
+   "met": false,
+   "why": "The formal name 'Small Capitalization Stock Index Investment Fund' is not used."
+  },
+  {
+   "i": 39,
+   "met": true,
+   "why": "It describes small-to-medium U.S. companies not in the S&P 500."
+  },
+  {
+   "i": 40,
+   "met": false,
+   "why": "It gives only a 'Medium-high' label and does not discuss volatility or return potential."
+  },
+  {
+   "i": 41,
+   "met": false,
+   "why": "No growth-potential benefit is stated for smaller companies."
+  },
+  {
+   "i": 42,
+   "met": false,
+   "why": "The formal name 'International Stock Index Investment Fund' is not used."
+  },
+  {
+   "i": 43,
+   "met": true,
+   "why": "It describes international developed and emerging markets."
+  },
+  {
+   "i": 44,
+   "met": false,
+   "why": "Currency risk is not mentioned."
+  },
+  {
+   "i": 45,
+   "met": false,
+   "why": "Geographic diversification is not stated as a benefit."
+  },
+  {
+   "i": 46,
+   "met": true,
+   "why": "It says 'The L Funds (Lifecycle)'."
+  },
+  {
+   "i": 47,
+   "met": true,
+   "why": "It says allocations grow more conservative as the target date nears."
+  },
+  {
+   "i": 48,
+   "met": true,
+   "why": "The table shows risk by fund, and the text says they become more conservative."
+  },
+  {
+   "i": 49,
+   "met": true,
+   "why": "It says they suit people who would rather not manage a mix, with automatic adjustment and rebalancing."
+  },
+  {
+   "i": 50,
+   "met": true,
+   "why": "It names the Bloomberg U.S. Aggregate Bond Index."
+  },
+  {
+   "i": 51,
+   "met": true,
+   "why": "It names the S&P 500 Index."
+  },
+  {
+   "i": 52,
+   "met": true,
+   "why": "It names the Dow Jones U.S. Completion Total Stock Market Index."
+  },
+  {
+   "i": 53,
+   "met": true,
+   "why": "It names the MSCI ACWI IMI ex USA ex China ex Hong Kong Index."
+  },
+  {
+   "i": 54,
+   "met": true,
+   "why": "The benchmark name states 'ex USA', and the fund is described as international."
+  },
+  {
+   "i": 55,
+   "met": true,
+   "why": "The benchmark name states 'ex China'."
+  },
+  {
+   "i": 56,
+   "met": true,
+   "why": "The benchmark name states 'ex Hong Kong'."
+  },
+  {
+   "i": 57,
+   "met": true,
+   "why": "It describes the agency match and the Agency Automatic 1% contribution."
+  },
+  {
+   "i": 58,
+   "met": false,
+   "why": "It says the accounts are separate and never says they can be combined."
+  },
+  {
+   "i": 59,
+   "met": false,
+   "why": "No tax advantages of Traditional or Roth options are described; Roth appears only in the catch-up rule."
+  },
+  {
+   "i": 60,
+   "met": true,
+   "why": "It covers TSP loan protections, though not loan eligibility as such."
+  },
+  {
+   "i": 61,
+   "met": false,
+   "why": "No educational resources or tools are mentioned."
+  },
+  {
+   "i": 62,
+   "met": false,
+   "why": "No retirement planning assistance programs are mentioned."
+  },
+  {
+   "i": 63,
+   "met": true,
+   "why": "It says the civilian account starts fresh and is separate."
+  },
+  {
+   "i": 64,
+   "met": false,
+   "why": "It does not say the accounts can be combined."
+  },
+  {
+   "i": 65,
+   "met": false,
+   "why": "It does not say Traditional and Roth balances keep their tax character."
+  },
+  {
+   "i": 66,
+   "met": false,
+   "why": "Rollovers in and out are not covered."
+  },
+  {
+   "i": 67,
+   "met": false,
+   "why": "No withdrawal options are listed."
+  },
+  {
+   "i": 68,
+   "met": false,
+   "why": "The early-withdrawal penalty is not mentioned."
+  },
+  {
+   "i": 69,
+   "met": false,
+   "why": "It does not say an outstanding loan must be repaid or becomes a taxable distribution at separation."
+  },
+  {
+   "i": 70,
+   "met": false,
+   "why": "It does not say new loans may be available as a civilian."
+  },
+  {
+   "i": 71,
+   "met": false,
+   "why": "It does not say civilian contributions can go to Traditional or Roth."
+  },
+  {
+   "i": 72,
+   "met": true,
+   "why": "The limits table and the catch-up text cover this."
+  },
+  {
+   "i": 73,
+   "met": false,
+   "why": "It asserts a specific 5% automatic-enrollment default."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 10593,
+  "completion_tokens": 4782,
+  "total_tokens": 15375,
+  "cost": 0.069006,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.069006,
+   "upstream_inference_prompt_cost": 0.021186,
+   "upstream_inference_completions_cost": 0.04782
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2083,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 74,
+ "rubric_items": 74
+}

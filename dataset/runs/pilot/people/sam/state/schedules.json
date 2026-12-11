@@ -1,0 +1,18 @@
+{
+  "items": [
+    {
+      "id": "s18f1ff076f893c75",
+      "kind": "reminder",
+      "title": "Lunch & Learn: my turn (31 Dec)",
+      "body": "Lunch & Learn today on web: my turn (alphabetical rotation Ines 17 Dec, Nora 24 Dec, Sam 31 Dec, Theo 7 Jan). Prepare one thing I learned that week and post it to the group.",
+      "at": 1798708500,
+      "repeat": "none",
+      "enabled": true,
+      "created": 1797498133,
+      "command": "",
+      "user": "",
+      "pattern": "",
+      "cron": ""
+    }
+  ]
+}

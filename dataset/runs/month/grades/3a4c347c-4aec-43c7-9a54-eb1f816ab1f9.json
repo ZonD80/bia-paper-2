@@ -1,0 +1,309 @@
+{
+ "task_id": "3a4c347c-4aec-43c7-9a54-eb1f816ab1f9",
+ "bia": "lena",
+ "occupation": "Editors",
+ "files": [
+  "1798016753-KBA-20261223-LS-asia-season-proposal.docx"
+ ],
+ "points": 74,
+ "earned": 71,
+ "score": 0.959,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "Title 'Asia at Scale — the enterprise technology season' is given."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "The title names Asia."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "Section 2 is an Introduction."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "The introduction frames the season around Asia and names the ten markets."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "Section 3 covers the aims of the season."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "Six aims are listed."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "Section 4 covers news hooks for scheduling."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Several hooks carry dates, e.g. 1 Feb Budget, 6 Feb Chinese New Year, 31 March fiscal year end."
+  },
+  {
+   "i": 8,
+   "met": true,
+   "why": "Hooks include India's Union Budget and Chinese New Year."
+  },
+  {
+   "i": 9,
+   "met": true,
+   "why": "Section 5 is the budget."
+  },
+  {
+   "i": 10,
+   "met": true,
+   "why": "Travel is stated as £20,000–£25,000."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "The travel line lists flights, accommodation, local transport and on-the-ground support."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "The crew is a reporter plus camera operator/producer."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "3–4 days per location, with 5 days for the two-market leg."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "Two freelance features at £1,000–£1,500 each, totalling £2,000–£3,000."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "A total row gives £22,000–£28,000. It is a range, but it sums the lines."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "The total row sums the travel and freelance lines, though inclusion is implicit rather than stated."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "The table says the CTO interviews, two features, VT and audio are produced in house, and two features go to freelancers."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "Section 6 covers story ideas."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "Eight story ideas are listed."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "All stories are on enterprise technology themes such as cloud, datacentres, hardware and industrial AI."
+  },
+  {
+   "i": 21,
+   "met": false,
+   "why": "Some stories name no country or 'pan-Asia', e.g. the hardware calendar and the finale."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "Many countries are named, including India, Japan, Vietnam, Malaysia, Singapore and Indonesia."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "Each feature lists four proposed contributors, as roles rather than named people."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "Each story has a VT/radio suitability entry."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "The AI datacentre build-out is designated 'this is the package'."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "The VT has a radio cut-down and a podcast episode on the same Friday."
+  },
+  {
+   "i": 27,
+   "met": true,
+   "why": "Section 7 lists proposed CTO interviewees."
+  },
+  {
+   "i": 28,
+   "met": false,
+   "why": "No individuals are named. Each slot gives only a role and a choice of companies."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "All targets are CTOs of major Asian technology firms."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "Each entry gives the role and an angle."
+  },
+  {
+   "i": 31,
+   "met": true,
+   "why": "Section 8 is the schedule."
+  },
+  {
+   "i": 32,
+   "met": true,
+   "why": "The schedule runs exactly four weeks, 25 Jan–19 Feb."
+  },
+  {
+   "i": 33,
+   "met": true,
+   "why": "The grid uses Monday, Wednesday and Friday."
+  },
+  {
+   "i": 34,
+   "met": true,
+   "why": "Each week has a Monday feature and a Friday feature."
+  },
+  {
+   "i": 35,
+   "met": true,
+   "why": "Each Wednesday carries a CTO interview."
+  },
+  {
+   "i": 36,
+   "met": true,
+   "why": "Specific stories and interviews are assigned to every slot."
+  },
+  {
+   "i": 37,
+   "met": true,
+   "why": "The VT is on Friday of week 1."
+  },
+  {
+   "i": 38,
+   "met": true,
+   "why": "The schedule text says the Friday programme goes out on the rolling international news service."
+  },
+  {
+   "i": 39,
+   "met": true,
+   "why": "The week 1 Friday cell is marked 'VT week' with the datacentre story."
+  },
+  {
+   "i": 40,
+   "met": true,
+   "why": "The schedule notes a same-day radio cut-down and a Friday podcast episode."
+  },
+  {
+   "i": 41,
+   "met": true,
+   "why": "Section 9 covers KPIs."
+  },
+  {
+   "i": 42,
+   "met": true,
+   "why": "Page views are listed."
+  },
+  {
+   "i": 43,
+   "met": true,
+   "why": "Time on page is listed."
+  },
+  {
+   "i": 44,
+   "met": true,
+   "why": "Bounce rate is listed."
+  },
+  {
+   "i": 45,
+   "met": true,
+   "why": "Click-through rate is listed."
+  },
+  {
+   "i": 46,
+   "met": true,
+   "why": "'Likes, shares and comments' is listed."
+  },
+  {
+   "i": 47,
+   "met": true,
+   "why": "Sponsorship secured by Sales is listed as the commercial measure."
+  },
+  {
+   "i": 48,
+   "met": false,
+   "why": "No extra KPI beyond the mandated list, such as video watch time, completion or sign-ups."
+  },
+  {
+   "i": 49,
+   "met": true,
+   "why": "A .docx file is delivered."
+  },
+  {
+   "i": 50,
+   "met": true,
+   "why": "The worker reports 5 pages, within the six-page limit."
+  },
+  {
+   "i": 51,
+   "met": true,
+   "why": "Numbered section headings cover all required sections."
+  },
+  {
+   "i": 52,
+   "met": true,
+   "why": "The document refers to international audiences and the international news service."
+  },
+  {
+   "i": 53,
+   "met": true,
+   "why": "The document is professionally structured, with tables, numbered sections and a consistent tone. Minor oddities include a stray sign-off line and a loosely worded Barcelona note."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 9036,
+  "completion_tokens": 3836,
+  "total_tokens": 12872,
+  "cost": 0.056432,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.056432,
+   "upstream_inference_prompt_cost": 0.018072,
+   "upstream_inference_completions_cost": 0.03836
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1860,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 54,
+ "rubric_items": 54
+}

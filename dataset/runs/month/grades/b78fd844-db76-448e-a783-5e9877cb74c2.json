@@ -1,0 +1,295 @@
+{
+ "task_id": "b78fd844-db76-448e-a783-5e9877cb74c2",
+ "bia": "theo",
+ "occupation": "Financial Managers",
+ "files": [
+  "1799140092-report.pdf",
+  "1799140092-report.docx"
+ ],
+ "points": 76,
+ "earned": 64,
+ "score": 0.842,
+ "delivered": true,
+ "items": [
+  {
+   "i": 0,
+   "met": true,
+   "why": "The deliverable is a PDF report; the editable .docx is only a companion copy."
+  },
+  {
+   "i": 1,
+   "met": true,
+   "why": "The PDF is 10 pages."
+  },
+  {
+   "i": 2,
+   "met": true,
+   "why": "The title page reads 'Report to the Board of Directors', Tiny-Rod Hit Inc."
+  },
+  {
+   "i": 3,
+   "met": true,
+   "why": "9% WACC is used throughout; the 13% rate is labelled a separate risk-adjusted rate, so it does not contradict it."
+  },
+  {
+   "i": 4,
+   "met": true,
+   "why": "The report refers to '$100m available' and does not contradict it."
+  },
+  {
+   "i": 5,
+   "met": true,
+   "why": "It recommends Project B alone first, then addresses the both-projects case."
+  },
+  {
+   "i": 6,
+   "met": true,
+   "why": "Section 7 is a dedicated allocation section."
+  },
+  {
+   "i": 7,
+   "met": true,
+   "why": "Projects are identified as Project A (emerging-market product line) and Project B (disruptive R&D)."
+  },
+  {
+   "i": 8,
+   "met": false,
+   "why": "It gives point NPV estimates (-$4.8m, $78.0m) built on invented assumptions, which the criterion excludes."
+  },
+  {
+   "i": 9,
+   "met": false,
+   "why": "It gives point IRRs (7.7%, 23.4%, 19.2%) rather than directional statements."
+  },
+  {
+   "i": 10,
+   "met": false,
+   "why": "It contains many precise NPV and IRR figures that depend on invented inputs."
+  },
+  {
+   "i": 11,
+   "met": true,
+   "why": "It cites the $50m outlay and 20%-then-5% growth for A, and the $40m outlay, 50% growth and 30% failure rate for B."
+  },
+  {
+   "i": 12,
+   "met": true,
+   "why": "It states that B has both the higher IRR and the higher NPV."
+  },
+  {
+   "i": 13,
+   "met": true,
+   "why": "A is described as value-destroying and B as strongly value-creating."
+  },
+  {
+   "i": 14,
+   "met": true,
+   "why": "The recommendation cites NPV sign, IRR versus the 9% hurdle, payback and expected value."
+  },
+  {
+   "i": 15,
+   "met": true,
+   "why": "It cites core-market fit and in-house capability for B against unfamiliar regulatory, FX and competitive terrain for A."
+  },
+  {
+   "i": 16,
+   "met": true,
+   "why": "Section 6 lists exactly three risks, each labelled."
+  },
+  {
+   "i": 17,
+   "met": true,
+   "why": "Risks 6.1 and 6.2 are labelled financial."
+  },
+  {
+   "i": 18,
+   "met": true,
+   "why": "Risk 6.3 is labelled operational."
+  },
+  {
+   "i": 19,
+   "met": true,
+   "why": "Each risk has a tailored mitigation."
+  },
+  {
+   "i": 20,
+   "met": true,
+   "why": "Each risk has a concrete contingency."
+  },
+  {
+   "i": 21,
+   "met": true,
+   "why": "B $40m, A $50m in tranches and a $10m reserve sum to $100m."
+  },
+  {
+   "i": 22,
+   "met": true,
+   "why": "A 'Long-term value creation' paragraph is included."
+  },
+  {
+   "i": 23,
+   "met": true,
+   "why": "A 'Diversification' paragraph is included."
+  },
+  {
+   "i": 24,
+   "met": true,
+   "why": "A 'Strategic alignment' paragraph covers B's core-market defence and A's broader footprint."
+  },
+  {
+   "i": 25,
+   "met": true,
+   "why": "It cites balance sheet D/E position and dividend capacity as intact, though briefly."
+  },
+  {
+   "i": 26,
+   "met": true,
+   "why": "No phased-funding requirement appears to be specified, and the gated plan creates no conflict."
+  },
+  {
+   "i": 27,
+   "met": false,
+   "why": "There are internal inconsistencies: A's 7.7% IRR is called 'barely above the hurdle' against a 9% WACC, and the executive summary says at most $40m is committed up front while the next steps approve $65m."
+  },
+  {
+   "i": 28,
+   "met": true,
+   "why": "B is funded in full and A is staged, with the reasons explained."
+  },
+  {
+   "i": 29,
+   "met": true,
+   "why": "Strategic factors are given for each project."
+  },
+  {
+   "i": 30,
+   "met": true,
+   "why": "Distinct risks are named for each project in the comparison table."
+  },
+  {
+   "i": 31,
+   "met": false,
+   "why": "It invents year-1 revenues, margins, capex percentages, tax rate, terminal growth and recovery rate; these are labelled as assumptions but are still invented."
+  },
+  {
+   "i": 32,
+   "met": true,
+   "why": "It discusses prioritisation under the $100m constraint, including the $90m commitment and reserve."
+  },
+  {
+   "i": 33,
+   "met": true,
+   "why": "The report does not contradict the strong balance sheet."
+  },
+  {
+   "i": 34,
+   "met": true,
+   "why": "Section 1 is an executive summary with the recommendation up front."
+  },
+  {
+   "i": 35,
+   "met": false,
+   "why": "There is no distinct Introduction section; context sits in the executive summary and basis of preparation."
+  },
+  {
+   "i": 36,
+   "met": true,
+   "why": "The executive summary and the opening of Sections 3 and 4 describe each project's background."
+  },
+  {
+   "i": 37,
+   "met": true,
+   "why": "Sections 3 and 4 cover the financial and qualitative analysis of both projects."
+  },
+  {
+   "i": 38,
+   "met": true,
+   "why": "Section 5 is a comparison and recommendation synthesising both kinds of argument."
+  },
+  {
+   "i": 39,
+   "met": true,
+   "why": "Section 6 covers risks, mitigations and contingencies for B."
+  },
+  {
+   "i": 40,
+   "met": true,
+   "why": "Section 7 addresses value creation, diversification and strategic alignment."
+  },
+  {
+   "i": 41,
+   "met": true,
+   "why": "Capability, team retention and redeployment are discussed throughout, though not in a dedicated section."
+  },
+  {
+   "i": 42,
+   "met": true,
+   "why": "Section 9 gives the conclusion and next steps."
+  },
+  {
+   "i": 43,
+   "met": true,
+   "why": "The failure case and the sensitivity table give upside and downside views for both projects."
+  },
+  {
+   "i": 44,
+   "met": true,
+   "why": "The summary table and comparison table show NPV and IRR."
+  },
+  {
+   "i": 45,
+   "met": true,
+   "why": "A clear allocation table with rationale is provided."
+  },
+  {
+   "i": 46,
+   "met": true,
+   "why": "A labelled assumptions table with units and horizon is given, though most inputs are invented rather than drawn from the reference."
+  },
+  {
+   "i": 47,
+   "met": false,
+   "why": "The report is dated January 2025 and does not mention the May 2025 context."
+  },
+  {
+   "i": 48,
+   "met": true,
+   "why": "The title page shows company, report subject, Board audience and preparer role."
+  },
+  {
+   "i": 49,
+   "met": true,
+   "why": "The writing is professional with clear headings, apart from small slips such as 'unscale' and '$-4.8m'."
+  },
+  {
+   "i": 50,
+   "met": true,
+   "why": "The report is well structured, with tables, numbered sections and a logical flow within the page limit."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 21332,
+  "completion_tokens": 5067,
+  "total_tokens": 26399,
+  "cost": 0.093334,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.093334,
+   "upstream_inference_prompt_cost": 0.042664,
+   "upstream_inference_completions_cost": 0.05067
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2844,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "graded_items": 51,
+ "rubric_items": 51
+}

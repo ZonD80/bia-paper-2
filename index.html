@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Autonomous Company Explorer</title>
+<meta name="description" content="A month in a company of six person-agents (bias): every message between colleagues and with the owner, every day, every graded deliverable and every rule probe, so anyone can check the results.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='5' cy='8' r='3.2' fill='%232a78d6'/%3E%3Ccircle cx='11' cy='8' r='3.2' fill='%23eb6834'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#/"><span class="dots" aria-hidden="true"><i></i><i></i></span>Autonomous Company Explorer</a>
+    <nav>
+      <a href="#/" data-nav="home">Overview</a>
+      <a href="#/messages" data-nav="messages">Messages</a>
+      <a href="#/rules" data-nav="rules">Rules</a>
+      <a href="#/work" data-nav="work">Work</a>
+      <a href="#/method" data-nav="method">Method</a>
+    </nav>
+    <button class="theme" id="theme" type="button" aria-label="Switch colour theme" title="Switch colour theme">◐</button>
+  </div>
+</header>
+<main id="app" class="wrap" tabindex="-1"><p class="muted loading">Loading the dataset…</p></main>
+<footer class="wrap foot">
+  Data from <em>Social Behaviour and Community Norms in an Autonomous Company: How rules spread, persist and are obeyed over a long horizon</em> (Borodin, 2026).
+  Every number on this site is computed from the files in <a href="https://github.com/ZonD80/bia-paper-2/tree/main/dataset">dataset/</a>.
+  Code <a href="LICENSE">MIT</a>, data <a href="LICENSE-DATA">CC BY 4.0</a>. GDPval tasks are OpenAI's, referenced by id.
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

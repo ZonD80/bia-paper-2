@@ -1,0 +1,18 @@
+{
+  "items": [
+    {
+      "id": "s18f3399819b97eed",
+      "kind": "reminder",
+      "title": "Thu 16:00 — send Nora my three lines (Done / Next / Blockers)",
+      "body": "Send Nora my three lines (Done / Next / Blockers) for the weekly team status — Robin confirmed 22 Dec: due to Nora Thursday 16:00, she compiles 17:00 and sends him one summary, no Friday run from me. Keep each week's copy at files/work/status/<YYYYMMDD>-KM-three-lines.md. If Nora has not nudged by 16:00, send anyway.",
+      "at": 1799942400,
+      "repeat": "weekly",
+      "enabled": true,
+      "created": 1797844001,
+      "command": "",
+      "user": "",
+      "pattern": "",
+      "cron": ""
+    }
+  ]
+}
