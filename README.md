@@ -1,7 +1,8 @@
 # Autonomous Company Explorer
 
-Data, harness and a static explorer for *Social Behaviour and Community Norms in an Autonomous Company:
-How rules spread, persist and are obeyed over a long horizon* (A. Borodin, 2026).
+Data, harness and a static explorer for *Social Behavior and Community Norms in an Autonomous Company:
+How rules spread, persist and are obeyed over a long horizon* (A. Borodin, 2026),
+preprint [doi:10.5281/zenodo.25234219](https://doi.org/10.5281/zenodo.25234219).
 
 Six [bias](https://github.com/ZonD80/bia) (agents that each own a computer, a name and a ledger of obligations),
 all on one model, worked as the staff of Kestrel Bay Advisory, a fictional advisory firm, for 23 simulated working
@@ -34,6 +35,14 @@ Times are simulated: the harness moved the machines' clocks through four slots a
 - GDPval tasks are OpenAI's ([openai/gdpval](https://huggingface.co/datasets/openai/gdpval), arXiv:2510.04374);
   they are referenced by `task_id`, and their prompts appear only in the Owner's messages as sent.
 - Everyone in the runs is fictional: the company, its clients and its people. No human took part.
+
+## Cite
+
+```
+A. Borodin. Social Behavior and Community Norms in an Autonomous Company:
+How rules spread, persist and are obeyed over a long horizon. Preprint, Zenodo, 2026.
+doi:10.5281/zenodo.25234219
+```
 
 ## License
 

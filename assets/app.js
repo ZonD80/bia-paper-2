@@ -268,8 +268,9 @@ function renderMethod() {
     <li>Everyone in the runs is fictional: the company, its clients and its people. No human took part.</li>
   </ul>
   <h2>Cite</h2>
-  <pre>A. Borodin. Social Behaviour and Community Norms in an Autonomous Company:
-How rules spread, persist and are obeyed over a long horizon. 2026.
+  <pre>A. Borodin. Social Behavior and Community Norms in an Autonomous Company:
+How rules spread, persist and are obeyed over a long horizon. Preprint, Zenodo, 2026.
+doi:10.5281/zenodo.25234219 (https://doi.org/10.5281/zenodo.25234219)
 Data and explorer: https://github.com/ZonD80/bia-paper-2</pre>
   </div>`;
 }

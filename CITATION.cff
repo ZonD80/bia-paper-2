@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this dataset or code, please cite it."
 type: dataset
-title: "Social Behaviour and Community Norms in an Autonomous Company: dataset, harness and explorer"
+title: "Social Behavior and Community Norms in an Autonomous Company: dataset, harness and explorer"
 version: "1.0"
 license: CC-BY-4.0
 repository-code: "https://github.com/ZonD80/bia-paper-2"
@@ -16,7 +16,7 @@ keywords:
   - AI agents
   - community norms
   - rule diffusion
-  - organisational memory
+  - organizational memory
   - onboarding
   - long-horizon agents
 abstract: >-
@@ -25,13 +25,14 @@ abstract: >-
   rubric grades, the final rule probe, each agent's own notes and files, the harness and a static explorer.
 preferred-citation:
   type: article
-  title: "Social Behaviour and Community Norms in an Autonomous Company: How rules spread, persist and are obeyed over a long horizon"
+  title: "Social Behavior and Community Norms in an Autonomous Company: How rules spread, persist and are obeyed over a long horizon"
   authors:
     - family-names: Borodin
       given-names: Aleksei
       orcid: "https://orcid.org/0009-0006-6989-6994"
   year: 2026
-  notes: "Preprint"
+  doi: 10.5281/zenodo.25234219
+  notes: "Preprint, Zenodo"
 references:
   - type: article
     title: "Launching Agents as Persons: A Month in Public and a Controlled Rerun of the Social-Harness Benchmark"
